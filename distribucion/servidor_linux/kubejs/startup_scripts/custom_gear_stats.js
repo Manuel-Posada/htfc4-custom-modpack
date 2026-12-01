@@ -135,10 +135,4 @@ ItemEvents.modification(event => {
     event.modify('botania:manasteel_sword', item => { item.attackDamage = 7.5 })
     event.modify('botania:elementium_sword', item => { item.attackDamage = 9.0 })
     event.modify('botania:terra_sword', item => { item.attackDamage = 11.0 })
-
-    // 5. Armas gigantes Endgame Cataclysm (balanceadas con alcance Better Combat y FirstAid)
-    event.modify('cataclysm:the_incinerator', item => { item.attackDamage = 14.0 })
-    event.modify('cataclysm:soul_render', item => { item.attackDamage = 13.5 })
-    event.modify('cataclysm:the_annihilator', item => { item.attackDamage = 14.0 })
-    event.modify('cataclysm:ancient_spear', item => { item.attackDamage = 11.5 })
 })
