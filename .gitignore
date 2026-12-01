@@ -29,6 +29,10 @@ distribucion/cliente_lite/defaultconfigs/
 distribucion/cliente_lite/kubejs/
 distribucion/cliente_lite/resourcepacks/
 
+# Secretos y entorno local (NUNCA subir a GitHub)
+.env
+.env.*
+
 # Archivos temporales y de sistema
 .DS_Store
 Thumbs.db
