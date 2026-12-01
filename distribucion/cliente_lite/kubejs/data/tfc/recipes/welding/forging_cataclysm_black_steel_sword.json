@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_cataclysm_black_steel_sword"
+  },
+  "second_input": {
+    "item": "cataclysm:black_steel_ingot"
+  },
+  "tier": 5,
+  "result": {
+    "item": "cataclysm:black_steel_sword"
+  }
+}

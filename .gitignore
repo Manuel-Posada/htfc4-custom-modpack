@@ -1,0 +1,36 @@
+# Respaldos, cachés y binarios pesados de terceros
+backups/
+referencia/fuentes/
+ftbquests_original_backup/
+kubejs_patchouli_backup/
+IaFTFC/
+
+# Carpetas de compilación Gradle y dependencias locales
+**/build/
+**/.gradle/
+**/libs/
+**/__pycache__/
+*.pyc
+
+# Excluir jars de terceros pesados (~2.6 GB en distribucion/*/mods/)
+# Los 2 mods propios compilados se guardan en mods_propios/
+distribucion/*/mods/
+*.jar
+!mods_propios/*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Evitar triplicar config/kubejs/resourcepacks en git (la fuente completa esta en distribucion/servidor_linux/ y cliente_estandar/resourcepacks/)
+distribucion/cliente_estandar/config/
+distribucion/cliente_estandar/defaultconfigs/
+distribucion/cliente_estandar/kubejs/
+distribucion/cliente_lite/config/
+distribucion/cliente_lite/defaultconfigs/
+distribucion/cliente_lite/kubejs/
+distribucion/cliente_lite/resourcepacks/
+
+# Archivos temporales y de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

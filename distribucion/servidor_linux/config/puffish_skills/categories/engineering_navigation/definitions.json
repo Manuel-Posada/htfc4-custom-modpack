@@ -1,0 +1,1090 @@
+{
+  "en_root": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:compass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "en_work_1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:brass_mechanisms"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_work_2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createmetallurgy:foundry_mixer"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_work_3": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:piston"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_work_4": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createmetallurgy:mechanical_belt_grinder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_work_5": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createmetallurgy:casting_table"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_work_6": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_work_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "en_nav_1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_boat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:jump",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_nav_2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:anchor"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:swim_speed",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_nav_3": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:step_height_addition",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_nav_4": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:floater"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_nav_5": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:oak_ship_helm"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_nav_6": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_nav_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:balloon"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "en_log_1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_eng_1",
+          "lock_command": "tag @s remove tfcc_carry_eng_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_log_2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:minecart"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_eng_2",
+          "lock_command": "tag @s remove tfcc_carry_eng_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_log_3": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:ceramic/large_vessel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_eng_3",
+          "lock_command": "tag @s remove tfcc_carry_eng_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_log_4": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:engine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_eng_4",
+          "lock_command": "tag @s remove tfcc_carry_eng_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_log_5": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_log_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_chest"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "en_ord_1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:gunpowder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:crossbow_projectile_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ord_2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createbigcannons:cannon_loader"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ord_3": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createbigcannons:cannon_mount"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_ord_4": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createbigcannons:bronze_cannon_barrel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:crossbow_projectile_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ord_5": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createbigcannons:ap_shell"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:protection_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ord_6": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ord_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:tnt"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance_shred",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "en_ex_1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:experience_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ex_2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_ex_3": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_ex_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:redstone"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_bw": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/brass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_be": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "en_bs1": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:saddle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_bs2": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_bs2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_bs2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:engine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "en_cap": {
+    "title": {
+      "translate": "skills.tfcc.engineering_navigation.en_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.engineering_navigation.en_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:beacon"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

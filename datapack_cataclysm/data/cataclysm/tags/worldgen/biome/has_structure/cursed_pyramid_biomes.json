@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:badlands",
+    "tfc:inverted_badlands",
+    "tfc:canyons",
+    "tfc:low_canyons",
+    "tfc:plains",
+    "tfc:rolling_hills"
+  ]
+}

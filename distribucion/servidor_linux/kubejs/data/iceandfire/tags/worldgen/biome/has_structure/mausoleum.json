@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:old_mountains",
+    "tfc:mountains",
+    "tfc:oceanic_mountains",
+    "tfc:highlands",
+    "tfc:plains"
+  ]
+}

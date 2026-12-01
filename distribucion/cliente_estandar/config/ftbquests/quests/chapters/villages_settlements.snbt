@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "villages_settlements"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:emerald"
+	id: "6D83F2A19E4B3C00"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{ftbquests.tfcc.vil.0184c469c2e9686d.desc}"]
+			icon: "minecraft:emerald"
+			id: "0184C469C2E9686D"
+			invisible: true
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				id: "04B035ECA071AF96"
+				structure: "#custom:any_village"
+				title: "{ftbquests.tfcc.vil.0184c469c2e9686d.title}"
+				type: "structure"
+			}]
+			title: "{ftbquests.tfcc.vil.0184c469c2e9686d.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0184C469C2E9686D"]
+			description: ["{ftbquests.tfcc.vil.593f2d1a0fd59458.desc}"]
+			icon: "mca:blueprint"
+			id: "593F2D1A0FD59458"
+			tasks: [
+				{
+					id: "61C754EC1E18826C"
+					item: "mca:book_romance"
+					type: "item"
+				}
+				{
+					id: "7497478DFB1C5806"
+					item: "mca:blueprint"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.593f2d1a0fd59458.title}"
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["593F2D1A0FD59458"]
+			description: ["{ftbquests.tfcc.vil.ad15ca5ef3bda87f.desc}"]
+			icon: "mca:wedding_ring"
+			id: "5253416B77641E88"
+			rewards: [{
+				id: "66EE0E18711218AB"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "288A3CFEE107C065"
+					item: "mca:rose_gold_ingot"
+					type: "item"
+				}
+				{
+					id: "08FCB625863AF1EC"
+					item: "mca:engagement_ring"
+					type: "item"
+				}
+				{
+					id: "71E50713B859D28C"
+					item: "mca:wedding_ring"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.ad15ca5ef3bda87f.title}"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5253416B77641E88"]
+			description: ["{ftbquests.tfcc.vil.95d9de0f23d993b1.desc}"]
+			icon: "mca:whistle"
+			id: "60735B5B66B6419C"
+			tasks: [
+				{
+					id: "2778CC04D3ABBEA7"
+					item: "mca:family_tree"
+					type: "item"
+				}
+				{
+					id: "11D1105ABA073217"
+					item: "mca:whistle"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.95d9de0f23d993b1.title}"
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0184C469C2E9686D"]
+			description: ["{ftbquests.tfcc.vil.e26b79256a9331ba.desc}"]
+			icon: "workers:farmer_block"
+			id: "7B5D8BD0B3E14805"
+			tasks: [
+				{
+					id: "7B055611D24B3748"
+					item: "workers:farmer_block"
+					type: "item"
+				}
+				{
+					id: "2A0DE248B879AA32"
+					item: "workers:lumberjack_block"
+					type: "item"
+				}
+				{
+					id: "2C2140C0B6E42172"
+					item: "workers:miner_block"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.e26b79256a9331ba.title}"
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["7B5D8BD0B3E14805"]
+			description: ["{ftbquests.tfcc.vil.37840aafd05a4ab1.desc}"]
+			icon: "workerstfc:pottery_wheel"
+			id: "37840AAFD05A4AB1"
+			tasks: [
+				{
+					id: "1C74FE843710B469"
+					item: "workers:merchant_block"
+					type: "item"
+				}
+				{
+					id: "08FBC5A851E4ABD5"
+					item: "workerstfc:pottery_wheel"
+					type: "item"
+				}
+				{
+					id: "34F10198F52540A1"
+					item: "workerstfc:keg"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.37840aafd05a4ab1.title}"
+			x: 0.0d
+			y: 4.2d
+		}
+		{
+			dependencies: ["0184C469C2E9686D"]
+			description: ["{ftbquests.tfcc.vil.26259c21f2011e58.desc}"]
+			icon: "recruits:recruit_block"
+			id: "26259C21F2011E58"
+			tasks: [
+				{
+					id: "2BB175F87FE09C79"
+					item: "recruits:recruit_block"
+					type: "item"
+				}
+				{
+					id: "3604C248460A9264"
+					item: "recruits:bowman_block"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.26259c21f2011e58.title}"
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["26259C21F2011E58"]
+			description: ["{ftbquests.tfcc.vil.f2e85b59e7d65b1f.desc}"]
+			icon: "recruits:horseman_block"
+			id: "4F89D2DCFF9D10FA"
+			tasks: [
+				{
+					id: "164A6F2467D08CE8"
+					item: "recruits:recruit_shield_block"
+					type: "item"
+				}
+				{
+					id: "2D6124457E72AD21"
+					item: "recruits:crossbowman_block"
+					type: "item"
+				}
+				{
+					id: "6B778867A837A02D"
+					item: "recruits:horseman_block"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.vil.f2e85b59e7d65b1f.title}"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4F89D2DCFF9D10FA"]
+			description: ["{ftbquests.tfcc.vil.599d6239cfeff399.desc}"]
+			icon: "recruits:nomad_block"
+			id: "599D6239CFEFF399"
+			rewards: [{
+				id: "547A1C69C502B983"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [{
+				id: "52A0087A4EDA76BF"
+				item: "recruits:nomad_block"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.vil.599d6239cfeff399.title}"
+			x: 6.5d
+			y: -1.5d
+		}
+	]
+	title: "{ftbquests.tfcc.vil.chapter_title}"
+}

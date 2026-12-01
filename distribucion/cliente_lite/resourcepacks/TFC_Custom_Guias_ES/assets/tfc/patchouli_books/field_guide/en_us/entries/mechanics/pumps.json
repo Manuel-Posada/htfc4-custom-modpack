@@ -1,0 +1,30 @@
+{
+  "name": "Bombas Hidráulicas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:steel_pipe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)Steel Pumps$() y $(thing)Steel Pipes$() transportan fluidos como $(thing)Agua$(), $(thing)Agua Salada$() y $(thing)Agua Termal$(), permitiendo incluso bombear bloques fuente hacia arriba, a diferencia de los $(l:mechanics/aqueducts)Acueductos$()."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfc:anvil/steel_pump",
+      "text": "Las tuberías de acero se forjan en un $(l:mechanics/anvils)Yunque$() a partir de $(l:mechanics/steel)Acero$(). Combinando $(thing)Steel Pipes$() con $(l:getting_started/primitive_alloys#brass)Mecanismos de Latón$() fabricarás la $(thing)Steel Pump$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/steel_pump",
+      "text": "Para operar la bomba necesitas conectarla a un $(l:mechanics/crankshaft)Cigüeñal (Crankshaft)$() y a una fuente de $(l:mechanics/mechanical_power)Energía Mecánica$():$(br)$(li)Conecta una tubería en la cara $(bold)inferior$() de la bomba."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)El lado estrecho de la bomba debe quedar junto al extremo móvil de un $(l:mechanics/crankshaft)Crankshaft$().$(li)Su alcance máximo es de $(bold)16$() bloques; el extremo inferior del tubo debe estar $(bold)sumergido$() y junto a un bloque fuente.$(li)Cuando el cigüeñal gira, el fluido saldrá por el lado ancho de la $(thing)Bomba$().$(li)Puede inundar un recinto cerrado de hasta $(bold)32$() bloques con bloques fuente."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfc:steel_pipe": 0,
+    "tfc:steel_pump": 0
+  }
+}

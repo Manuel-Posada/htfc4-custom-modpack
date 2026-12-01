@@ -1,0 +1,174 @@
+{
+  "name": "Alfarería (Pottery)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ceramic/vessel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La arcilla ($(thing)Clay$()) es esencial para recipientes y moldes metalúrgicos. En zonas con al menos 175 mm de $(l:the_world/climate#rainfall)lluvia anual$(), aparece bajo el césped delatada por plantas indicadoras específicas."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " C ",
+            "   "
+          ],
+          [
+            "XXX",
+            "X0X",
+            "XXX"
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:clay_grass/sandy_loam",
+          "X": "tfc:clay_grass/sandy_loam",
+          "C": "#tfc:clay_indicators"
+        }
+      },
+      "name": "Clay Indicators",
+      "text": "Depósito de [Clay] señalado por una planta indicadora.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Plantas que revelan arcilla cercana: $(thing)Athyrium Fern$(), $(thing)Canna$(), $(thing)Goldenrod$(), $(thing)Pampas Grass$(), $(thing)Perovskia$() y $(thing)Water Canna$(), además de riberas de ríos y lagos.$(br2)Sostén $(bold)5 bolas de [Clay]$() y haz click derecho para tallarlas (si te equivocas, cierra y reintenta sin perder arcilla)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/clay_knapping.png"
+      ],
+      "text": "Interfaz de tallado en arcilla.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "vessel",
+      "text": "Toda pieza de arcilla debe $(thing)cocerse$() hasta cerámica dura alcanzando 1400 °C ($(e)$(bold)Yellow White$()) dentro de un horno de pozo ($(l:getting_started/pit_kiln)Pit Kiln$()). La [Small Vessel] conserva comida y funde tus primeros metales.",
+      "title": "Small Vessel"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/vessel",
+      "text": "Patrón de [Clay Small Vessel]."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "jug",
+      "text": "La jarra ($(thing)Jug$()) permite recoger y beber $(thing)100 mB$() de agua dulce: usa $(item)$(k:key.use)$() sobre el agua para llenarla y mantenlo pulsado para beber.",
+      "title": "Jug"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/jug",
+      "text": "Patrón de [Clay Jug]."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "mold",
+      "text": "Los moldes cerámicos ($(thing)Molds$()) reciben metal fundido; al enfriarse, usa $(item)$(k:key.use)$() para extraer la pieza. A la derecha se muestra el molde básico de lingote ([Clay Ingot Mold]).",
+      "title": "Molds"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/ingot_mold",
+      "text": "Patrón de [Clay Ingot Mold]."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/ingot_mold",
+      "text": "Cuece el molde en un $(l:getting_started/pit_kiln)Pit Kiln$() antes de verter metal fundido en su interior."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:ceramic/ingot_mold{tank:{\"Amount\":100,\"FluidName\":\"tfc:metal/copper\"}}",
+      "title": "Moldes de Herramientas",
+      "link_recipes": false,
+      "text": "Las siguientes páginas muestran los patrones de tallado en arcilla para las herramientas principales."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/propick_head_mold",
+      "text": "$(l:mechanics/prospecting#propick)Prospector's Pick$(): indispensable para localizar grandes vetas subterráneas de mineral."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/pickaxe_head_mold",
+      "text": "$(thing)Pickaxe$() (Pico): tu herramienta clave para empezar a minar roca y menas."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/saw_blade_mold",
+      "text": "$(thing)Saw$() (Sierra): obligatoria para fabricar tablas ([Lumber]), mesa de trabajo ([Workbench]) y $(l:mechanics/support_beams)vigas de soporte$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/scythe_blade_mold",
+      "text": "$(thing)Scythe$() (Guadaña): despeja plantas y hojas en un área de 3x3x3."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/chisel_head_mold",
+      "text": "$(l:mechanics/chisel)Chisel$() (Cincel): alisa piedra y esculpe bloques decorativos."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/axe_head_mold",
+      "text": "$(thing)Axe$() (Hacha metálica): tala árboles completos con mucha mayor eficiencia que la piedra."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/hammer_head_mold",
+      "text": "$(thing)Hammer$() (Martillo): esencial para construir y forjar sobre $(l:mechanics/anvils)Anvils$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/knife_blade_mold",
+      "text": "$(thing)Knife$() (Cuchillo): arma ligera y herramienta de corte para pieles, comida y paja."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/hoe_head_mold",
+      "text": "$(thing)Hoe$() (Azada): labra y cuida tus $(l:mechanics/crops)cultivos$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/shovel_head_mold",
+      "text": "$(thing)Shovel$() (Pala): excavación rápida de tierra, arcilla, grava y arena."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "minecraft:clay": 0,
+    "tag:tfc:clay_indicators": 2,
+    "tfc:ceramic/unfired_vessel": 4,
+    "tfc:ceramic/vessel": 4,
+    "tfc:ceramic/unfired_jug": 6,
+    "tfc:ceramic/jug": 6,
+    "tfc:ceramic/unfired_ingot_mold": 9,
+    "tfc:ceramic/ingot_mold": 9,
+    "tfc:ceramic/unfired_propick_head_mold": 12,
+    "tfc:ceramic/unfired_pickaxe_head_mold": 13,
+    "tfc:ceramic/pickaxe_head_mold": 13,
+    "tfc:ceramic/unfired_saw_blade_mold": 14,
+    "tfc:ceramic/saw_blade_mold": 14,
+    "tfc:ceramic/unfired_scythe_blade_mold": 15,
+    "tfc:ceramic/scythe_blade_mold": 15,
+    "tfc:ceramic/unfired_chisel_head_mold": 16,
+    "tfc:ceramic/chisel_head_mold": 16,
+    "tfc:ceramic/unfired_axe_head_mold": 17,
+    "tfc:ceramic/axe_head_mold": 17,
+    "tfc:ceramic/unfired_hammer_head_mold": 18,
+    "tfc:ceramic/hammer_head_mold": 18,
+    "tfc:ceramic/unfired_knife_blade_mold": 19,
+    "tfc:ceramic/knife_blade_mold": 19,
+    "tfc:ceramic/unfired_hoe_head_mold": 20,
+    "tfc:ceramic/hoe_head_mold": 20,
+    "tfc:ceramic/unfired_shovel_head_mold": 21,
+    "tfc:ceramic/shovel_head_mold": 21
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "betterdeserttemples:desert_temple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 92746251,
+    "spacing": 72,
+    "separation": 48,
+    "type": "tfc:climate",
+    "climate": {
+      "min_temperature": 18,
+      "max_rainfall": 140
+    }
+  }
+}

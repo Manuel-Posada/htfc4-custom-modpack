@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_the_annihilator"
+  },
+  "second_input": {
+    "item": "cataclysm:black_steel_ingot"
+  },
+  "tier": 6,
+  "result": {
+    "item": "cataclysm:the_annihilator"
+  }
+}

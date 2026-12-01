@@ -1,0 +1,3 @@
+Acumuladores
+Energía Portátil
+<&recipes>Los §lAcumuladores§r ([Accumulator]) funcionan como bancos de almacenamiento eléctrico. Usa el [Engineer's Hammer] sobre cualquier cara para configurarla: azul como entrada, naranja como salida y sin marca para desconectarla. Agáchate + click derecho con el martillo para configurar la cara opuesta.

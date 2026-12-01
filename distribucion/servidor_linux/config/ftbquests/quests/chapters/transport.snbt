@@ -1,0 +1,521 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "pentagon"
+	filename: "transport"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "tfcastikorcarts:animal_cart/douglas_fir"
+	id: "15BB1F9828561BF8"
+	images: [
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmaciv/"
+			dependency: "6C628F5FDAC11AF2"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.68e4d3f0f9}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 1.6428571428571388d
+			y: -3.875d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmaciv/"
+			dependency: "1BC79A402028CFA7"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.68e4d3f0f9}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 0.0d
+			y: -5.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["43A3F6984C4136E3"]
+			description: [
+				"{image:kubejs:textures/item/slot_pocket.png width:25 height:25 align:1}"
+				"{ftbquests.tfcc.q.acd0814120}"
+				""
+				"{ftbquests.tfcc.q.84f2e4629b}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "toolbelt:pouch"
+			id: "1BC79A402028CFA7"
+			tasks: [{
+				id: "7759D9E0D328D964"
+				title: "{ftbquests.tfcc.q.4d604dd8f0}"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.q.2776a33558}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:leather_horse_armor"
+			id: "31DCBF3AF6418810"
+			tasks: [{
+				id: "35BB6D897F664C20"
+				title: "{ftbquests.tfcc.q.e3077edeeb}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.338b6e271a}"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6C628F5FDAC11AF2"]
+			description: [
+				"{ftbquests.tfcc.q.970eab6960}"
+				""
+				"{ftbquests.tfcc.q.8c16dc9240}"
+				"{ftbquests.tfcc.q.dc6a364fc4}"
+				""
+				"{ftbquests.tfcc.q.240eddb3d9}"
+				"{ftbquests.tfcc.q.2b295d08d8}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "alekiships:oar"
+			id: "37CD056FF732365B"
+			tasks: [{
+				id: "502964E676720338"
+				title: "{ftbquests.tfcc.q.e3077edeeb}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.4d091c3139}"
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["31DCBF3AF6418810"]
+			description: [
+				"{ftbquests.tfcc.q.f52c3ebfe3}"
+				""
+				"Bring your horse to the cart and press ] to harness it."
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfcastikorcarts:supply_cart/douglas_fir"
+			id: "45AB456467F976C2"
+			tasks: [
+				{
+					id: "22501D4C61B8237D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfcastikorcarts:supply_cart"
+						}
+					}
+					title: "{ftbquests.tfcc.q.3561d47567}"
+					type: "item"
+				}
+				{
+					id: "55312777A94C6C05"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfcastikorcarts:animal_cart"
+						}
+					}
+					title: "{ftbquests.tfcc.q.8443a7b06a}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.fc26e55e09}"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.q.f5e28c526a}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:rail"
+			id: "5C7A721FD94CE50F"
+			tasks: [
+				{
+					id: "43B38F6A0E6EC709"
+					title: "{ftbquests.tfcc.q.e3077edeeb}"
+					type: "checkmark"
+				}
+				{
+					id: "173091E1184FBB79"
+					item: "create:track"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.637e4afdb5}"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.q.c87d8316ec}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "toolbelt:belt"
+			id: "31234FC686AB4822"
+			tasks: [
+				{
+					id: "4D55D2EB19746340"
+					item: "toolbelt:belt"
+					type: "item"
+				}
+				{
+					id: "43ADF7AC8B774332"
+					item: "toolbelt:pouch"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0097A064CA27BE6E"]
+			description: [
+				"{ftbquests.tfcc.q.55eabee740}"
+				"{ftbquests.tfcc.q.89c35621aa}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						Items: [ ]
+						voidSlots: [I; ]
+					}
+				}
+				id: "sns:frame_pack"
+			}
+			id: "73382D488CFC8161"
+			rewards: [{
+				id: "53B3B2EDDBFF7FAF"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1FF85C5800A17C93"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								weight: 0b
+							}
+						}
+						id: "sns:leather_sack"
+					}
+					type: "item"
+				}
+				{
+					id: "7A316914F6907A3E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								weight: 0b
+							}
+						}
+						id: "sns:burlap_sack"
+					}
+					type: "item"
+				}
+				{
+					id: "1ECD99ED64476CD5"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								weight: 0b
+							}
+						}
+						id: "sns:ore_sack"
+					}
+					type: "item"
+				}
+				{
+					id: "0708804FBF8EF227"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								weight: 0b
+							}
+						}
+						id: "sns:frame_pack"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.10df2101dd}"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: [
+				"{ftbquests.tfcc.q.1c75f1dd62}"
+				""
+				"{ftbquests.tfcc.q.d8ef6d5f99}"
+				""
+				"{ftbquests.tfcc.q.74c3fbc259}"
+				""
+				"{image:kubejs:textures/item/canoe.png width:30 height:30 align:1}"
+				""
+				"{ftbquests.tfcc.q.a3082e32e0}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "kubejs:canoe"
+			id: "6C628F5FDAC11AF2"
+			tasks: [{
+				id: "3BA729799559FE0D"
+				title: "{ftbquests.tfcc.q.8d3241d67b}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.35e3cb1270}"
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.q.fd37d944a6}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:ceramic/large_vessel"
+			id: "0097A064CA27BE6E"
+			tasks: [{
+				id: "4F9474932FF653A2"
+				item: "tfc:ceramic/large_vessel"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.28daceb119}"
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.q.b768a6d6fe}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "vc_gliders:paraglider_wood"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "090C3A3C2A94774B"
+			tasks: [{
+				id: "58B9667D6A630E09"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							insulation: [ ]
+						}
+					}
+					id: "vc_gliders:paraglider_wood"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: ["{ftbquests.tfcc.transport.helm.desc}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "vs_eureka:oak_ship_helm"
+			id: "25E7CA7A6DFC055D"
+			tasks: [{
+				id: "7132A48759C26118"
+				item: "vs_eureka:oak_ship_helm"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.transport.helm.title}"
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["25E7CA7A6DFC055D"]
+			description: ["{ftbquests.tfcc.transport.hull.desc}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "vs_eureka:floater"
+			id: "270C1C44FD95CA52"
+			tasks: [
+				{
+					count: 4L
+					id: "0E20674CF6699C93"
+					item: "vs_eureka:floater"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0E20674CF6699C94"
+					item: "vs_eureka:ballast"
+					type: "item"
+				}
+				{
+					id: "0E20674CF6699C95"
+					item: "vs_eureka:anchor"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.transport.hull.title}"
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["25E7CA7A6DFC055D"]
+			description: ["{ftbquests.tfcc.transport.engine.desc}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "vs_eureka:engine"
+			id: "711AA982FD452BDF"
+			tasks: [{
+				id: "1C61A33266F78EE5"
+				item: "vs_eureka:engine"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.transport.engine.title}"
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["25E7CA7A6DFC055D"]
+			description: ["{ftbquests.tfcc.transport.balloon.desc}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "vs_eureka:balloon"
+			id: "1A7FA356B7A5606B"
+			tasks: [{
+				count: 8L
+				id: "7D0FE20FFB407427"
+				item: "vs_eureka:balloon"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.transport.balloon.title}"
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: [
+				"{ftbquests.tfcc.q.388bde35d6}"
+				"{ftbquests.tfcc.q.1df042df40}"
+				""
+				"{ftbquests.tfcc.q.43d11f1a08}"
+				""
+				"{ftbquests.tfcc.q.56cad06ba4}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "breezy:hot_air_balloon"
+			id: "7DBF4535296CCC2D"
+			tasks: [
+				{
+					id: "4F5FE467C9CC4819"
+					item: "breezy:hot_air_balloon"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c0d61b1b15}"
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: [
+				""
+				"{ftbquests.tfcc.q.c5c5e13fb2}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:spyglass"
+			id: "4947E5D2E91CFAB4"
+			tasks: [{
+				id: "0468DB6132AC26E3"
+				item: "minecraft:spyglass"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.026776cc8d}"
+			x: -6.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["25E7CA7A6DFC055D"]
+			description: ["{ftbquests.tfcc.transport.0da5c53d3cb06cc1.desc}"]
+			hide_until_deps_visible: true
+			icon: "createbigcannons:cannon_mount"
+			id: "0DA5C53D3CB06CC1"
+			tasks: [
+				{
+					id: "0F919398FE1D353A"
+					item: "createbigcannons:cannon_mount"
+					type: "item"
+				}
+				{
+					id: "0F6A8A5F41969D30"
+					item: "createbigcannons:cannon_loader"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.transport.0da5c53d3cb06cc1.title}"
+			x: -9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0DA5C53D3CB06CC1"]
+			description: ["{ftbquests.tfcc.transport.ddbfc2a17899b8f6.desc}"]
+			hide_until_deps_visible: true
+			icon: "createbigcannons:ap_shell"
+			id: "5AFDA84C06250318"
+			rewards: [{
+				id: "2B37C103301538AC"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6033ECBDA6641701"
+					item: "createbigcannons:bronze_cannon_barrel"
+					type: "item"
+				}
+				{
+					id: "4B92C38F526B918C"
+					item: "createbigcannons:ap_shell"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.transport.ddbfc2a17899b8f6.title}"
+			x: -9.5d
+			y: -3.0d
+		}
+	]
+	title: "{ftbquests.tfcc.q.f5f0c488ed}"
+}

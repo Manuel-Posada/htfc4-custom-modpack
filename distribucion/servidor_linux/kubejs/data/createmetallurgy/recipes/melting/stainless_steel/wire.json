@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:melting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:wire/stainless_steel"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:wire/stainless_steel"
+    }
+  ],
+  "processingTime": 20,
+  "results": [
+    {
+      "amount": 25,
+      "fluid": "firmalife:metal/stainless_steel"
+    }
+  ]
+}

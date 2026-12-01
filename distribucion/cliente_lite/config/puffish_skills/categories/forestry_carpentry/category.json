@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.forestry_carpentry"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:metal/axe/wrought_iron"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

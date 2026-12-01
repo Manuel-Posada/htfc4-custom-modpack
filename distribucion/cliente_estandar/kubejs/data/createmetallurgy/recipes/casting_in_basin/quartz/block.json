@@ -1,0 +1,14 @@
+{
+  "type": "createmetallurgy:casting_in_basin",
+  "ingredients": [
+    {
+      "amount": 100,
+      "fluid": "kubejs:quartz",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 600,
+  "result": {
+    "item": "minecraft:quartz_block"
+  }
+}

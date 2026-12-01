@@ -1,0 +1,10 @@
+# Perfil Lite - Weather2 Particle.toml (particulas al minimo para PCs modestos)
+[general]
+	Wind_Particle_leafs = false
+	Wind_Particle_air = false
+	Wind_Particle_waterfall = false
+	Wind_Particle_fire = false
+	Particle_RainSnow = false
+	Particle_VanillaAndWeatherOnly = true
+	Particle_Precipitation_effect_rate = 0.2
+	Precipitation_Particle_effect_rate = 0.2

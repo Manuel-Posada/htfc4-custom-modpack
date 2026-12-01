@@ -1,0 +1,17 @@
+{
+  "type": "createmetallurgy:casting_in_table",
+  "ingredients": [
+    {
+      "item": "kubejs:graphite_ball_mold"
+    },
+    {
+      "amount": 100,
+      "fluid": "tfc:metal/cast_iron",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 100,
+  "result": {
+    "item": "alekiships:cannonball"
+  }
+}

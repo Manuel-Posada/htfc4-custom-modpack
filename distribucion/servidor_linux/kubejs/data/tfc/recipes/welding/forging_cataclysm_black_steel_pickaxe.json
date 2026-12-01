@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_cataclysm_black_steel_pickaxe"
+  },
+  "second_input": {
+    "item": "tfc:metal/rod/black_steel"
+  },
+  "tier": 5,
+  "result": {
+    "item": "cataclysm:black_steel_pickaxe"
+  }
+}

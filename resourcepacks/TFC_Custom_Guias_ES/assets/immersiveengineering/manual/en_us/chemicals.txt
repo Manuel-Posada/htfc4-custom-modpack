@@ -1,0 +1,9 @@
+Azufre y Nitrato
+Explosiones y Cultivos
+El polvo de azufre (§lSulfur Dust§r) se obtiene de vetas minerales y al triturar menas en la <link;crusher;Crusher>.
+
+El nitrato (§lNitrate Dust§r o salitre) se obtiene procesando arenisca en la <link;crusher;Crusher>.
+<&fertilizer>
+Combinando azufre, escoria ([Slag]), nitrato y agua se produce §2Industrial Fertilizer§r, ideal para impulsar la <link;garden_cloche;Garden Cloche>.
+<&gunpowder>
+Mezclar nitrato, azufre y carbón vegetal permite fabricar pólvora ([Gunpowder]) a escala industrial sin depender de cazar monstruos.

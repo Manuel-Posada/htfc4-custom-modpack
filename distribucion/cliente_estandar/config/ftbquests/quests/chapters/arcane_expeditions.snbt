@@ -1,0 +1,455 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "arcane_expeditions"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "alexscaves:cave_book"
+	id: "7A91E0B4C2D31100"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{ftbquests.tfcc.exp.7a91e0b4c2d31101.desc}"]
+			icon: "minecraft:compass"
+			id: "7A91E0B4C2D31101"
+			invisible: true
+			shape: "octagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "alexscaves:alexscaves/root"
+				criterion: ""
+				id: "2ECB498B215CDCB2"
+				type: "advancement"
+			}]
+			title: "{ftbquests.tfcc.exp.7a91e0b4c2d31101.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.7a91e0b4c2d31102.desc}"]
+			icon: "alexscaves:cave_book"
+			id: "7A91E0B4C2D31102"
+			tasks: [{
+				advancement: "alexscaves:alexscaves/root"
+				criterion: ""
+				id: "1CF961AAFF861AD7"
+				type: "advancement"
+			}]
+			title: "{ftbquests.tfcc.exp.7a91e0b4c2d31102.title}"
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31102"]
+			description: ["{ftbquests.tfcc.exp.7a91e0b4c2d31103.desc}"]
+			icon: "alexscaves:spelunkery_table"
+			id: "7A91E0B4C2D31103"
+			tasks: [
+				{
+					id: "12ECE62D2612392F"
+					item: "alexscaves:cave_book"
+					type: "item"
+				}
+				{
+					id: "22DD41618C3E4162"
+					item: "alexscaves:spelunkery_table"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.7a91e0b4c2d31103.title}"
+			x: 0.0d
+			y: -4.2d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31103"]
+			description: ["{ftbquests.tfcc.exp.7a91e0b4c2d31104.desc}"]
+			icon: "alexscaves:cave_codex"
+			id: "7A91E0B4C2D31104"
+			rewards: [{
+				id: "70751151FFE9B811"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "06C8ADC78F1C7FAC"
+					item: "alexscaves:cave_tablet"
+					type: "item"
+				}
+				{
+					id: "6795CA319DBF6E84"
+					item: "alexscaves:cave_codex"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.7a91e0b4c2d31104.title}"
+			x: 0.0d
+			y: -6.2d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31104"]
+			description: ["{ftbquests.tfcc.exp.531cc74635c05236.desc}"]
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "531CC74635C05236"
+			tasks: [
+				{
+					id: "353430CC5B2B7AFF"
+					item: "alexscaves:scarlet_neodymium_ingot"
+					type: "item"
+				}
+				{
+					id: "77BAB475B7B9E051"
+					item: "alexscaves:azure_neodymium_ingot"
+					type: "item"
+				}
+				{
+					id: "7F331E81A599DEC9"
+					item: "alexscaves:amber_curiosity"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.531cc74635c05236.title}"
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31104"]
+			description: ["{ftbquests.tfcc.exp.24ab286e32d075b1.desc}"]
+			icon: "alexscaves:uranium"
+			id: "24AB286E32D075B1"
+			tasks: [
+				{
+					id: "4791DD8B31EB1127"
+					item: "alexscaves:pearl"
+					type: "item"
+				}
+				{
+					id: "311588DC75A3896D"
+					item: "alexscaves:uranium"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.24ab286e32d075b1.title}"
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["24AB286E32D075B1"]
+			description: ["{ftbquests.tfcc.exp.7a91e0b4c2d31105.desc}"]
+			icon: "alexscaves:nuclear_bomb"
+			id: "7A91E0B4C2D31105"
+			tasks: [{
+				id: "32F1BE1F7E7993FA"
+				item: "alexscaves:nuclear_bomb"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.7a91e0b4c2d31105.title}"
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.c5bf7ffeff634618.desc}"]
+			icon: "iceandfire:bestiary"
+			id: "627666095F7E4F09"
+			tasks: [
+				{
+					id: "5307BA5ACA86F535"
+					item: "iceandfire:bestiary"
+					type: "item"
+				}
+				{
+					id: "0F2566F043CB2F8D"
+					item: "iceandfire:lectern"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.c5bf7ffeff634618.title}"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["627666095F7E4F09"]
+			description: ["{ftbquests.tfcc.exp.9963f6d6b0e32a72.desc}"]
+			icon: "iceandfire:dragonscales_red"
+			id: "79F36342BA5A65EA"
+			tasks: [
+				{
+					id: "09B8B6C8EBC54649"
+					item: "iceandfire:dragonbone"
+					type: "item"
+				}
+				{
+					id: "345A06FE0D0CCA31"
+					item: "iceandfire:dragonscales_red"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.9963f6d6b0e32a72.title}"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79F36342BA5A65EA"]
+			description: ["{ftbquests.tfcc.exp.1679aed08ae83d6f.desc}"]
+			icon: {
+				Count: 1
+				id: "iceandfire:dragonbone_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1679AED08AE83D6F"
+			rewards: [{
+				id: "1AA9CB1F152C1932"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [{
+				id: "084C427C53DDC753"
+				item: {
+					Count: 1
+					id: "iceandfire:dragonbone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.1679aed08ae83d6f.title}"
+			x: -6.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["1679AED08AE83D6F"]
+			description: ["{ftbquests.tfcc.exp.d5d8940bd0205bf6.desc}"]
+			icon: {
+				Count: 1
+				id: "iceandfire:dragonbone_sword_fire"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5D8AFECA8664C791"
+			tasks: [{
+				id: "245AFC693F7380FE"
+				item: {
+					Count: 1
+					id: "iceandfire:dragonbone_sword_fire"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.d5d8940bd0205bf6.title}"
+			x: -8.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["79F36342BA5A65EA"]
+			description: ["{ftbquests.tfcc.exp.ad1275eac2dce817.desc}"]
+			icon: "iceandfire:dragon_horn"
+			id: "2D9BFF29F9AD5AB4"
+			tasks: [
+				{
+					id: "6F8C1A31CD926F9D"
+					item: "iceandfire:dragon_horn"
+					type: "item"
+				}
+				{
+					id: "70A83364205F2B85"
+					item: "iceandfire:dragon_flute"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.ad1275eac2dce817.title}"
+			x: -6.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["2D9BFF29F9AD5AB4"]
+			description: ["{ftbquests.tfcc.exp.b59b9b29f4ed5df5.desc}"]
+			icon: "iceandfire:dragonforge_fire_core_disabled"
+			id: "22838AC945D05522"
+			tasks: [{
+				id: "5922F6CAD1636B82"
+				item: "iceandfire:dragonforge_fire_core_disabled"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.b59b9b29f4ed5df5.title}"
+			x: -8.5d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"5D8AFECA8664C791"
+				"22838AC945D05522"
+			]
+			description: ["{ftbquests.tfcc.exp.f5462a1557efbba3.desc}"]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+			id: "118A2BE4A2B16873"
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "6311BDE1874E2C11"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.f5462a1557efbba3.title}"
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.73e7d25560b710ab.desc}"]
+			icon: "cataclysm:flame_eye"
+			id: "73E7D25560B710AB"
+			tasks: [
+				{
+					id: "2E930636D63C1687"
+					item: "cataclysm:flame_eye"
+					type: "item"
+				}
+				{
+					id: "530DB2A01744AD2B"
+					item: "cataclysm:mech_eye"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.73e7d25560b710ab.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73E7D25560B710AB"]
+			description: ["{ftbquests.tfcc.exp.1b363d02ff562ed0.desc}"]
+			icon: "cataclysm:monstrous_horn"
+			id: "1B363D02FF562ED0"
+			tasks: [
+				{
+					id: "67288F1EE9ED16EC"
+					item: "cataclysm:amethyst_crab_shell"
+					type: "item"
+				}
+				{
+					id: "6D81EEA00D3350AA"
+					item: "cataclysm:monstrous_horn"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.1b363d02ff562ed0.title}"
+			x: 4.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["73E7D25560B710AB"]
+			description: ["{ftbquests.tfcc.exp.5f1d1d4324a4b62a.desc}"]
+			icon: "cataclysm:witherite_ingot"
+			id: "5F1D1D4324A4B62A"
+			tasks: [{
+				id: "4C06A13F197E521D"
+				item: "cataclysm:witherite_ingot"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.5f1d1d4324a4b62a.title}"
+			x: 4.5d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1B363D02FF562ED0"
+				"5F1D1D4324A4B62A"
+			]
+			description: ["{ftbquests.tfcc.exp.b0237b7129a0ac07.desc}"]
+			icon: "cataclysm:ignitium_ingot"
+			id: "6B15B0BD2FB69070"
+			rewards: [{
+				id: "4AB7438F6126C4D1"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B6C42C5EA6D47E4"
+				item: "cataclysm:ignitium_ingot"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.b0237b7129a0ac07.title}"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B15B0BD2FB69070"]
+			description: ["{ftbquests.tfcc.exp.f0947498d95109e5.desc}"]
+			icon: "cataclysm:cursium_ingot"
+			id: "08A126C33377B7AA"
+			tasks: [
+				{
+					id: "0404A16E329BB55C"
+					item: "cataclysm:cursium_ingot"
+					type: "item"
+				}
+				{
+					id: "1D1CCCC0D3E092BD"
+					item: "cataclysm:ancient_metal_ingot"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.f0947498d95109e5.title}"
+			x: 8.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["6B15B0BD2FB69070"]
+			description: ["{ftbquests.tfcc.exp.ede52d7546745a67.desc}"]
+			icon: "cataclysm:essence_of_the_storm"
+			id: "4F0FDF8F9C118B52"
+			tasks: [
+				{
+					id: "229866D281C0A4EC"
+					item: "cataclysm:abyssal_egg"
+					type: "item"
+				}
+				{
+					id: "7F50A248F11EEBF9"
+					item: "cataclysm:essence_of_the_storm"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.ede52d7546745a67.title}"
+			x: 8.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.a38d52eb893c6957.desc}"]
+			icon: "relics:relic_experience_bottle"
+			id: "23BE03D6A3F08469"
+			rewards: [{
+				count: 3
+				id: "2557930F1C489CE1"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0988D4F6FA36B0AB"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.exp.a38d52eb893c6957.title}"
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+	title: "{ftbquests.tfcc.exp.chapter_title}"
+}

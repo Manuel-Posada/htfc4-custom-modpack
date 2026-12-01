@@ -1,0 +1,19 @@
+# Propiedades recomendadas para servidor Linux (6 jugadores + Valkyrien Skies 2 + TFC)
+# OBLIGATORIO para barcos/dirigibles de Valkyrien Skies 2:
+allow-flight=true
+
+# Rendimiento optimo para 6 jugadores en i7 12.a gen / 16 GB RAM:
+max-players=8
+view-distance=8
+simulation-distance=6
+sync-chunk-writes=false
+network-compression-threshold=256
+max-tick-time=120000
+entity-broadcast-range-percentage=85
+
+# Mundo y jugabilidad:
+difficulty=normal
+pvp=true
+enable-command-block=true
+spawn-protection=0
+motd=TerraFirmaCraft Custom - Barcos Moviles & Magia Oculta

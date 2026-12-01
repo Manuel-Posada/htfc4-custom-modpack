@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#twilightforest:in_twilight_forest",
+    "ars_nouveau:archwood_forest",
+    "minecraft:cherry_grove",
+    "minecraft:meadow"
+  ]
+}

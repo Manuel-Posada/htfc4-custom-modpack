@@ -1,0 +1,410 @@
+{
+  "name": "Productos de Vidrio",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:glass",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los productos básicos de vidriería son los $(thing)Paneles de Vidrio$() y los $(thing)Bloques de Vidrio$(). Para hacerlos necesitarás una $(l:mechanics/glassworking#blowpipe)Caña de Soplar (Blowpipe)$() cargada con una $(thing)Glass Batch$() y realizar un $(thing)Vertido$().$(br)$(li)$(bold)Vertido en Mesa$() crea $(thing)Paneles de Vidrio$()$(li)$(bold)Vertido en Cuenca$() crea $(thing)Bloques de Vidrio$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El vidrio puede $(thing)teñirse$() antes de verterlo para lograr cristal de color. El resultado depende del lote de vidrio base y los polvos añadidos.$(br2)El lote de $(thing)Sílice (Silica)$() admite casi todos los colores, mientras que el de $(thing)Olivino$() o $(thing)Volcánico$() ofrece una gama más limitada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)Paneles de Vidrio$() se elaboran mediante $(thing)Vertido en Mesa$(). Forma una mesa colocando hasta dieciséis $(thing)Brass Plated Blocks$() contiguos.$(br2) 1. Carga una $(l:mechanics/glassworking)Glass Batch$() en tu $(thing)Blowpipe$().$(br) 2. Caliéntala hasta $(4)$(bold)Rojo Tenue (Faint Red)$().$(br) 3. $()Usa $(item)$(k:key.use)$() con la $(thing)Blowpipe$() sobre la mesa.$(br) 4. Por último usa $(item)$(k:key.use)$() con una $(l:mechanics/glassworking#paddle)Paleta (Paddle)$() para aplanar la lámina.",
+      "title": "Vertido en Mesa"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_panes_1.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_2.png",
+        "tfc:textures/gui/book/tutorial/glass_panes_3.png"
+      ],
+      "text": "Una vez enfriado el cristal, puedes extraerlo rompiéndolo con una $(l:mechanics/glassworking#saw)Sierra de Gemas (Gem Saw)$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)Bloques de Vidrio$() se moldean en una $(thing)Cuenca de Vertido$() rodeando un hueco de aire por sus cinco lados (salvo arriba) con $(thing)Brass Plated Blocks$().$(br2) 1. Carga una $(l:mechanics/glassworking)Glass Batch$() en la $(thing)Blowpipe$().$(br) 2. Caliéntala a $(4)$(bold)Rojo Tenue$().$(br) 3. Pulsa $(item)$(k:key.use)$() con la $(thing)Blowpipe$() dentro de la cuenca.",
+      "title": "Vertido en Cuenca"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/glass_block_1.png",
+        "tfc:textures/gui/book/tutorial/glass_block_2.png",
+        "tfc:textures/gui/book/tutorial/glass_block_3.png"
+      ],
+      "text": "Cuando se enfríe el bloque de vidrio, extráelo rompiéndolo con una $(l:mechanics/glassworking#saw)Gem Saw$().",
+      "border": true
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "coloring",
+      "text": "El vidrio adopta un tono natural según la $(l:mechanics/glassworking)Glass Batch$() utilizada, pero puedes crear más colores con un $(l:mechanics/bowls)Cuenco (Bowl)$().$(br2)Coloca el $(l:mechanics/bowls)Bowl$() en el suelo y añade el $(thing)Polvo$() deseado con $(item)$(k:key.use)$(). Antes de $(thing)verter$(), haz clic con la $(thing)Blowpipe$() sobre el cuenco.",
+      "title": "Coloreado del Vidrio"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br2)Las páginas siguientes muestran todas las combinaciones exactas de lote de vidrio y polvos para obtener cada color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(7)Blanco$(): Sílice o Hematítico + $(thing)Soda Ash$()$(li)$(bold)$(0)Negro$(): Cualquier vidrio + $(thing)Graphite$()$(li)$(bold)$(8)Gris$(): Cualquiera + $(thing)Graphite$() + $(thing)Soda Ash$()$(li)$(bold)$(7)Gris Claro$(): Cualquiera + $(thing)Graphite$() + 2x $(thing)Soda Ash$()$(li)$(bold)$(5)Morado$(): Cualquiera + $(thing)Hierro$() + $(thing)Cobre$()$(li)$(bold)$(#964b00)Marrón$(): Cualquiera + $(thing)Níquel$()$(li)$(bold)$(3)Cian$(): No Volcánico + $(thing)Cobre$() + $(thing)Zafiro$()$(li)$(bold)$(2)Verde$(): Sílice o Hematítico + $(thing)Hierro$()",
+      "title": "Colores de Tinte"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(bold)$(a)Lima$(): Sílice o Hematítico + $(thing)Hierro$() + $(thing)Soda Ash$()$(li)$(bold)$(b)Azul Claro$(): Sílice + $(thing)Lapislázuli$()$(li)$(bold)$(1)Azul$(): Sílice + $(thing)Cobre$()$(li)$(bold)$(4)Rojo$(): Sílice o Hematítico + $(thing)Estaño$()$(li)$(bold)$(6)Amarillo$(): Sílice o Hematítico + $(thing)Plata$()$(li)$(bold)$(#ef8e38)Naranja$(): Sílice + $(thing)Pirita$()$(li)$(bold)$(5)Magenta$(): Sílice o Hematítico + $(thing)Rubí$()$(li)$(bold)$(d)Rosa$(): Sílice + $(thing)Oro$()$(li)$(bold)$(0)Tintado (Tinted)$(): No Sílice + $(thing)Amatista$()"
+    },
+    {
+      "type": "tfc:table_small",
+      "strings": [
+        {
+          "text": ""
+        },
+        {
+          "text": "C"
+        },
+        {
+          "text": "T"
+        },
+        {
+          "fill": "0xff42f2"
+        },
+        {
+          "fill": "0x8af3ff"
+        },
+        {
+          "fill": "0x526cff"
+        },
+        {
+          "fill": "0xe3e3e3"
+        },
+        {
+          "fill": "0xe69407"
+        },
+        {
+          "fill": "0xc738c9"
+        },
+        {
+          "fill": "0xffe81c"
+        },
+        {
+          "fill": "0x48ff1f"
+        },
+        {
+          "fill": "0xe01414"
+        },
+        {
+          "fill": "0x0c9400"
+        },
+        {
+          "fill": "0x188a9e"
+        },
+        {
+          "fill": "0x7d4f00"
+        },
+        {
+          "fill": "0x6e059c"
+        },
+        {
+          "fill": "0x7d7d7d"
+        },
+        {
+          "fill": "0xbdbdbd"
+        },
+        {
+          "fill": "0x000000"
+        },
+        {
+          "text": "Silica"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Hematitic"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Olivine"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "text": "Volcanic"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3d42a8"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0xb33e3e"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        },
+        {
+          "fill": "0x3eb340"
+        }
+      ],
+      "text": "Disponibilidad según tipo de cristal: «C» indica claro/transparente y «T» opaco/tintado.",
+      "title": "Disponibilidad de Colores",
+      "legend": [
+        {
+          "text": "Can be Crafted",
+          "color": "0x3eb340"
+        },
+        {
+          "text": "Cannot be Crafted",
+          "color": "0xb33e3e"
+        },
+        {
+          "text": "Default Color",
+          "color": "0x3d42a8"
+        }
+      ],
+      "columns": 18,
+      "first_column_width": 35,
+      "column_width": 10,
+      "row_height": 10,
+      "left_buffer": 5,
+      "top_buffer": 15,
+      "draw_background": true
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "lamp_glass",
+      "recipe": "tfc:glassworking/lamp_glass",
+      "text": "El $(thing)Lamp Glass$() es un componente indispensable para fabricar $(l:mechanics/lamps)Lámparas$()."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "jar",
+      "recipe": "tfc:glassworking/jar",
+      "text": "Los $(l:mechanics/jarring)Frascos (Jars)$() también se soplan con vidrio, únicamente a partir de sílice o vidrio hematítico."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "anchor": "glass_bottle",
+      "recipe": "tfc:glassworking/silica_bottle",
+      "text": "Las $(thing)Botellas de Vidrio$() también se soplan y su calidad varía según el tipo de lote usado."
+    },
+    {
+      "type": "tfc:glassworking_recipe",
+      "recipe": "tfc:glassworking/lens",
+      "text": "La $(thing)Lente (Lens)$() sirve para fabricar catalejos, brújulas y sensores de luz diurna."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:glass_batches": 1,
+    "tag:forge:glass_panes": 2,
+    "tag:forge:glass": 4
+  }
+}

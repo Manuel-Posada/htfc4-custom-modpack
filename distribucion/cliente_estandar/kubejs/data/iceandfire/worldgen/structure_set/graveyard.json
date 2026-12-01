@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "iceandfire:graveyard",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 44712661,
+    "spacing": 96,
+    "separation": 56,
+    "climate": {
+      "min_temperature": -5,
+      "max_temperature": 25
+    }
+  }
+}

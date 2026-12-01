@@ -1,0 +1,40 @@
+{
+  "name": "Moldeo de Chocolate",
+  "category": "tfc:tfcchannelcasting",
+  "icon": "tfcchannelcasting:food/milk_chocolate_heart",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Contenido exclusivo con Firmalife instalado. Funde chocolate $(thing)Blanco$(), $(thing)Con Leche$() u $(thing)Oscuro$() en una $(thing)Vessel$() o $(thing)Crucible$() y viértelo en moldes de $(thing)Corazón$(), $(thing)Campana$() o $(thing)Cuchillo$() para obtener bombones rápidos de comer."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfcchannelcasting:clay_knapping/unfired_heart_mold",
+      "text": "Tallado del molde $(thing)Heart Mold$() para bombones en forma de corazón."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si los preparas en su estación estacional duplican su valor nutritivo: $(thing)Corazones$() en febrero ($(thing)Romantic$()), $(thing)Campanas$() en diciembre ($(thing)Festive$()) y $(thing)Cuchillos de Caramelo$() en octubre ($(thing)Scary$())."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También pueden $(thing)rellenarse$(): con $(thing)Mermelada$() suman nutrición de $(thing)Fruta$(), y con $(thing)Alcohol$() conceden efectos beneficiosos."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfcchannelcasting:barrel/fill_with_sweet_liquor",
+      "text": "Los chocolates rellenos de $(thing)Sweet Liquor$() otorgan velocidad."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfcchannelcasting:barrel/fill_with_strong_liquor",
+      "text": "Los chocolates rellenos de $(thing)Strong Liquor$() otorgan resistencia al daño."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfcchannelcasting:barrel/fill_with_whiskey",
+      "text": "Los chocolates rellenos de $(thing)Whiskey$() otorgan celeridad (Haste)."
+    }
+  ],
+  "read_by_default": true
+}

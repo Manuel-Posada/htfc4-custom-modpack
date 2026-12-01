@@ -1,0 +1,105 @@
+{
+  "root_crafts": {
+    "title": { "translate": "skills.tfcc.crafts.root.title" },
+    "description": { "translate": "skills.tfcc.crafts.root.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:stone_pickaxe" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:mining_speed", "value": 0.04, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:stamina", "value": 0.04, "operation": "multiply_base" } }
+    ]
+  },
+  "pick_speed": {
+    "title": { "translate": "skills.tfcc.crafts.pick.title" },
+    "description": { "translate": "skills.tfcc.crafts.pick.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_pickaxe" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:pickaxe_speed", "value": 0.07, "operation": "multiply_base" } }
+    ]
+  },
+  "geology_cap": {
+    "title": { "translate": "skills.tfcc.crafts.geo_cap.title" },
+    "description": { "translate": "skills.tfcc.crafts.geo_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:emerald" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:fortune", "value": 0.75, "operation": "addition" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:pickaxe_speed", "value": 0.10, "operation": "multiply_base" } }
+    ]
+  },
+  "timber_hull": {
+    "title": { "translate": "skills.tfcc.crafts.axe.title" },
+    "description": { "translate": "skills.tfcc.crafts.axe.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_axe" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:axe_speed", "value": 0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:shovel_speed", "value": 0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "shipwright_cap": {
+    "title": { "translate": "skills.tfcc.crafts.ship_cap.title" },
+    "description": { "translate": "skills.tfcc.crafts.ship_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:oak_boat" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "forge:block_reach", "value": 0.75, "operation": "addition" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:breaking_speed", "value": 0.10, "operation": "multiply_base" } }
+    ]
+  },
+  "sprinter": {
+    "title": { "translate": "skills.tfcc.crafts.sprint.title" },
+    "description": { "translate": "skills.tfcc.crafts.sprint.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:leather_boots" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:sprinting_speed", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:fall_reduction", "value": 0.08, "operation": "multiply_base" } }
+    ]
+  },
+  "mountaineer_cap": {
+    "title": { "translate": "skills.tfcc.crafts.mount_cap.title" },
+    "description": { "translate": "skills.tfcc.crafts.mount_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:feather" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:jump", "value": 0.12, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "forge:step_height_addition", "value": 0.5, "operation": "addition" } }
+    ]
+  },
+  "smith_care": {
+    "title": { "translate": "skills.tfcc.crafts.smith.title" },
+    "description": { "translate": "skills.tfcc.crafts.smith.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:anvil" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:repair_cost", "value": -0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:experience", "value": 0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "artisan_cap": {
+    "title": { "translate": "skills.tfcc.crafts.artisan_cap.title" },
+    "description": { "translate": "skills.tfcc.crafts.artisan_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:smithing_table" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:fortune", "value": 0.5, "operation": "addition" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:repair_cost", "value": -0.15, "operation": "multiply_base" } }
+    ]
+  },
+  "gastronomy": {
+    "title": { "translate": "skills.tfcc.crafts.food.title" },
+    "description": { "translate": "skills.tfcc.crafts.food.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:bread" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:consuming_speed", "value": 0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:stamina", "value": 0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "survivor_cap": {
+    "title": { "translate": "skills.tfcc.crafts.surv_cap.title" },
+    "description": { "translate": "skills.tfcc.crafts.surv_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:cooked_beef" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:natural_regeneration", "value": 0.12, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "forge:swim_speed", "value": 0.15, "operation": "multiply_base" } }
+    ]
+  }
+}

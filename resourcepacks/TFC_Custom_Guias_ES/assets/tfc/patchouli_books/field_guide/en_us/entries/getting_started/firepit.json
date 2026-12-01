@@ -1,0 +1,123 @@
+{
+  "name": "El Fuego (Firepit)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:firepit",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "firestarter",
+      "text": "El $(thing)fuego$() es vital para sobrevivir. Primero fabrica un $(thing)Firestarter$() y mantén pulsado $(item)$(k:key.use)$() apuntando al suelo; tras unos instantes saldrá humo y prenderá llama (puede requerir varios intentos)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/firestarter",
+      "text": "El [Firestarter] se fabrica fácilmente con dos palos en diagonal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para crear una hoguera ($(thing)Firepit$()), arroja ($(item)$(k:key.drop)$()) sobre el mismo bloque: $(bold)1 tronco ([Log])$(), $(bold)3 palos ([Stick])$() y opcionalmente hasta 5 piezas de yesca (como [Straw], papel o piñas, +10% de éxito cada una). Luego usa el [Firestarter] sobre ese bloque.",
+      "title": "Firepit"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:firepit[lit=true]"
+        }
+      },
+      "name": "",
+      "text": "Si tiene éxito, se formará una [Firepit] encendida.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al abrir la [Firepit]: a la izquierda tienes 4 ranuras verticales de combustible (troncos, [Peat] o manojos de palos van arriba y se consumen abajo), en el centro el medidor de $(thing)Temperatura$(), y a la derecha la ranura para $(l:mechanics/heating)calentar$() ítems."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/firepit.png"
+      ],
+      "text": "Interfaz de la Firepit.",
+      "border": false
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/torch_from_stick",
+      "text": "Calentar un [Stick] produce dos antorchas ($(thing)Torch$()). Recuerda que las antorchas se apagan con el tiempo y pueden reencenderse con un [Firestarter] u otra antorcha."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfc:heating/cod",
+      "text": "La hoguera también sirve para $(thing)cocinar comida$(), alargando su vida útil antes de $(l:mechanics/decay)pudrirse$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Puedes apagar una [Firepit] con una pala.$(br2)Además, puedes mejorarla colocando encima una $(thing)Wrought Iron Grill$() (parrilla) o una $(thing)Ceramic Pot$() (olla). Para retirarlas en frío, usa $(item)$(k:key.sneak)$() + $(item)$(k:key.use)$()."
+    },
+    {
+      "type": "tfc:multimultiblock",
+      "text": "Una [Firepit] equipada con [Grill] o con [Pot].",
+      "multiblocks": [
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:firepit"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:grill"
+          }
+        },
+        {
+          "pattern": [
+            [
+              "X"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "mapping": {
+            "X": "tfc:pot"
+          }
+        }
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada combustible tiene distinta pureza: hojas secas o piñas generan mucho humo y poco calor, mientras que los troncos (salvo el pino) ofrecen fuego limpio y caliente."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "tfc:firepit": 0,
+    "tfc:torch": 6,
+    "minecraft:torch": 6
+  }
+}

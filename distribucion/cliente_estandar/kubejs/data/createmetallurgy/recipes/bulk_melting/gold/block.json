@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:bulk_melting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/gold"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "forge:storage_blocks/gold"
+    }
+  ],
+  "maxHeatRequirement": 50,
+  "minHeatRequirement": 6,
+  "processingTime": 200,
+  "results": [
+    {
+      "amount": 900,"fluid": "tfc:metal/gold"
+    }
+  ]
+}

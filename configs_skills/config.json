@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "show_warnings": true,
+  "categories": [
+    "combat_marksman",
+    "crafts_survival",
+    "arcane_paths"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:melting",
+  "conditions":[
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:andesite_alloy/25"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:andesite_alloy/25"
+    }
+  ],
+  "processingTime": 80,
+  "results": [
+    {
+      "amount": 25,
+      "fluid": "kubejs:andesite_alloy"
+    }
+  ]
+}

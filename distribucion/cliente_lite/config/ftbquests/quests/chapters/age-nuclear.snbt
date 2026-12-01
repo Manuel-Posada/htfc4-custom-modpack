@@ -1,0 +1,1361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age-nuclear"
+	group: "4B506126B0B8AA84"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			"tfc:item_heat": {
+				heat: 0.0f
+				ticks: 0L
+			}
+		}
+		id: "tfc:metal/rod/bismuth_bronze"
+	}
+	id: "1266E52CD9D4503A"
+	images: [
+		{
+			click: "https://wiki.aidancbrady.com/wiki/Fusion_Reactor"
+			dependency: "000000000000090A"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.2e8e774c96}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			click: "https://wiki.aidancbrady.com/wiki/Industrial_Turbine"
+			dependency: "000000000000093F"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.2e8e774c96}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 1.5d
+			y: -8.5d
+		}
+		{
+			click: "https://wiki.aidancbrady.com/wiki/Fusion_Reactor"
+			dependency: "000000000000093F"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.2e8e774c96}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			click: "https://wiki.aidancbrady.com/wiki/Supercritical_Phase_Shifter"
+			dependency: "0000000000000938"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.2e8e774c96}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 2.5d
+			y: -10.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["01EEA610B8226679"]
+			dependency_requirement: "one_completed"
+			description: [
+				""
+				"{ftbquests.tfcc.q.926e9cac24}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:raw_uranium"
+			id: "68F46344FDCA4DAE"
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				id: "6BAEF947486634D8"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.76971d919f}"
+			x: -1.6d
+			y: 0.8d
+		}
+		{
+			dependencies: ["000000000000093F"]
+			description: [
+				"{ftbquests.tfcc.q.078b936295}"
+				""
+				"{ftbquests.tfcc.q.1620919b4c}"
+				""
+				"{ftbquests.tfcc.q.c19fcc0c7e}"
+			]
+			hide_until_deps_visible: true
+			id: "00000000000008CE"
+			size: 0.75d
+			tasks: [{
+				id: "00000000000008CF"
+				item: "mekanism:radioactive_waste_barrel"
+				type: "item"
+			}]
+			x: -0.375d
+			y: -5.625d
+		}
+		{
+			dependencies: ["000000000000093F"]
+			description: ["{ftbquests.tfcc.q.7da39b0309}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "mekanism:hazmat_gown"
+			}
+			id: "0000000000000892"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0000000000000893"
+					item: {
+						Count: 1
+						id: "mekanism:hazmat_mask"
+						tag: {
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0000000000000894"
+					item: {
+						Count: 1
+						id: "mekanism:hazmat_gown"
+						tag: {
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0000000000000895"
+					item: {
+						Count: 1
+						id: "mekanism:hazmat_pants"
+						tag: {
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0000000000000896"
+					item: {
+						Count: 1
+						id: "mekanism:hazmat_boots"
+						tag: {
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.3960770c61}"
+			x: 2.25d
+			y: -5.625d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: [
+				"{ftbquests.tfcc.q.90f9cfd41d}"
+				""
+				"{ftbquests.tfcc.q.6c09462ae5}"
+				""
+				"{ftbquests.tfcc.q.cf3b42eb0f}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:induction_port"
+			id: "0000000000000930"
+			tasks: [
+				{
+					count: 34L
+					id: "0000000000000931"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0000000000000932"
+					item: "mekanism:induction_port"
+					type: "item"
+				}
+				{
+					id: "73F34EBB5B866E32"
+					item: "mekanism:basic_induction_cell"
+					type: "item"
+				}
+				{
+					id: "081AA2BA5E10DF5C"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b5f23b1f5f}"
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.6359047903}"
+				""
+				"{ftbquests.tfcc.q.e9171dbe29}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:thermal_evaporation_controller"
+			id: "0000000000000933"
+			tasks: [
+				{
+					count: 217L
+					id: "0000000000000935"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+				{
+					id: "0000000000000936"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0000000000000937"
+					item: "mekanism:thermal_evaporation_valve"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7697F26F778AEFE7"
+					item: "mekanism:dust_lithium"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.d7b96d4142}"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000000090A"]
+			description: [
+				"{ftbquests.tfcc.q.69790859ee}"
+				""
+				"{ftbquests.tfcc.q.37c9c5d8e8}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanismgenerators:control_rod_assembly"
+			id: "000000000000093F"
+			tasks: [
+				{
+					count: 62L
+					id: "0000000000000940"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "0000000000000941"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "0000000000000942"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "0000000000000943"
+					item: "mekanismgenerators:reactor_glass"
+					type: "item"
+				}
+				{
+					id: "0000000000000944"
+					item: "mekanismgenerators:fission_reactor_logic_adapter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0000000000000945"
+					item: "mekanismgenerators:fission_reactor_port"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.fbc6d1b1c0}"
+			x: 1.0d
+			y: -5.625d
+		}
+		{
+			dependencies: ["000000000000093F"]
+			description: ["{ftbquests.tfcc.q.34bf3eb1f9}"]
+			hide_until_deps_visible: true
+			icon: "mekanismgenerators:rotational_complex"
+			id: "1A8E113CE242F980"
+			tasks: [
+				{
+					count: 94L
+					id: "7EFCED42F0F8B232"
+					item: "mekanismgenerators:turbine_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4BE66A55A545E92B"
+					item: "mekanismgenerators:turbine_valve"
+					type: "item"
+				}
+				{
+					count: 58L
+					id: "103D62E0B9F1777B"
+					item: "mekanism:structural_glass"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5A5D1360FD87D4C6"
+					item: "mekanismgenerators:turbine_rotor"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "6834398CA5E8ECA7"
+					item: "mekanismgenerators:turbine_blade"
+					type: "item"
+				}
+				{
+					id: "7F73B383D5C57D58"
+					item: "mekanismgenerators:rotational_complex"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "5DD421965D839417"
+					item: "mekanismgenerators:saturating_condenser"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "550DDE90DEBC18A3"
+					item: "mekanism:pressure_disperser"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "13BE0830AEB5604C"
+					item: "mekanismgenerators:electromagnetic_coil"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "3D4B379D1B996E84"
+					item: "mekanismgenerators:turbine_vent"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8fa876e807}"
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["000000000000093F"]
+			description: [
+				"{ftbquests.tfcc.q.0fd7ffdff7}"
+				""
+				"{ftbquests.tfcc.q.d3b5310ac3}"
+				"{ftbquests.tfcc.q.cfc8e0c301}"
+				"{ftbquests.tfcc.q.9deea08b20}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanismgenerators:fusion_reactor_port"
+			id: "0000000000000938"
+			tasks: [
+				{
+					id: "0000000000000939"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					id: "000000000000093A"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "000000000000093B"
+					item: "mekanismgenerators:reactor_glass"
+					type: "item"
+				}
+				{
+					id: "000000000000093C"
+					item: "mekanismgenerators:fusion_reactor_logic_adapter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "000000000000093D"
+					item: "mekanismgenerators:fusion_reactor_port"
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "000000000000093E"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					type: "item"
+				}
+				{
+					id: "000000000000094A"
+					item: {
+						Count: 1
+						id: "mekanismgenerators:hohlraum"
+						tag: {
+							mekData: {
+								GasTanks: [{
+									Tank: 0b
+									stored: {
+										amount: 10L
+										gasName: "mekanismgenerators:fusion_fuel"
+									}
+								}]
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.0a02da609c}"
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0000000000000938"]
+			description: ["{ftbquests.tfcc.q.ab2122d83c}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:supercharged_coil"
+			id: "000000000000094B"
+			tasks: [
+				{
+					count: 92L
+					id: "000000000000094C"
+					item: "mekanism:sps_casing"
+					type: "item"
+				}
+				{
+					count: 118L
+					id: "000000000000094D"
+					item: "mekanism:structural_glass"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "000000000000094E"
+					item: "mekanism:supercharged_coil"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "000000000000094F"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.ba08b35f80}"
+			x: 2.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0000000000000914"]
+			description: ["{ftbquests.tfcc.q.073baf9588}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:chemical_dissolution_chamber"
+			id: "0000000000000902"
+			tasks: [
+				{
+					id: "0000000000000903"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+				{
+					id: "1B1FE9FB64A84396"
+					item: "mekanism:fluorite_gem"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.7905c95c72}"
+				"{ftbquests.tfcc.q.c4312a42ce}"
+			]
+			hide_until_deps_visible: true
+			id: "0000000000000904"
+			tasks: [{
+				id: "0000000000000905"
+				item: "mekanism:chemical_washer"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0000000000000916"]
+			description: [
+				"{ftbquests.tfcc.q.41eb88e201}"
+				"{ftbquests.tfcc.q.76b1169043}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:chemical_infuser"
+			id: "0000000000000910"
+			tasks: [
+				{
+					id: "0000000000000911"
+					item: "mekanism:chemical_infuser"
+					type: "item"
+				}
+				{
+					id: "11F6DED7325E3EB4"
+					item: "mekanism:uranium_hexafluoride_bucket"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: ["{ftbquests.tfcc.q.1767ac43c6}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "000000000000090C"
+			tasks: [
+				{
+					id: "000000000000090D"
+					item: "mekanism:pressurized_reaction_chamber"
+					type: "item"
+				}
+				{
+					id: "1DF130A02DA309D9"
+					item: "mekanism:substrate"
+					type: "item"
+				}
+				{
+					id: "6617F49CA7696DC4"
+					item: "mekanism:hdpe_pellet"
+					type: "item"
+				}
+				{
+					id: "671EA94ECF5D9375"
+					item: "tfc:powder/sulfur"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.4a377b8f8b}"
+				"{ftbquests.tfcc.q.87a9753dca}"
+			]
+			hide_until_deps_visible: true
+			id: "00000000000008EA"
+			tasks: [{
+				id: "00000000000008EB"
+				item: "mekanism:purification_chamber"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0000000000000933"]
+			description: [
+				"{ftbquests.tfcc.q.6675bf99f2}"
+				""
+				"{ftbquests.tfcc.q.63afdc6ffc}"
+			]
+			hide_until_deps_visible: true
+			id: "0000000000000906"
+			tasks: [{
+				id: "0000000000000907"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.c732f4e61c}"
+				"{ftbquests.tfcc.q.cd1e994eb7}"
+			]
+			hide_until_deps_visible: true
+			id: "000000000000090E"
+			tasks: [{
+				id: "000000000000090F"
+				item: "mekanism:chemical_injection_chamber"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.0bc8648ded}"
+				"{ftbquests.tfcc.q.6bc42a8de3}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:enrichment_chamber"
+			id: "00000000000008EE"
+			tasks: [
+				{
+					id: "00000000000008EF"
+					item: "mekanism:enrichment_chamber"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "433F1A72DC8E4182"
+					item: "mekanism:yellow_cake_uranium"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4A4B9895D57A34E4"]
+			description: ["{ftbquests.tfcc.q.3e955fb3fc}"]
+			hide_until_deps_visible: true
+			id: "00000000000008E2"
+			tasks: [{
+				id: "00000000000008E3"
+				item: "mekanism:antiprotonic_nucleosynthesizer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["00000000000008C1"]
+			description: ["{ftbquests.tfcc.q.abe2ca60df}"]
+			hide_until_deps_visible: true
+			id: "00000000000008C4"
+			tasks: [{
+				id: "00000000000008C5"
+				item: "mekanism:qio_drive_base"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0000000000000948"]
+			description: ["{ftbquests.tfcc.q.9e6346b4b5}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:qio_drive_array"
+			id: "00000000000008C1"
+			tasks: [
+				{
+					id: "00000000000008C2"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+				{
+					id: "00000000000008C3"
+					item: "mekanism:qio_dashboard"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["000000000000090C"]
+			description: ["{ftbquests.tfcc.q.9312ac541a}"]
+			hide_until_deps_visible: true
+			id: "00000000000008CC"
+			tasks: [{
+				count: 32L
+				id: "00000000000008CD"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.69c3b03f65}"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["00000000000008F6"]
+			description: [
+				"{ftbquests.tfcc.q.0067851057}"
+				""
+				"{ftbquests.tfcc.q.8128f4e7d6}"
+			]
+			hide_until_deps_visible: true
+			id: "0000000000000948"
+			tasks: [{
+				id: "0000000000000949"
+				item: "mekanism:pellet_polonium"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0000000000000948"]
+			description: ["{ftbquests.tfcc.q.7fa8205264}"]
+			hide_until_deps_visible: true
+			id: "36D86F3E65554DF4"
+			tasks: [{
+				id: "456D3AAF058435EE"
+				item: "mekanism:modification_station"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["000000000000093F"]
+			description: ["{ftbquests.tfcc.q.e2435a6daf}"]
+			id: "00000000000008F6"
+			tasks: [{
+				id: "00000000000008F7"
+				item: "mekanism:solar_neutron_activator"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["00000000000008CC"]
+			hide_until_deps_visible: true
+			id: "4F1F15BEC0AB428B"
+			tasks: [{
+				id: "4171D45EBC771DBE"
+				item: {
+					Count: 1
+					id: "mekanism:hdpe_elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["00000000000008C1"]
+			description: ["{ftbquests.tfcc.q.cd9597149a}"]
+			hide_until_deps_visible: true
+			id: "00000000000008DC"
+			tasks: [
+				{
+					id: "00000000000008DD"
+					item: "mekanism:qio_importer"
+					type: "item"
+				}
+				{
+					id: "00000000000008DE"
+					item: "mekanism:qio_exporter"
+					type: "item"
+				}
+				{
+					id: "00000000000008DF"
+					item: "mekanism:qio_redstone_adapter"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4F1F15BEC0AB428B"]
+			description: ["{ftbquests.tfcc.q.c2bed83fed}"]
+			hide_until_deps_visible: true
+			id: "0911324582B6823E"
+			tasks: [{
+				id: "5CF64C0FB8E8C5A7"
+				item: "mekanism:module_elytra_unit"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["00000000000008F0"]
+			description: ["{ftbquests.tfcc.q.d74ce8c731}"]
+			hide_until_deps_visible: true
+			id: "022B48C17014A9F7"
+			tasks: [
+				{
+					count: 8L
+					id: "073FB78E25F6D0F7"
+					item: "mekanism:ingot_refined_obsidian"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "79AE4BF61B2BDCB0"
+					item: "mekanism:ingot_refined_glowstone"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.f2adc26dc2}"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["29DAB5A71797C328"]
+			description: ["{ftbquests.tfcc.q.1b3f9ad202}"]
+			hide_until_deps_visible: true
+			id: "00000000000008F0"
+			tasks: [{
+				id: "00000000000008F1"
+				item: "mekanism:osmium_compressor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0000000000000910"]
+			description: ["{ftbquests.tfcc.q.214abde143}"]
+			hide_until_deps_visible: true
+			id: "000000000000090A"
+			tasks: [{
+				id: "000000000000090B"
+				item: "mekanism:isotopic_centrifuge"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			hide_until_deps_visible: true
+			id: "29DAB5A71797C328"
+			tasks: [{
+				id: "6C567E0B9F27FB11"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["00000000000008EE"]
+			description: [
+				"{ftbquests.tfcc.q.2dc327ab60}"
+				"{ftbquests.tfcc.q.64b69030e4}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:chemical_oxidizer"
+			id: "0000000000000916"
+			tasks: [
+				{
+					id: "0000000000000917"
+					item: "mekanism:chemical_oxidizer"
+					type: "item"
+				}
+				{
+					id: "656284B935E30735"
+					item: "mekanism:uranium_oxide_bucket"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["00000000000008EE"]
+			description: ["{ftbquests.tfcc.q.36f2721866}"]
+			hide_until_deps_visible: true
+			id: "0000000000000914"
+			tasks: [{
+				id: "0000000000000915"
+				item: "mekanism:rotary_condensentrator"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["00000000000008EE"]
+			description: [
+				"{ftbquests.tfcc.q.1d17336bf9}"
+				"{ftbquests.tfcc.q.d74b461d57}"
+			]
+			hide_until_deps_visible: true
+			id: "00000000000008FE"
+			tasks: [{
+				id: "00000000000008FF"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: ["{ftbquests.tfcc.q.21635d1e22}"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "00000000000008F8"
+			tasks: [{
+				count: 2L
+				id: "00000000000008F9"
+				item: "mekanism:quantum_entangloporter"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.34292d2ae1}"
+				"{ftbquests.tfcc.q.f2124217d7}"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "74BCE9E73DCDF3E0"
+			tasks: [{
+				id: "22A87938CC3C9A37"
+				item: "mekanism:robit"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.fa14ea62a6}"
+				""
+				"{ftbquests.tfcc.q.b3c738e5e2}"
+				""
+				"{ftbquests.tfcc.q.c3ae87d6dd}"
+				""
+				"{ftbquests.tfcc.q.e9719d9ba9}"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "00000000000008B5"
+			shape: "circle"
+			tasks: [
+				{
+					id: "00000000000008B6"
+					item: "mekanism:dosimeter"
+					type: "item"
+				}
+				{
+					id: "5CE2FDA91AE62C6A"
+					item: "mekanism:geiger_counter"
+					type: "item"
+				}
+				{
+					id: "4EC635AF800457AC"
+					item: "mekanism:configuration_card"
+					type: "item"
+				}
+				{
+					id: "5BE3A58AA9880260"
+					item: "mekanism:cardboard_box"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c337e63c29}"
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: [
+				"{ftbquests.tfcc.q.b8d15425a4}"
+				"{ftbquests.tfcc.q.f6f6dbd593}"
+				"{ftbquests.tfcc.q.7f7c93555b}"
+				"{ftbquests.tfcc.q.70b2001d2c}"
+				"{ftbquests.tfcc.q.3693a447de}"
+				"{ftbquests.tfcc.q.72c9d8fb30}"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "00000000000008DA"
+			tasks: [
+				{
+					id: "00000000000008DB"
+					item: "mekanism:upgrade_speed"
+					type: "item"
+				}
+				{
+					id: "31BA000021171CE8"
+					item: "mekanism:upgrade_energy"
+					type: "item"
+				}
+				{
+					id: "4641C869EB874FD3"
+					item: "mekanism:upgrade_filter"
+					type: "item"
+				}
+				{
+					id: "2D1C8C1A3DFF5697"
+					item: "mekanism:upgrade_muffling"
+					type: "item"
+				}
+				{
+					id: "578AB692CA818E7E"
+					item: "mekanism:upgrade_gas"
+					type: "item"
+				}
+				{
+					id: "0B7247C5F33209BD"
+					item: "mekanism:upgrade_anchor"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: ["{ftbquests.tfcc.q.c6222c00a3}"]
+			hide_until_deps_visible: true
+			id: "000000000000092C"
+			tasks: [{
+				id: "000000000000092D"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: [
+				"{ftbquests.tfcc.q.ec2839d0a3}"
+				""
+				"{ftbquests.tfcc.q.c7ff077bf7}"
+			]
+			hide_until_deps_visible: true
+			id: "0000000000000928"
+			tasks: [{
+				id: "0000000000000929"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["68F46344FDCA4DAE"]
+			description: ["{ftbquests.tfcc.q.427c05a453}"]
+			hide_until_deps_visible: true
+			id: "08EA1793E35C9E60"
+			tasks: [{
+				id: "5CD21B84DFF951A0"
+				title: "{ftbquests.tfcc.q.2f11c6f6d3}"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: ["{ftbquests.tfcc.q.0098806f63}"]
+			hide_until_deps_visible: true
+			id: "000000000000092A"
+			tasks: [{
+				id: "000000000000092B"
+				item: "mekanismgenerators:bio_generator"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: ["{ftbquests.tfcc.q.987c641c74}"]
+			hide_until_deps_visible: true
+			id: "0000000000000924"
+			tasks: [{
+				id: "0000000000000925"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: ["{ftbquests.tfcc.q.566891e519}"]
+			hide_until_deps_visible: true
+			id: "000000000000092E"
+			tasks: [{
+				id: "000000000000092F"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000924"]
+			description: ["{ftbquests.tfcc.q.7442d68ddb}"]
+			hide_until_deps_visible: true
+			id: "0000000000000926"
+			tasks: [{
+				id: "0000000000000927"
+				item: "mekanismgenerators:advanced_solar_generator"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0000000000000948"]
+			description: ["{ftbquests.tfcc.q.4f024bbf05}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "mekanism:mekasuit_bodyarmor"
+				tag: {
+					mekData: {
+						EnergyContainers: [{
+							Container: 0b
+							stored: "16000000"
+						}]
+					}
+				}
+			}
+			id: "397EC47190CFD4D8"
+			tasks: [
+				{
+					id: "0F0CC6F5AEC61AD5"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "74E6E3BC9639CC06"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "56D0979DB72C814F"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "2C18A134E4BA00EE"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bea9ede0c4}"
+			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0000000000000948"]
+			description: ["{ftbquests.tfcc.q.99067a9959}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:module_jetpack_unit"
+			id: "27EFB41933784BCB"
+			tasks: [{
+				id: "12C233E5D23B1F5F"
+				item: "mekanism:module_energy_unit"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.bea9ede0c4}"
+			x: -4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["0000000000000948"]
+			description: ["{ftbquests.tfcc.q.baff6439e2}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mekanism:meka_tool"
+				tag: {
+					mekData: {
+						EnergyContainers: [{
+							Container: 0b
+							stored: "16000000"
+						}]
+					}
+				}
+			}
+			id: "107DA0BD545A710D"
+			tasks: [
+				{
+					id: "522D23D740037E38"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "53089BC64CC46250"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "06300EEA4A52919D"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "2AD177D71A275855"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.6cad93b21b}"
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0000000000000904"]
+			description: [
+				"{ftbquests.tfcc.q.7cd44fa36a}"
+				"{ftbquests.tfcc.q.6af08185a3}"
+			]
+			hide_until_deps_visible: true
+			id: "64DA37CD766D9E81"
+			tasks: [{
+				id: "25CE4AE177900F9E"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["000000000000094B"]
+			description: [
+				"{ftbquests.tfcc.q.3fb2c114fc}"
+				""
+			]
+			hide_until_deps_visible: true
+			id: "4A4B9895D57A34E4"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{ftbquests.tfcc.q.7d0d16c001}"
+			tasks: [{
+				id: "37A2C4E7CC0BFF40"
+				item: "mekanism:pellet_antimatter"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["08EA1793E35C9E60"]
+			description: [
+				"{ftbquests.tfcc.q.167a2a6432}"
+				"{ftbquests.tfcc.q.99fa5a80d2}"
+			]
+			hide_until_deps_visible: true
+			icon: "fluxnetworks:flux_dust"
+			id: "02D72792518B0869"
+			tasks: [
+				{
+					id: "4780E1D70B80B9A9"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+				{
+					id: "7EA3C274E4E29049"
+					item: "fluxnetworks:flux_core"
+					type: "item"
+				}
+				{
+					id: "5CB02B5F3D3284DC"
+					item: "fluxnetworks:flux_block"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.5235ad43d0}"
+			x: -7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["02D72792518B0869"]
+			description: [
+				"{ftbquests.tfcc.q.fc027cb4a6}"
+				"{ftbquests.tfcc.q.f7d89ea830}"
+				"{ftbquests.tfcc.q.c6abafa1fe}"
+				"{ftbquests.tfcc.q.3aa7780797}"
+			]
+			hide_until_deps_visible: true
+			id: "438362F4E701F674"
+			tasks: [
+				{
+					id: "670BF8863AAB1C46"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+				{
+					id: "2DDF7DE81BB4365A"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+				{
+					id: "7EA3363F1AD91A03"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+				{
+					id: "61A4FDFA27248FA6"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1c30b35b12}"
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["022B48C17014A9F7"]
+			description: ["{ftbquests.tfcc.q.fedbd75037}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:digital_miner"
+			id: "68DAEC03700BA513"
+			tasks: [{
+				id: "203B39702F058E09"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.1b8d2d6a1c}"
+			x: 5.0d
+			y: -2.0d
+		}
+	]
+	title: "{ftbquests.tfcc.q.ecdcbc52b0}"
+}

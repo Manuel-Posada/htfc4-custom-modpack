@@ -1,0 +1,11 @@
+{
+  "ingredient": {
+    "item": "iceandfire:frost_stew"
+  },
+  "hunger": 5,
+  "saturation": 2.5,
+  "decay_modifier": 2.5,
+  "protein": 2.0,
+  "vegetables": 1.5,
+  "water": 20.0
+}

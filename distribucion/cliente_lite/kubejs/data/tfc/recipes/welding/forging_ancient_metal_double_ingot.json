@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "cataclysm:ancient_metal_ingot"
+  },
+  "second_input": {
+    "item": "cataclysm:ancient_metal_ingot"
+  },
+  "tier": 5,
+  "result": {
+    "item": "kubejs:ancient_metal_double_ingot"
+  }
+}

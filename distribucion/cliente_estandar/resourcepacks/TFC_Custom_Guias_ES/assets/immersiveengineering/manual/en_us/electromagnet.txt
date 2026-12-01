@@ -1,0 +1,4 @@
+Electroimán
+Atracción Controlada
+<&recipe>Un [Electromagnet] es una bobina enrollada sobre un núcleo ferromagnético que genera un campo magnético al recibir corriente eléctrica, atrayendo los objetos cercanos.
+Funciona de forma continua mientras tenga energía, y puede desactivarse con señal de redstone (o invertirse usando agacharse + click derecho con el [Engineer's Screwdriver]).

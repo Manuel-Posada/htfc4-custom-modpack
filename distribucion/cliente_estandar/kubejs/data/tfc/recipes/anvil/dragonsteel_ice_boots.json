@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "kubejs:dragonsteel_ice_double_ingot"
+  },
+  "result": {
+    "item": "kubejs:unfinished_dragonsteel_ice_boots"
+  },
+  "tier": 6,
+  "rules": [
+    "bend_last",
+    "bend_second_last",
+    "shrink_third_last"
+  ],
+  "apply_forging_bonus": false
+}

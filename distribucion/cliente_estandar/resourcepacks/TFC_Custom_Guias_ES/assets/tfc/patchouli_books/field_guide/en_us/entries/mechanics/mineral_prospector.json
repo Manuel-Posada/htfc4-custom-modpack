@@ -1,0 +1,39 @@
+{
+  "name": "¿Dónde Están los Minerales?",
+  "category": "tfc:mechanics",
+  "icon": "precisionprospecting:metal/mineral_prospector/copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Buscas minerales no metálicos como $(thing)yeso (gypsum)$(), $(thing)caolinita (kaolinite)$() o $(thing)grafito (graphite)$() para tu $(l:mechanics/blast_furnace)Alto Horno$() pero solo detectas metales? El $(thing)Mineral Prospector$() está diseñado para eso."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/mineral_prospector/bismuth_bronze",
+      "title": "Mineral Prospector",
+      "text": "Es una variante del $(l:mechanics/prospecting)Prospector's Pick$() clásico que ignora los metales e informa únicamente de $(t:Menas no metálicas)minerales$() en un área de 45x45x45 centrada en el bloque inspeccionado."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/mineral_prospector_head_mold",
+      "text": "Su molde de arcilla se talla como se muestra arriba y se cuece igual que el resto de herramientas."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/mineral_prospector/bronze_head",
+      "text": "La cabeza del Mineral Prospector también puede forjarse desde un $(thing)lingote doble$() de metal en el $(l:mechanics/anvils)Yunque$() y unirse con un palo."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/mineral_prospector/bismuth_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/copper": 1,
+    "precisionprospecting:metal/mineral_prospector/wrought_iron": 1,
+    "precisionprospecting:metal/mineral_prospector/steel": 1,
+    "precisionprospecting:metal/mineral_prospector/black_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/blue_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/red_steel": 1
+  }
+}

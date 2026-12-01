@@ -1,0 +1,6 @@
+{
+  "name": "Sacos y Contenedores (Sacks 'N Such)",
+  "description": "Sacos de cuero, alforjas, bolsas de minerales y recolección automática (tecla Ctrl+P).",
+  "icon": "sns:textures/item/icon/leather_sack.png",
+  "sortnum": 3
+}

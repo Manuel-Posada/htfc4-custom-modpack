@@ -1,0 +1,1026 @@
+{
+  "ac_root": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/wheat_bread"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "ac_crop_1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hoe/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_crop_2": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hoe/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_crop_3": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:compost"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_crop_4": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hoe/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ac_crop_5": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfcfertigation:drip_irrigation_rack"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ac_crop_6": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_crop_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfcfertigation:fertigation_injector"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ac_cook_1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:cutting_board"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cook_2": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cook_3": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:skillet"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cook_4": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/cooked_beef"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cook_5": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "farmersdelight:stove"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cook_6": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cook_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/red_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ac_med_1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_agri_heal_1",
+          "lock_command": "tag @s remove tfcc_agri_heal_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_med_2": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:plaster"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_agri_heal_2",
+          "lock_command": "tag @s remove tfcc_agri_heal_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_med_3": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_agri_heal_3",
+          "lock_command": "tag @s remove tfcc_agri_heal_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_med_4": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "kubejs:healing_paste"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_agri_heal_4",
+          "lock_command": "tag @s remove tfcc_agri_heal_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_med_5": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_med_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:milk_bucket"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ac_ranch_1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_ranch_2": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:saddle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_ranch_3": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_ranch_4": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "iceandfire:dragon_horn"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_ranch_5": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_ranch_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ac_bn1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/red_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_bn2": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfcfertigation:compost_tea_bucket"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_bn3": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bn3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/scythe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ac_bw": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:seeds/wheat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_be": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/cooked_mutton"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_bs1": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hoe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ac_cap": {
+    "title": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.agronomy_cooking.ac_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hoe/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

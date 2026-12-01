@@ -1,0 +1,1166 @@
+{
+  "mm_root": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "mm_pick_1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_pick_2": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/bismuth_bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_pick_3": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_pick_4": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_pick_5": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "mm_pick_6": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/blue_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "mm_pick_7": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_7.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_pick_7.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/red_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_exc_1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shovel/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_exc_2": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shovel/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_exc_3": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shovel/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_exc_4": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shovel/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:step_height_addition",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "mm_exc_5": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shovel/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_exc_6": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_exc_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/pickaxe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:shovel_speed",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_str_1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_mine_str_1",
+          "lock_command": "tag @s remove tfcc_mine_str_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_str_2": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_mine_str_2",
+          "lock_command": "tag @s remove tfcc_mine_str_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_str_3": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_mine_str_3",
+          "lock_command": "tag @s remove tfcc_mine_str_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_str_4": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_mine_str_4",
+          "lock_command": "tag @s remove tfcc_mine_str_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_str_5": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/tuyere/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.04,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "mm_str_6": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_str_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "createmetallurgy:industrial_crucible"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_smelt_1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/propick/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "mm_smelt_2": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/propick/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_smelt_3": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:bloomery"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_smelt_4": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:crucible"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_smelt_5": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/propick/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_smelt_6": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_smelt_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "iceandfire:dragonforge_fire_core_disabled"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_fort_1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:gem/amethyst"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_fort_2": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:gem/ruby"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_fort_3": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:gem/diamond"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_fort_4": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_fort_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:gem/emerald"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "mm_bw": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_be": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:powder/flux"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_bs1": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "mm_cap": {
+    "title": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.mining_metallurgy.mm_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "iceandfire:dragonsteel_fire_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:pickaxe_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

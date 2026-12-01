@@ -1,0 +1,8 @@
+Aldeanos Ingenieros
+Especialistas Técnicos
+En las aldeas puedes encontrar especialistas con mesas de trabajo de ingeniería:<np>
+<&engineer>El §lIngeniero Estructural§r (mesa: §2Turntable§r) comercia madera tratada, andamios y hormigón.<np>
+<&machinist>El §lMaquinista§r (mesa: §2Engineer's Crafting Table§r) ofrece martillos, cajas de herramientas, cabezales de perforación y planos de electrodos.<np>
+<&electrician>El §lElectricista§r (mesa: §2Engineer's Circuit Table§r) vende alicates, bobinas y trajes de Faraday.<np>
+<&gunsmith>El §lArmero§r (mesa: §2Engineer's Workbench§r) ofrece munición y mejoras para el <link;revolver;Revolver;start>.<np>
+<&outfitter>El §lSastre Industrial§r (mesa: §2Shader Banner§r) diseña patrones cosméticos (<link;shader;Shaders;start>).

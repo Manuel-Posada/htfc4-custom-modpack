@@ -1,0 +1,17 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "El Descompostador (Unposter)",
+  "category": "tfc:beneath",
+  "icon": "beneath:unposter",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Unposter$() cultiva setas automáticamente: introduce champiñones, lágrimas de ghast o cultivos abisales y colócalo junto a una seta para multiplicarla diariamente."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/unposter"
+    }
+  ],
+  "read_by_default": true
+}

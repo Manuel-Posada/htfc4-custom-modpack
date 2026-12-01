@@ -1,0 +1,4759 @@
+{
+	autofocus_id: "13C6B5603AB4A496"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age-pre-industrial"
+	group: "4B506126B0B8AA84"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "tfc:stone/axe/sedimentary"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "3B61B0D5BBB6B4C9"
+	images: [
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/composter"
+			dependency: "1B85F7093AC663D7"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 31.125d
+			y: 2.625d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/cellar.html"
+			dependency: "4285296DE20480FA"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.9b31493067}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 43.083333333333336d
+			y: -8.285714285714285d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide"
+			dependency: "1BC79A402028CFA7"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 28.153571428571432d
+			y: -2.9250000000000043d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/ovens.html"
+			dependency: "2DB43046BD0FCBD6"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.9b31493067}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 34.625d
+			y: 0.625d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/beekeeping.html"
+			dependency: "1124CE75F3E2D185"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.9b31493067}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 43.119047619047606d
+			y: -5.75d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/getting_started/pit_kiln.html"
+			dependency: "2DB43046BD0FCBD6"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 36.125d
+			y: -1.375d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/getting_started/finding_ores.html"
+			dependency: "6FCF5A9819C15FCA"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 43.32142857142857d
+			y: -1.125d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/getting_started/building_materials.html"
+			dependency: "2DB43046BD0FCBD6"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 32.675d
+			y: 0.4250000000000007d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/getting_started/primitive_anvils.html"
+			dependency: "30C84DB4AB1BEBDB"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 46.28571428571428d
+			y: 1.1607142857142847d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/animal_husbandry.html"
+			dependency: "6E4AFEEE95DF99A8"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 25.089285714285715d
+			y: 1.1785714285714306d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/blast_furnace.html"
+			dependency: "4B6471BDD35D04F0"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 56.994047619047606d
+			y: 3.1309523809523725d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/bloomery.html"
+			dependency: "26515677B3118AEA"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 51.56547619047618d
+			y: 3.1130952380952337d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/charcoal_pit.html"
+			dependency: "52D289D761CD3327"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 36.095238095238095d
+			y: -5.571428571428569d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/charcoal_forge.html"
+			dependency: "2544BAE1DA34AFA7"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 37.595238095238095d
+			y: -5.571428571428569d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/crops.html"
+			dependency: "1B85F7093AC663D7"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 27.089285714285715d
+			y: 1.1785714285714306d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/crucible.html"
+			dependency: "650BB600A046C4E9"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 45.99880952380953d
+			y: 3.1559523809523924d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/pot.html"
+			dependency: "52D289D761CD3327"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 38.125d
+			y: 1.125d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/lamps.html"
+			dependency: "7DE2F9F13666E668"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 29.0d
+			y: -8.5d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/sandwiches.html"
+			dependency: "333CDC2BBF41A474"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 34.625d
+			y: 4.125d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/support_beams.html"
+			dependency: "33DCE04D03E2B0E2"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 36.125d
+			y: -2.875d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/getting_started/primitive_alloys.html"
+			dependency: "0A5504B2E07129CE"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 49.25595238095237d
+			y: 3.0416666666666785d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/sluices.html"
+			dependency: "1124CE75F3E2D185"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 46.30357142857142d
+			y: -2.767857142857146d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/anvils.html"
+			dependency: "1C968E0159A0C714"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 49.56547619047618d
+			y: 1.1130952380952337d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/planters.html"
+			dependency: "6BB8281464F3DD68"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 44.9047619047619d
+			y: -8.214285714285715d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/greenhouse.html"
+			dependency: "4285296DE20480FA"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.9b31493067}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 44.86904761904762d
+			y: -6.75d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/firmalife/herbs_and_spices.html"
+			dependency: "35A0FD7BE9CC7EFF"
+			height: 0.35d
+			hover: ["{ftbquests.tfcc.q.9b31493067}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.35d
+			x: 31.19642857142857d
+			y: 4.285714285714285d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0DFD612BF8EF6367"]
+			description: [
+				"{ftbquests.tfcc.q.d5ca0112ac}"
+				"{image:tfc:textures/item/loose_rock/chalk.png width:15 height:15 align:1}"
+				"{ftbquests.tfcc.q.bc99649ab6}"
+				""
+				"{ftbquests.tfcc.q.6365a41603}"
+				""
+				"{ftbquests.tfcc.q.c57d296a6b}"
+				""
+				"{image:tfccanes:item/refined_walking_cane width:20 height:20 align:center}"
+			]
+			hide_until_deps_complete: true
+			icon: "tfc:rock/hardened/quartzite"
+			id: "4D412159C87AA1A0"
+			tasks: [
+				{
+					id: "5AFA90D2C2C8BFAA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:head_axe/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.caf059883c}"
+					type: "item"
+				}
+				{
+					id: "4A70F181748E4BAC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:head_shovel/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.3d7045c254}"
+					type: "item"
+				}
+				{
+					id: "28184AFA43EB2C7A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:head_knifes/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.486f4900f6}"
+					type: "item"
+				}
+				{
+					id: "1ADBFA1796353812"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:head_javelin/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.2ae85618e3}"
+					type: "item"
+				}
+				{
+					id: "7AB931CE05EF3A31"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:head_hoe/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.3c9b6b2264}"
+					type: "item"
+				}
+				{
+					id: "372CCE8E728B83FB"
+					item: {
+						Count: 1
+						id: "tfc_items:long_stick"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bfba764300}"
+			x: 30.625d
+			y: -2.375d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Use the crafted tool head in the crafting grid. Add two ligament [raw plant strings] to create a stone knife."
+				"{image:tfc:textures/item/stone/knife_head.png width:15 height:15 align:1}"
+				""
+				"alternatively, it can craft a knife from flint or bone"
+			]
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tfc:stone/knife/igneous_extrusive"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0FC34418C3A532C4"
+			min_required_dependencies: 1
+			min_required_tasks: 1
+			tasks: [
+				{
+					id: "6F9E047273123A5F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:knifes/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.63828a8c17}"
+					type: "item"
+				}
+				{
+					id: "25FD83995A59DD46"
+					item: {
+						Count: 1
+						id: "htm:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "49B798246D73282B"
+					item: {
+						Count: 1
+						id: "htm:bone_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.63828a8c17}"
+			x: 32.125d
+			y: -4.375d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Use the crafted tool head in the crafting grid. Add a stick and a ligament [string] to create a stone axe."
+				""
+				"an alternative to the axe can be a hatchet, for the construction of which you need flint"
+				"You can get flint by digging gravel"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tfc:stone/axe/metamorphic"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "405C29535CFEC9B8"
+			min_required_dependencies: 1
+			min_required_tasks: 1
+			tasks: [
+				{
+					id: "7A0B557D8E3A6E37"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:axes/stone"
+						}
+					}
+					title: "{ftbquests.tfcc.q.2cfff2eab1}"
+					type: "item"
+				}
+				{
+					id: "44940B8F90907103"
+					item: {
+						Count: 1
+						id: "htm:hatchet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1e49df02c2}"
+			x: 32.625d
+			y: -2.375d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: ["Use the crafted tool head in the crafting grid. Add a stick and a ligament [string] to create a stone shovel."]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tfc:stone/shovel/igneous_intrusive"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2DBF3055A06275F6"
+			tasks: [{
+				id: "473715A783D4B5A3"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:shovels/stone"
+					}
+				}
+				title: "{ftbquests.tfcc.q.8c5518ac0e}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.b7e0c6f40c}"
+			x: 32.125d
+			y: -0.875d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: ["Use the crafted tool head in the crafting grid. Add a stick and a ligament [string] to create a stone javelin."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tfc:stone/javelin/igneous_intrusive"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2BC58239A8706187"
+			tasks: [{
+				id: "5498F51BD40ECF2E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:javelins/stone"
+					}
+				}
+				title: "{ftbquests.tfcc.q.9fe4a4a4c2}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.9fe4a4a4c2}"
+			x: 30.625d
+			y: -4.375d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: ["Use the crafted tool head in the crafting grid. Add a stick and a ligament [string] to create a stone hoe."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tfc:stone/hoe/igneous_intrusive"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73296BC5B8AD845D"
+			tasks: [{
+				id: "2038281730CEC91C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:hoes/stone"
+					}
+				}
+				title: "{ftbquests.tfcc.q.fd6fe9273a}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.9b5ddc1a3f}"
+			x: 30.625d
+			y: 0.125d
+		}
+		{
+			dependencies: ["405C29535CFEC9B8"]
+			description: [
+				"{ftbquests.tfcc.q.4c50c7a4bf}"
+				""
+				"{ftbquests.tfcc.q.4d2417dde1}"
+				""
+				"{ftbquests.tfcc.q.5f2d2f59b5}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/log/oak"
+			id: "0D9AB19AC9858CD5"
+			tasks: [{
+				id: "7B5611D9934A6677"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "{ftbquests.tfcc.q.2165e4fa5b}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.b2d37ae1ce}"
+			x: 34.125d
+			y: -2.375d
+		}
+		{
+			dependencies: ["0D9AB19AC9858CD5"]
+			description: [
+				"{ftbquests.tfcc.q.5bdf140fc2}"
+				""
+				"{ftbquests.tfcc.q.13692b8ec3}"
+				"{image:tfc:textures/item/firepit.png width:20 height:20 align:1}"
+				"{ftbquests.tfcc.q.a7739839be}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:firepit"
+			id: "037F184C26A10FC1"
+			tasks: [{
+				id: "34A00C983680BD46"
+				item: {
+					Count: 1
+					id: "tfc:firestarter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 34.125d
+			y: -6.375d
+		}
+		{
+			dependencies: ["6FCF5A9819C15FCA"]
+			dependency_requirement: "one_completed"
+			description: [
+				"{ftbquests.tfcc.q.8106e39132}"
+				""
+				"{ftbquests.tfcc.q.5565bdd0e2}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/hammer/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "30C84DB4AB1BEBDB"
+			size: 0.85d
+			tasks: [{
+				id: "4BC2CA1A49257D34"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:hammer"
+					}
+				}
+				title: "{ftbquests.tfcc.q.5f9901fc60}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.e16aadf946}"
+			x: 44.30357142857142d
+			y: 1.7571428571428527d
+		}
+		{
+			dependencies: ["2DBF3055A06275F6"]
+			description: [
+				"{ftbquests.tfcc.q.3aaaef03c5}"
+				"{image:tfc:textures/block/plant/athyrium_fern/double.png width:40 height:40 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:clay_grass/silt"
+			id: "2DB43046BD0FCBD6"
+			tasks: [{
+				count: 16L
+				id: "699A5812D980936F"
+				item: "minecraft:clay_ball"
+				title: "{ftbquests.tfcc.q.ed5eace1bd}"
+				type: "item"
+			}]
+			x: 34.125d
+			y: -0.875d
+		}
+		{
+			dependencies: ["1BC79A402028CFA7"]
+			description: [
+				"{ftbquests.tfcc.q.d621a2b545}"
+				""
+				"{ftbquests.tfcc.q.5d55fbd96f}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "tfc:field_guide"
+				}
+			}
+			id: "13C6B5603AB4A496"
+			min_required_tasks: 1
+			shape: "gear"
+			size: 1.25d
+			subtitle: "{ftbquests.tfcc.q.c52e0caca5}"
+			tasks: [
+				{
+					id: "141012B12591B782"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "tfc:field_guide"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "45F5DACFFFAAC3A4"
+					type: "checkmark"
+				}
+			]
+			title: "{ftbquests.tfcc.q.6a683529b0}"
+			x: 27.625d
+			y: -2.375d
+		}
+		{
+			dependencies: ["0D9AB19AC9858CD5"]
+			description: ["{ftbquests.tfcc.q.d7ad29ca29}"]
+			hide_until_deps_visible: true
+			id: "2544BAE1DA34AFA7"
+			tasks: [{
+				id: "4574F93E55200574"
+				item: "minecraft:charcoal"
+				type: "item"
+			}]
+			x: 35.595238095238095d
+			y: -5.071428571428569d
+		}
+		{
+			dependencies: ["2DB43046BD0FCBD6"]
+			description: ["{ftbquests.tfcc.q.b90cf6725b}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:ceramic/unfired_vessel"
+			}
+			id: "78C50987CA923CE1"
+			tasks: [
+				{
+					id: "6DF5FE7F64D27BB1"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_vessel"
+					}
+					type: "item"
+				}
+				{
+					id: "23BCB70EC6B56CA1"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_jug"
+					}
+					type: "item"
+				}
+				{
+					id: "3BF4194A19BC3ABC"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_large_vessel"
+					}
+					type: "item"
+				}
+				{
+					id: "1905391FFF1D1580"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_pickaxe_head_mold"
+					}
+					type: "item"
+				}
+				{
+					id: "7F2E0BA36F97B57E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_saw_blade_mold"
+					}
+					type: "item"
+				}
+				{
+					id: "7F7C8207B4D8971C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_propick_head_mold"
+					}
+					type: "item"
+				}
+				{
+					id: "004110929C0BD3EA"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_ingot_mold"
+					}
+					type: "item"
+				}
+				{
+					id: "3810F2FF9DE9BF9E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_pan"
+					}
+					type: "item"
+				}
+				{
+					id: "57EB2C82E979836B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_chisel_head_mold"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8936e4678a}"
+			x: 35.625d
+			y: -0.875d
+		}
+		{
+			dependencies: ["11C2EB0EE6FD6E2D"]
+			description: [
+				"{ftbquests.tfcc.q.ad6642369b}"
+				""
+				"{ftbquests.tfcc.q.5851967d19}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:deposit/native_silver/shale"
+			id: "266E2EE93A134FA3"
+			shape: "gear"
+			tasks: [{
+				id: "11B34458370C8432"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:ore_deposits"
+					}
+				}
+				title: "{ftbquests.tfcc.q.f6db44ff1a}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.2a3f380cb0}"
+			x: 47.44642857142857d
+			y: -2.267857142857146d
+		}
+		{
+			dependencies: ["0CD0D07D71FB22FB"]
+			description: [
+				"{ftbquests.tfcc.q.40568bd2da}"
+				""
+				"{ftbquests.tfcc.q.b4deaed352}"
+				""
+				""
+				"{ftbquests.tfcc.q.6050bb2a87}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:ore/rich_native_copper"
+			id: "68DC32CE4CE4B4F1"
+			subtitle: "{ftbquests.tfcc.q.ee8a9ea5ca}"
+			tasks: [
+				{
+					id: "5AC82C7AAA5EF5D0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:small_ore_pieces"
+						}
+					}
+					title: "{ftbquests.tfcc.q.b5ead206ae}"
+					type: "item"
+				}
+				{
+					id: "1E4A17D8CF1DE527"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:ore_pieces"
+						}
+					}
+					title: "{ftbquests.tfcc.q.83899f9a71}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b375cce627}"
+			x: 44.26785714285714d
+			y: -0.9107142857142918d
+		}
+		{
+			dependencies: ["78C50987CA923CE1"]
+			description: [
+				"{ftbquests.tfcc.q.c843403678}"
+				""
+				"{ftbquests.tfcc.q.a19ed2e305}"
+				""
+				"{ftbquests.tfcc.q.e6c0c5766b}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:ceramic/vessel"
+				tag: { }
+			}
+			id: "52D289D761CD3327"
+			tasks: [
+				{
+					id: "714AF21A343F068B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/vessel"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "75244F256A729D96"
+					item: "tfc:ceramic/large_vessel"
+					type: "item"
+				}
+				{
+					id: "664BB098E81169C9"
+					item: "tfc:ceramic/jug"
+					type: "item"
+				}
+				{
+					id: "2139F4F09819C530"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/pickaxe_head_mold"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3F9B5A868286D7F9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/saw_blade_mold"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1DB66F7F79FA0482"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/propick_head_mold"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "10FB37BB24186AAF"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/ingot_mold"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "10BD7AAE0AAFFC20"
+					item: "tfc:pan/empty"
+					type: "item"
+				}
+				{
+					id: "5E7C38114DC93440"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/chisel_head_mold"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3C959AA839606172"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfchotornot:tongs"
+						}
+					}
+					title: "{ftbquests.tfcc.q.e5f55f0aeb}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.9af2ef8fca}"
+			x: 37.625d
+			y: -0.875d
+		}
+		{
+			dependencies: ["70FFB7289674431E"]
+			dependency_requirement: "one_completed"
+			description: ["{ftbquests.tfcc.q.0ff8c5ee3b}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfcorewashing:pellet_copper"
+			}
+			id: "5200C33550CECCAE"
+			tasks: [
+				{
+					count: 10L
+					id: "15939E173003839A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "create:copper_nugget"
+					}
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "217EBC586F4E603B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:powder/native_copper"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0C7231FEE87F4BA7"
+					item: {
+						Count: 4
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfcorewashing:pellet_copper"
+					}
+					type: "item"
+				}
+				{
+					id: "7954F1F678BC7A48"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfcorewashing:briquet_copper"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.0dc5c682bc}"
+			x: 40.125d
+			y: -0.875d
+		}
+		{
+			dependencies: ["5200C33550CECCAE"]
+			description: [
+				"{ftbquests.tfcc.q.830ab38b46}"
+				""
+				"{ftbquests.tfcc.q.d9484b1c01}"
+				""
+				"{ftbquests.tfcc.q.ba6f3ff35f}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/saw/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6FCF5A9819C15FCA"
+			tasks: [
+				{
+					id: "3A892A6B6CC2CD60"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/saws"
+						}
+					}
+					title: "{ftbquests.tfcc.q.c551a26a97}"
+					type: "item"
+				}
+				{
+					id: "3CEF4C49B5A6826D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:pickaxes"
+						}
+					}
+					title: "{ftbquests.tfcc.q.160fe77b37}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8b81e85882}"
+			x: 41.125d
+			y: -0.875d
+		}
+		{
+			dependencies: ["2EA7125A4086E171"]
+			dependency_requirement: "one_started"
+			description: ["{ftbquests.tfcc.q.52ce58d6cd}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:kaolin_clay"
+			}
+			id: "650BB600A046C4E9"
+			min_required_dependencies: 1
+			tasks: [
+				{
+					id: "65DEC157B8A80154"
+					item: "tfc:powder/kaolinite"
+					type: "item"
+				}
+				{
+					id: "16B53D03A2FF75D0"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:kaolin_clay"
+					}
+					type: "item"
+				}
+			]
+			x: 44.125d
+			y: 3.125d
+		}
+		{
+			dependencies: ["2EA7125A4086E171"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.53f1a13bec}"
+				""
+				"{ftbquests.tfcc.q.3ccae317b7}"
+				""
+				"{ftbquests.tfcc.q.cf39861939}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:ore/graphite"
+			id: "00773DB20353D622"
+			tasks: [
+				{
+					id: "4B52DFEED7DCCFDC"
+					item: "tfc:powder/graphite"
+					type: "item"
+				}
+				{
+					id: "657311A3859E01E3"
+					item: "tfc:ore/graphite"
+					type: "item"
+				}
+			]
+			x: 44.125d
+			y: 4.125d
+		}
+		{
+			dependencies: ["6FCF5A9819C15FCA"]
+			description: ["{ftbquests.tfcc.q.fe59dd06c7}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/propick/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0CD0D07D71FB22FB"
+			tasks: [{
+				id: "22EABE43B6FE52F3"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:propicks"
+					}
+				}
+				title: "{ftbquests.tfcc.q.2e7d4bd34c}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.b94f182af7}"
+			x: 42.62499999999999d
+			y: -0.9285714285714235d
+		}
+		{
+			dependencies: [
+				"33DCE04D03E2B0E2"
+				"6FCF5A9819C15FCA"
+			]
+			description: [
+				"{ftbquests.tfcc.q.b6708dd0eb}"
+				""
+				"{ftbquests.tfcc.q.175b005d2d}"
+				"{ftbquests.tfcc.q.93bf06ed14}"
+				""
+				"{ftbquests.tfcc.q.6d787bf728}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/lumber/oak"
+			id: "1124CE75F3E2D185"
+			tasks: [
+				{
+					count: 16L
+					id: "03B30A9D2B0588E6"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:lumber"
+						}
+					}
+					title: "{ftbquests.tfcc.q.8f1aec25a0}"
+					type: "item"
+				}
+				{
+					id: "379CADC2844CACE9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:planks"
+						}
+					}
+					title: "{ftbquests.tfcc.q.db3e96c1db}"
+					type: "item"
+				}
+				{
+					id: "4C713C1D332CDA8F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:workbench"
+						}
+					}
+					title: "{ftbquests.tfcc.q.1e7c765a3b}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8f1aec25a0}"
+			x: 41.19047619047619d
+			y: -2.2857142857142847d
+		}
+		{
+			dependencies: ["30C84DB4AB1BEBDB"]
+			description: [
+				"{ftbquests.tfcc.q.37ab079353}"
+				"{ftbquests.tfcc.q.1d6162a349}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:rock/anvil/rhyolite"
+			id: "07DA482BC9E86FC2"
+			tasks: [{
+				id: "7B5520B5B113265F"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.77b5611034}"
+			x: 45.84166666666666d
+			y: 1.694047619047609d
+		}
+		{
+			dependencies: ["2544BAE1DA34AFA7"]
+			dependency_requirement: "one_started"
+			description: ["{ftbquests.tfcc.q.72bedc19bb}"]
+			hide_until_deps_visible: true
+			icon: "mekanism:block_charcoal"
+			id: "0C34F9F9503F5982"
+			tasks: [
+				{
+					count: 7L
+					id: "266492FED2E4AA06"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "4E185D4646389BC5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:rock/raw"
+						}
+					}
+					title: "{ftbquests.tfcc.q.a31a3e9530}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.563942a795}"
+			x: 37.095238095238095d
+			y: -5.071428571428569d
+		}
+		{
+			dependencies: [
+				"2BC58239A8706187"
+				"0FC34418C3A532C4"
+			]
+			description: ["{ftbquests.tfcc.q.8b0325f9fb}"]
+			hide_until_deps_visible: true
+			icon: "tfc:medium_raw_hide"
+			id: "11D50560F468218E"
+			tasks: [
+				{
+					icon: "tfc:medium_raw_hide"
+					id: "59FE00EED0C20996"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:raw_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.be8dbf9ab5}"
+					type: "item"
+				}
+				{
+					icon: "tfc:medium_soaked_hide"
+					id: "12959004B0C8AF28"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:soaked_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.eb19131c3d}"
+					type: "item"
+				}
+				{
+					icon: "tfc:medium_scraped_hide"
+					id: "4B00D2BE75CC49E9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:scraped_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.1a832f20ab}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bdf2e45b31}"
+			x: 31.339285714285715d
+			y: -5.964285714285705d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: ["{ftbquests.tfcc.q.213c85a993}"]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/barrel/oak"
+			id: "39F9D2F52D44E27C"
+			tasks: [{
+				id: "4AD0360A8EC781D6"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:barrels"
+					}
+				}
+				title: "{ftbquests.tfcc.q.4133c51c7a}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.2dcddc9774}"
+			x: 39.57738095238094d
+			y: -5.773809523809518d
+		}
+		{
+			dependencies: ["11D50560F468218E"]
+			description: ["{ftbquests.tfcc.q.3bb54ef9b7}"]
+			hide_until_deps_visible: true
+			icon: "kubejs:hide_oiled_m"
+			id: "0AC4A7190BE1B5A6"
+			tasks: [
+				{
+					id: "063E8F8BDEEF580E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:prepared_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.c43f04a81c}"
+					type: "item"
+				}
+				{
+					id: "764422F5E8A1913F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:tanned_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.3619595356}"
+					type: "item"
+				}
+				{
+					id: "39403A6282EE1563"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:oiled_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.1e75eae4cb}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.cedda723e7}"
+			x: 31.339285714285715d
+			y: -7.464285714285705d
+		}
+		{
+			dependencies: ["0AC4A7190BE1B5A6"]
+			description: ["{ftbquests.tfcc.q.5000fa6898}"]
+			hide_until_deps_visible: true
+			icon: "minecraft:leather"
+			id: "05674F981D7FF5AB"
+			rewards: [{
+				id: "0B72643649521E0B"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					icon: "kubejs:hide_finish_m"
+					id: "191B48A3EC81ED24"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:finish_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.602407fa58}"
+					type: "item"
+				}
+				{
+					id: "6E7FDBD2EE5C067F"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bdf7ad23e8}"
+			x: 31.339285714285715d
+			y: -8.964285714285705d
+		}
+		{
+			dependencies: ["6DD24365D4289F9E"]
+			description: ["{ftbquests.tfcc.q.da1755bb17}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/ingot/bronze"
+			}
+			id: "26515677B3118AEA"
+			tasks: [{
+				id: "4D2F0262455D2439"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/allbronze"
+					}
+				}
+				title: "{ftbquests.tfcc.q.d7c2629cca}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.4876c8cacf}"
+			x: 49.06547619047618d
+			y: 3.6130952380952337d
+		}
+		{
+			dependencies: ["1C968E0159A0C714"]
+			description: ["{ftbquests.tfcc.q.b5d4baf52f}"]
+			hide_until_deps_visible: true
+			id: "78680C14017852A4"
+			tasks: [{
+				id: "765072098CC9B93E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/copper"
+				}
+				type: "item"
+			}]
+			x: 49.06547619047618d
+			y: 1.6130952380952337d
+		}
+		{
+			dependencies: [
+				"650BB600A046C4E9"
+				"00773DB20353D622"
+			]
+			description: ["{ftbquests.tfcc.q.3584be2d16}"]
+			hide_until_deps_visible: true
+			icon: "tfc:crucible"
+			id: "0A5504B2E07129CE"
+			tasks: [
+				{
+					count: 5L
+					id: "15126D839F15A42A"
+					item: "tfc:fire_clay"
+					type: "item"
+				}
+				{
+					id: "32E8169743A528FD"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:ceramic/unfired_crucible"
+					}
+					type: "item"
+				}
+				{
+					id: "0011B10EDCBD83F9"
+					item: "tfc:crucible"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1ab33fe527}"
+			x: 45.625d
+			y: 3.625d
+		}
+		{
+			dependencies: ["0A5504B2E07129CE"]
+			description: ["{ftbquests.tfcc.q.c709d09748}"]
+			hide_until_deps_visible: true
+			icon: "tfcchannelcasting:mold_table"
+			id: "6DD24365D4289F9E"
+			tasks: [
+				{
+					id: "2A472583B87B7927"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfcchannelcasting:unfired_mold_table"
+					}
+					type: "item"
+				}
+				{
+					id: "6134F7DF6800E098"
+					item: "tfcchannelcasting:mold_table"
+					type: "item"
+				}
+				{
+					id: "01E4E53ACC9D2F70"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfcchannelcasting:unfired_channel"
+					}
+					type: "item"
+				}
+				{
+					id: "50D1DF5478CDD85A"
+					item: "tfcchannelcasting:channel"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.87fe188645}"
+			x: 47.625d
+			y: 3.625d
+		}
+		{
+			dependencies: [
+				"26515677B3118AEA"
+				"55CF250954785D87"
+			]
+			description: [
+				"{ftbquests.tfcc.q.21753e30fd}"
+				""
+				"{ftbquests.tfcc.q.fbe231b0d4}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:bloomery"
+			id: "4CFDC0DB94D96A9D"
+			tasks: [
+				{
+					count: 8L
+					id: "4D3BAB86FDE23A1B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:double_sheets/any_bronze"
+						}
+					}
+					title: "{ftbquests.tfcc.q.12b6e1e046}"
+					type: "item"
+				}
+				{
+					id: "27D56AB87E5C94D0"
+					item: "tfc:bloomery"
+					type: "item"
+				}
+				{
+					id: "21F498E87C815DE9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:raw_iron_bloom"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.cf0dea5320}"
+			x: 51.06547619047618d
+			y: 3.6130952380952337d
+		}
+		{
+			dependencies: [
+				"55CF250954785D87"
+				"18477940F29BD7F5"
+			]
+			description: ["{ftbquests.tfcc.q.ff2153ee86}"]
+			hide_until_deps_visible: true
+			id: "1FEDE6939702C8AB"
+			tasks: [{
+				id: "13FAC8B2F8B0CE1E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/wrought_iron"
+				}
+				type: "item"
+			}]
+			x: 53.56547619047618d
+			y: 1.6130952380952337d
+		}
+		{
+			dependencies: [
+				"6DD24365D4289F9E"
+				"0A5504B2E07129CE"
+			]
+			description: ["{ftbquests.tfcc.q.f4fca2eb0b}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "create:andesite_alloy"
+			}
+			id: "751EF81B24F71A37"
+			shape: "gear"
+			size: 2.5d
+			subtitle: "{ftbquests.tfcc.q.14d76287db}"
+			tasks: [
+				{
+					id: "713BE9CDD06C650D"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "6F874B946713E028"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/brass"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.7bfb6ad070}"
+			x: 47.125d
+			y: 6.375d
+		}
+		{
+			dependencies: [
+				"78680C14017852A4"
+				"26515677B3118AEA"
+			]
+			description: ["{ftbquests.tfcc.q.dd0c9ca8de}"]
+			hide_until_deps_visible: true
+			id: "55CF250954785D87"
+			rewards: [{
+				id: "2C360E627884BD02"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [{
+				id: "169E71A9A854AD04"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:bronze_anvils"
+					}
+				}
+				title: "{ftbquests.tfcc.q.7f4380cfc0}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.9fe67511c8}"
+			x: 51.06547619047618d
+			y: 1.6130952380952337d
+		}
+		{
+			dependencies: ["4CFDC0DB94D96A9D"]
+			description: ["{ftbquests.tfcc.q.63b23f38a8}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/ingot/wrought_iron"
+			}
+			id: "18477940F29BD7F5"
+			rewards: [{
+				id: "2A9AB918880F6053"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4ED6254CA05ED5C7"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:refined_iron_bloom"
+					}
+					type: "item"
+				}
+				{
+					id: "03243C5B8FE5D963"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.a08bcbe742}"
+			x: 53.56547619047618d
+			y: 3.6130952380952337d
+		}
+		{
+			dependencies: ["4B6471BDD35D04F0"]
+			description: ["{ftbquests.tfcc.q.68d9167780}"]
+			hide_until_deps_visible: true
+			icon: "tfc:blast_furnace"
+			id: "2222CCF6A21B0E45"
+			tasks: [
+				{
+					id: "00DBE932B58B8990"
+					item: "tfc:blast_furnace"
+					type: "item"
+				}
+				{
+					id: "7F8E112CE94273CB"
+					item: "tfc:bellows"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "0D6B901A7AE0EF56"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/sheet/wrought_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "085C5719F7086D4B"
+					item: "tfc:fire_bricks"
+					type: "item"
+				}
+			]
+			x: 56.494047619047606d
+			y: 3.6309523809523725d
+		}
+		{
+			dependencies: ["18477940F29BD7F5"]
+			description: ["{ftbquests.tfcc.q.bab91510f1}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/sheet/wrought_iron"
+			}
+			id: "4B6471BDD35D04F0"
+			tasks: [
+				{
+					id: "12B9A5EA8CC036AB"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/double_ingot/wrought_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1E32A4F8268235A5"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/sheet/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.fea80b6de5}"
+			x: 55.136904761904745d
+			y: 3.5952380952380807d
+		}
+		{
+			dependencies: [
+				"2222CCF6A21B0E45"
+				"1FEDE6939702C8AB"
+			]
+			description: ["{ftbquests.tfcc.q.dd6199f729}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/ingot/steel"
+			}
+			id: "2C1F40C6E45C5388"
+			rewards: [{
+				id: "22CFE325B8915EFF"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "{ftbquests.tfcc.q.8cf4b18cc1}"
+			tasks: [
+				{
+					id: "67AADDC3A745B097"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/pig_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "1A0F567A20CEAF7C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/high_carbon_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "32FB0EC29C679525"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.4668112d7c}"
+			x: 56.494047619047606d
+			y: 1.6309523809523725d
+		}
+		{
+			dependencies: ["0C34F9F9503F5982"]
+			description: ["{ftbquests.tfcc.q.5dd913efe4}"]
+			hide_until_deps_visible: true
+			id: "076B015F607B70B1"
+			tasks: [{
+				id: "7C13BFA31FFD9B8B"
+				item: "tfc:bellows"
+				type: "item"
+			}]
+			x: 38.38095238095238d
+			y: -5.035714285714285d
+		}
+		{
+			dependencies: ["11D50560F468218E"]
+			dependency_requirement: "one_started"
+			description: ["{ftbquests.tfcc.q.d2154ed34f}"]
+			hide_until_deps_visible: true
+			icon: "tfc:thatch_bed"
+			id: "4BB590DEC29482B7"
+			tasks: [
+				{
+					count: 2L
+					id: "448948121F1C35A5"
+					item: "tfc:thatch"
+					type: "item"
+				}
+				{
+					id: "0652C99336496E46"
+					item: "tfc:large_raw_hide"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.d6cd71e0b1}"
+			x: 32.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2DB43046BD0FCBD6"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.185c5e8b44}"
+				""
+				"{ftbquests.tfcc.q.16a4aec774}"
+			]
+			hide_until_deps_visible: true
+			icon: "firmalife:cured_oven_bottom"
+			id: "7C3122B497816D3A"
+			tasks: [
+				{
+					id: "733A1CB37192A772"
+					item: "firmalife:oven_bottom"
+					type: "item"
+				}
+				{
+					id: "63D6C4F5EB8FAC32"
+					item: "firmalife:oven_top"
+					type: "item"
+				}
+				{
+					id: "08D3325FBD23BFC3"
+					item: "firmalife:oven_chimney"
+					type: "item"
+				}
+				{
+					id: "110E2F9205F6B1F8"
+					item: "firmalife:peel"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.4826908cf6}"
+			x: 34.125d
+			y: 1.125d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: ["{ftbquests.tfcc.q.794a61ad91}"]
+			hide_until_deps_visible: true
+			icon: "firmalife:beehive"
+			id: "4285296DE20480FA"
+			tasks: [
+				{
+					id: "5674FF595C9A19E4"
+					item: "firmalife:beehive"
+					type: "item"
+				}
+				{
+					id: "4EE40BA70046D550"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: { }
+						}
+						id: "firmalife:beehive_frame"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3BD4B4EAA68E6120"
+					item: "firmalife:beeswax"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.4ccd586543}"
+			x: 42.625d
+			y: -6.154761904761905d
+		}
+		{
+			dependencies: ["4285296DE20480FA"]
+			description: [
+				"{ftbquests.tfcc.q.91be9f7ce3}"
+				"{ftbquests.tfcc.q.0f22a6b5ae}"
+			]
+			icon: "firmalife:sealed_bricks"
+			id: "10480FD6F0EE8181"
+			tasks: [
+				{
+					count: 24L
+					id: "52EFCD4150445184"
+					item: "firmalife:sealed_bricks"
+					type: "item"
+				}
+				{
+					id: "6FF54BD1A6ABA4E4"
+					item: "firmalife:climate_station"
+					type: "item"
+				}
+				{
+					id: "6E97DBEC8ABEA0E8"
+					item: "firmalife:sealed_door"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "235F37DE81D23A1E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "firmalife:food_shelves"
+						}
+					}
+					title: "{ftbquests.tfcc.q.6d73549d82}"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "50F5DE4FABF8F0DB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "firmalife:hangers"
+						}
+					}
+					title: "{ftbquests.tfcc.q.dd46ad2f9c}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c8b3712cf5}"
+			x: 42.65476190476189d
+			y: -7.857142857142854d
+		}
+		{
+			dependencies: ["35A0FD7BE9CC7EFF"]
+			description: [
+				"{ftbquests.tfcc.q.f27ea139af}"
+				""
+				"{ftbquests.tfcc.q.540d6c65aa}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "7C3BCA672F1D2317"
+			tasks: [{
+				id: "592554AB09EE018E"
+				item: "firmalife:seed_ball"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.1c6471f112}"
+			x: 30.625d
+			y: 4.625d
+		}
+		{
+			dependencies: [
+				"4285296DE20480FA"
+				"6BB8281464F3DD68"
+			]
+			description: [
+				"{ftbquests.tfcc.q.18287b1e30}"
+				""
+				"{ftbquests.tfcc.q.b349a8bf48}"
+				"{ftbquests.tfcc.q.4fc9b9a894}"
+			]
+			hide_until_deps_visible: true
+			icon: "firmalife:large_planter"
+			id: "0F916A956F0265FC"
+			tasks: [
+				{
+					id: "4A336F73C959A627"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "firmalife:large_planter"
+								}
+								{
+									Count: 1b
+									id: "firmalife:quad_planter"
+								}
+								{
+									Count: 1b
+									id: "firmalife:bonsai_planter"
+								}
+								{
+									Count: 1b
+									id: "firmalife:hanging_planter"
+								}
+								{
+									Count: 1b
+									id: "firmalife:trellis_planter"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72AC4C82E982CEEC"
+					item: {
+						Count: 1
+						id: "firmalife:watering_can"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b5ad759add}"
+			x: 44.422619047619044d
+			y: -7.851190476190489d
+		}
+		{
+			dependencies: ["4285296DE20480FA"]
+			description: [
+				"{ftbquests.tfcc.q.11afa04449}"
+				""
+				"{ftbquests.tfcc.q.f0964142cd}"
+			]
+			hide_until_deps_visible: true
+			icon: "firmalife:treated_wood_greenhouse_wall"
+			id: "6BB8281464F3DD68"
+			tasks: [
+				{
+					count: 32L
+					id: "1E35B20C2B72ACDD"
+					item: "firmalife:treated_wood_greenhouse_wall"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "676DB3578395B63C"
+					item: "firmalife:treated_wood_greenhouse_roof"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "5BB199F2DA3009A6"
+					item: "firmalife:treated_wood_greenhouse_roof_top"
+					type: "item"
+				}
+				{
+					id: "1FD38E7F777AAD8B"
+					item: "firmalife:treated_wood_greenhouse_door"
+					type: "item"
+				}
+				{
+					id: "70AEA922A396D1E5"
+					item: "firmalife:climate_station"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.3edcc7185a}"
+			x: 44.422619047619044d
+			y: -6.351190476190489d
+		}
+		{
+			dependencies: ["52D289D761CD3327"]
+			description: [
+				"{ftbquests.tfcc.q.361a07face}"
+				"{ftbquests.tfcc.q.0f618d1283}"
+				"{ftbquests.tfcc.q.29580fedab}"
+				""
+				"{ftbquests.tfcc.q.f245476496}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:pot"
+			id: "47E0A369AD9607DF"
+			shape: "circle"
+			tasks: [
+				{
+					id: "20D2805C849FD44B"
+					item: "tfc:ceramic/bowl"
+					type: "item"
+				}
+				{
+					id: "456F77381506B734"
+					item: "tfc:ceramic/pot"
+					type: "item"
+				}
+				{
+					id: "05256E857A8D6583"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:salads"
+						}
+					}
+					title: "{ftbquests.tfcc.q.d4ef62d230}"
+					type: "item"
+				}
+				{
+					id: "1C144A4808AB44D2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:soups"
+						}
+					}
+					title: "{ftbquests.tfcc.q.cbe23f4ee1}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.9cb2745d88}"
+			x: 37.625d
+			y: 1.625d
+		}
+		{
+			dependencies: ["39F9D2F52D44E27C"]
+			description: ["{ftbquests.tfcc.q.638d7ac050}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:cheese"
+			id: "782535AE2AEC01E0"
+			tasks: [
+				{
+					id: "4F53D23A6A0F2136"
+					item: "firmalife:cheesecloth"
+					type: "item"
+				}
+				{
+					id: "2AEA1D791D27BF60"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:food/diary/curd"
+						}
+					}
+					title: "{ftbquests.tfcc.q.a1cb54dd71}"
+					type: "item"
+				}
+				{
+					id: "6095E5D359659717"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "firmalife:cheese_wheels"
+						}
+					}
+					title: "{ftbquests.tfcc.q.26b9b1a1c6}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.7f42eada77}"
+			x: 38.595238095238095d
+			y: -8.07142857142857d
+		}
+		{
+			dependencies: ["1B85F7093AC663D7"]
+			description: [
+				"{ftbquests.tfcc.q.2768785684}"
+				"{ftbquests.tfcc.q.ddeb440124}"
+				""
+				"{ftbquests.tfcc.q.b6ebd94745}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "35A0FD7BE9CC7EFF"
+			tasks: [{
+				id: "19AEFC38226A4406"
+				item: "tfc:composter"
+				type: "item"
+			}]
+			x: 30.625d
+			y: 3.125d
+		}
+		{
+			dependencies: ["2C1F40C6E45C5388"]
+			description: ["{ftbquests.tfcc.q.45cee9a95f}"]
+			hide_until_deps_visible: true
+			id: "2DC7464E06328310"
+			tasks: [{
+				id: "6BC481A89A1ADB9C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/steel"
+				}
+				type: "item"
+			}]
+			x: 57.994047619047606d
+			y: 1.6309523809523725d
+		}
+		{
+			dependencies: ["78680C14017852A4"]
+			description: [
+				"{ftbquests.tfcc.q.a5c9a2aad0}"
+				""
+				"{ftbquests.tfcc.q.5e4521c966}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/helmet/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1B2D76709D5282BA"
+			tasks: [
+				{
+					id: "01BB58FE0D1DF9EB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:shields"
+						}
+					}
+					title: "{ftbquests.tfcc.q.2e77782d42}"
+					type: "item"
+				}
+				{
+					id: "0B97C379BF65DC9C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:mob_head_armor"
+						}
+					}
+					title: "{ftbquests.tfcc.q.64009a7f6c}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.970da5f1f2}"
+			x: 49.817857142857115d
+			y: 0.10595238095239523d
+		}
+		{
+			dependencies: ["55CF250954785D87"]
+			description: ["{ftbquests.tfcc.q.01fac9df78}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/chestplate/bronze"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "46B21F5A218AF0B6"
+			tasks: [{
+				id: "0AA2BE9B17DEB13F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:mob_chest_armor"
+					}
+				}
+				title: "{ftbquests.tfcc.q.3b2c0ecd65}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.c77a8030f4}"
+			x: 51.06547619047618d
+			y: 0.1130952380952337d
+		}
+		{
+			dependencies: ["1FEDE6939702C8AB"]
+			description: ["{ftbquests.tfcc.q.2951e26e7d}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/greaves/wrought_iron"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4C5E4EC4557B273F"
+			tasks: [{
+				id: "08CAB69FAB41B243"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:mob_leg_armor"
+					}
+				}
+				title: "{ftbquests.tfcc.q.f48c634580}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.ccb4726ac0}"
+			x: 53.56547619047618d
+			y: 0.1130952380952337d
+		}
+		{
+			dependencies: ["2DC7464E06328310"]
+			description: ["{ftbquests.tfcc.q.e7b971d21f}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/boots/steel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0D77D1891FB8D2C8"
+			tasks: [{
+				id: "2B5FC66CCD7000AB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/boots/steel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.797e65b9c5}"
+			x: 57.994047619047606d
+			y: 0.1309523809523725d
+		}
+		{
+			dependencies: ["6FCF5A9819C15FCA"]
+			dependency_requirement: "one_completed"
+			description: [
+				"{ftbquests.tfcc.q.4780c4f9eb}"
+				"{ftbquests.tfcc.q.09488b815c}"
+				""
+				"{ftbquests.tfcc.q.8280eb623e}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "precisionprospecting:metal/mineral_prospector/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2EA7125A4086E171"
+			tasks: [
+				{
+					id: "75CD28F9CCB7FBF7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "precisionprospecting:mineral_prospectors"
+						}
+					}
+					title: "{ftbquests.tfcc.q.8d5dde07af}"
+					type: "item"
+				}
+				{
+					id: "241594CB984E2B91"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "precisionprospecting:prospector_hammers"
+						}
+					}
+					title: "{ftbquests.tfcc.q.ba0e4ea58e}"
+					type: "item"
+				}
+				{
+					id: "06BD1BFB30108A79"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "precisionprospecting:prospector_drills"
+						}
+					}
+					title: "{ftbquests.tfcc.q.1f3a221340}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b83a0728be}"
+			x: 42.44642857142858d
+			y: 3.4464285714285623d
+		}
+		{
+			dependencies: ["7C3122B497816D3A"]
+			description: ["{ftbquests.tfcc.q.3aee67fbe5}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+				}
+				id: "pneumaticcraft:sourdough_bread"
+			}
+			id: "333CDC2BBF41A474"
+			tasks: [{
+				id: "4B44B0E9C162EE7A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:foods/breads"
+					}
+				}
+				title: "{ftbquests.tfcc.q.dba7b12a19}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.1296fcaab5}"
+			x: 34.125d
+			y: 2.625d
+		}
+		{
+			dependencies: ["2DC7464E06328310"]
+			description: ["{ftbquests.tfcc.q.e7f2bed1bd}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/anvil/black_steel"
+			}
+			id: "78B1F97CEB7AAD71"
+			subtitle: "{ftbquests.tfcc.q.7542e6fcca}"
+			tasks: [{
+				id: "2CF5552B2E4BCF76"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/black_steel"
+				}
+				type: "item"
+			}]
+			x: 59.386904761904745d
+			y: 1.6666666666666572d
+		}
+		{
+			dependencies: ["78B1F97CEB7AAD71"]
+			description: ["{ftbquests.tfcc.q.b9099552e9}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/anvil/blue_steel"
+			}
+			id: "29C25FA36FA95BDB"
+			tasks: [{
+				id: "5F80CDFBEDFFA99D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/blue_steel"
+				}
+				type: "item"
+			}]
+			x: 60.886904761904745d
+			y: 0.6666666666666572d
+		}
+		{
+			dependencies: ["78B1F97CEB7AAD71"]
+			description: ["{ftbquests.tfcc.q.0849f9947b}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/anvil/red_steel"
+			}
+			id: "15E5F6C4023AD269"
+			tasks: [{
+				icon: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/red_steel"
+				}
+				id: "13F6BD95027CB59D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/anvil/red_steel"
+				}
+				type: "item"
+			}]
+			x: 60.886904761904745d
+			y: 2.666666666666657d
+		}
+		{
+			dependencies: ["2BC58239A8706187"]
+			description: ["{ftbquests.tfcc.q.10b18d9f52}"]
+			hide_until_deps_visible: true
+			icon: "tfc:blubber"
+			id: "7DE2F9F13666E668"
+			tasks: [{
+				id: "65DB7A312411FF43"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:tallow_source"
+					}
+				}
+				title: "{ftbquests.tfcc.q.b6b5c933bb}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.2e5ab84f61}"
+			x: 28.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7DE2F9F13666E668"]
+			description: ["{ftbquests.tfcc.q.59b007cdd7}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/lamp/bronze"
+			}
+			id: "0F0479D6735593BF"
+			tasks: [{
+				id: "5DE8D08730EBA9AD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:lamps"
+					}
+				}
+				title: "{ftbquests.tfcc.q.85af949541}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.a22aaaf774}"
+			x: 28.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["037F184C26A10FC1"]
+			description: ["{ftbquests.tfcc.q.dc5a0ec8cd}"]
+			hide_until_deps_visible: true
+			icon: "tfc:grill"
+			id: "3799FC2F8A137AFC"
+			tasks: [{
+				id: "0DB1B9050191DA2F"
+				item: "tfc:grill"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.29e8f6d61f}"
+			x: 34.125d
+			y: -7.375d
+		}
+		{
+			dependencies: ["05674F981D7FF5AB"]
+			description: ["{ftbquests.tfcc.q.6bf04cd627}"]
+			hide_until_deps_visible: true
+			icon: "sewingkit:storing_sewing_station"
+			id: "4A3435AC1ED7D541"
+			tasks: [
+				{
+					id: "541C8B7ED48DD668"
+					item: "sewingkit:sewing_station"
+					type: "item"
+				}
+				{
+					id: "3D9380985C49D54E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:shears"
+						}
+					}
+					title: "{ftbquests.tfcc.q.733e57c42c}"
+					type: "item"
+				}
+				{
+					id: "13736D97A8B9EC08"
+					item: {
+						Count: 1
+						id: "sewingkit:bone_sewing_needle"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.48e3cc3e15}"
+			x: 31.339285714285715d
+			y: -10.464285714285705d
+		}
+		{
+			dependencies: ["6E4AFEEE95DF99A8"]
+			description: ["{ftbquests.tfcc.q.7a10ae40a3}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+				}
+				id: "butchersdelight:deadpig"
+			}
+			id: "08C3D1D2B28A8D8B"
+			tasks: [{
+				id: "4AB6CF021590AABB"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.e0ba115240}"
+			x: 24.589285714285715d
+			y: 1.6785714285714306d
+		}
+		{
+			dependencies: ["08C3D1D2B28A8D8B"]
+			description: ["{ftbquests.tfcc.q.cdd05a35e0}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: 5796000L
+						traits: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "butchersdelightfoods:sheepshank"
+			}
+			id: "2EFCD0AF790F7AB8"
+			tasks: [
+				{
+					icon: "tfc:small_soaked_hide"
+					id: "676E2911F2CFA0C2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:raw_hides"
+						}
+					}
+					title: "{ftbquests.tfcc.q.be8dbf9ab5}"
+					type: "item"
+				}
+				{
+					id: "72CE42089FA43A3B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:food": {
+								creationDate: 5796000L
+								traits: [ ]
+							}
+						}
+						id: "butchersdelightfoods:porkloin"
+					}
+					type: "item"
+				}
+				{
+					id: "71FDE79147F32902"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:food": {
+								creationDate: 5796000L
+								traits: [ ]
+							}
+						}
+						id: "butchersdelightfoods:porkribs"
+					}
+					type: "item"
+				}
+				{
+					id: "1817B356C9793EA7"
+					item: {
+						Count: 1
+						id: "butchersdelight:cleaver"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "38C47BAA85C0982A"
+					item: "butchersdelight:hook"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8f0efc59ad}"
+			x: 23.089285714285715d
+			y: 0.6785714285714306d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: [
+				"{ftbquests.tfcc.q.8f2ad1eada}"
+				""
+				"{ftbquests.tfcc.q.e7e660696b}"
+			]
+			hide_until_deps_visible: true
+			id: "11C2EB0EE6FD6E2D"
+			tasks: [{
+				id: "72E0B95FFA0C80FC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:sluices"
+					}
+				}
+				title: "{ftbquests.tfcc.q.56c4228bc5}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.7e8f4e5287}"
+			x: 45.80357142857142d
+			y: -2.267857142857146d
+		}
+		{
+			dependencies: ["037F184C26A10FC1"]
+			description: [
+				"{ftbquests.tfcc.q.acc2168195}"
+				""
+				"{ftbquests.tfcc.q.781858715c}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:torch"
+			id: "1F6624B6C5A9FB61"
+			tasks: [{
+				id: "7CEAFB09D265356E"
+				item: "tfc:torch"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.3573eee202}"
+			x: 35.625d
+			y: -6.375d
+		}
+		{
+			dependencies: ["73296BC5B8AD845D"]
+			description: [
+				"{ftbquests.tfcc.q.d6b6c92718}"
+				""
+				"{image:tfc:textures/block/crop/wheat_6.png width:20 height:20 align:1}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:wild_crop/oat"
+			id: "1B85F7093AC663D7"
+			tasks: [{
+				id: "128C84F898B8AFBF"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.7a8725d1c7}"
+			x: 30.625d
+			y: 1.625d
+		}
+		{
+			dependencies: ["2BC58239A8706187"]
+			description: ["{ftbquests.tfcc.q.af3746c161}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:food/cod"
+			}
+			id: "3E27CBA24A6D9B18"
+			tasks: [{
+				id: "5F656266D62D9D35"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:fishes"
+					}
+				}
+				title: "{ftbquests.tfcc.q.263709207a}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.071642fa72}"
+			x: 28.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["52D289D761CD3327"]
+			description: ["{ftbquests.tfcc.q.0fb2591e80}"]
+			hide_until_deps_visible: true
+			icon: "tfc:ceramic/jug"
+			id: "6008C5503E02A997"
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0CD17BA4D78AAF0E"
+					type: "checkmark"
+				}
+				{
+					id: "153C50EFC586AA54"
+					item: "tfc:ceramic/jug"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.d010409a97}"
+			x: 36.31547619047619d
+			y: 0.4940476190476204d
+		}
+		{
+			dependencies: ["70FFB7289674431E"]
+			description: ["{ftbquests.tfcc.q.b71ae8367a}"]
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:seed"
+			id: "39820BDE846B569C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "780F4559B65A6046"
+					item: "immersiveengineering:seed"
+					type: "item"
+				}
+				{
+					id: "4D7B013FB6B6E4E6"
+					item: "tfc:seeds/potato"
+					type: "item"
+				}
+				{
+					id: "6F3C6DC0B7F1A80C"
+					item: "tfc:seeds/jute"
+					type: "item"
+				}
+				{
+					id: "6645449940016963"
+					item: "tfc:seeds/beet"
+					type: "item"
+				}
+				{
+					id: "12A428237693F09A"
+					item: "textile:seeds/cotton"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.0739fa024a}"
+			x: 38.69047619047619d
+			y: 0.7142857142857153d
+		}
+		{
+			dependencies: ["3E27CBA24A6D9B18"]
+			description: ["{ftbquests.tfcc.q.92c3b787f5}"]
+			hide_until_deps_visible: true
+			id: "0AA3B337BB87678D"
+			tasks: [{
+				id: "4640082DBB79113B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:fishing_rods"
+					}
+				}
+				title: "{ftbquests.tfcc.q.9c4cd708d2}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.fb34369d75}"
+			x: 27.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1B85F7093AC663D7"]
+			description: [
+				"{ftbquests.tfcc.q.0d8168cd3e}"
+				"{image:tfc:textures/block/crop/wheat_6.png width:20 height:20 align:1}"
+				"{ftbquests.tfcc.q.aeb5c52f0d}"
+				"{ftbquests.tfcc.q.2fb7bb08fd}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:wild_crop/wheat"
+			id: "6E4AFEEE95DF99A8"
+			tasks: [
+				{
+					id: "50BCE0B85F3BFCD4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:seeds"
+						}
+					}
+					title: "{ftbquests.tfcc.q.4c3712efb7}"
+					type: "item"
+				}
+				{
+					id: "0C5595FEC913C4D6"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:foods/grains"
+						}
+					}
+					title: "{ftbquests.tfcc.q.c6e1a4478e}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.a7806cd555}"
+			x: 26.589285714285715d
+			y: 1.6785714285714306d
+		}
+		{
+			dependencies: ["6008C5503E02A997"]
+			description: [
+				"{ftbquests.tfcc.q.0e53687549}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "firmalife:watering_can"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "52CB014433AB0FB1"
+			size: 0.75d
+			tasks: [{
+				id: "47EA2F9C8654E50E"
+				item: "tfc:powder/charcoal"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.f680aac589}"
+			x: 36.31547619047619d
+			y: 1.6190476190476204d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: [
+				"{ftbquests.tfcc.q.eae36f7b38}"
+				""
+				"{ftbquests.tfcc.q.0a6393a34d}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/planks/pine_tool_rack"
+			id: "32DCF95585240FAB"
+			size: 1.0d
+			tasks: [{
+				id: "3438DEC341C204CA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:tool_racks"
+					}
+				}
+				title: "{ftbquests.tfcc.q.575b54aadd}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.f07c5d1cc5}"
+			x: 39.582142857142856d
+			y: -3.615476190476201d
+		}
+		{
+			dependencies: ["08C3D1D2B28A8D8B"]
+			description: ["{ftbquests.tfcc.q.87ac36ba6b}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:milk_bucket"
+			id: "5C53DDA65B523AC4"
+			tasks: [{
+				id: "755170614BB5AE47"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.e89b2cbb7d}"
+			x: 23.089285714285715d
+			y: 1.6785714285714306d
+		}
+		{
+			dependencies: ["08C3D1D2B28A8D8B"]
+			description: ["{ftbquests.tfcc.q.b449ccf5d3}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:egg": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+					"tfc:food": {
+						creationDate: 342000L
+						traits: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "minecraft:egg"
+				tag: { }
+			}
+			id: "59400C3A5CFA2257"
+			tasks: [
+				{
+					id: "75CF08ADFAD43024"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:egg": { }
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "minecraft:egg"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "609E039323F44FCD"
+					item: "tfc:nest_box"
+					type: "item"
+				}
+				{
+					id: "606874F8E6825AE0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:spindle"
+						}
+					}
+					title: "{ftbquests.tfcc.q.b6ffb8f8a4}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.9890f06976}"
+			x: 23.089285714285715d
+			y: 2.6785714285714306d
+		}
+		{
+			dependencies: ["08C3D1D2B28A8D8B"]
+			description: [
+				"{ftbquests.tfcc.q.df2ed04787}"
+				""
+				"{ftbquests.tfcc.q.64bba57d66}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:wool"
+			id: "0DF1D3229BDA0C01"
+			tasks: [
+				{
+					id: "367E9CFE2B9F67E5"
+					item: "tfc:wool"
+					type: "item"
+				}
+				{
+					id: "7C8BD0B33264DD3F"
+					item: {
+						Count: 1
+						id: "tfc:spindle"
+						tag: {
+							Damage: 0
+							value: "forge:spindle"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "70B472ABC9DEDE2F"
+					item: "tfc:wool_yarn"
+					type: "item"
+				}
+				{
+					id: "5CC7788F83795987"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:shears"
+						}
+					}
+					title: "{ftbquests.tfcc.q.733e57c42c}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.11c69b2a8f}"
+			x: 23.089285714285715d
+			y: 3.6785714285714306d
+		}
+		{
+			dependencies: ["08C3D1D2B28A8D8B"]
+			description: ["{ftbquests.tfcc.q.23ee04902a}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:saddle"
+			id: "3EB671D6CFA2DABF"
+			tasks: [{
+				id: "25B4FD63E7614B2A"
+				item: "minecraft:saddle"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.a8d2a6b144}"
+			x: 23.089285714285715d
+			y: -0.3214285714285694d
+		}
+		{
+			dependencies: ["2DBF3055A06275F6"]
+			description: [
+				"{ftbquests.tfcc.q.08e132f3c3}"
+				""
+				"{ftbquests.tfcc.q.f765f236ee}"
+				""
+				"{ftbquests.tfcc.q.bdaad102c5}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:mud_bricks/silt"
+			id: "479A5B911B11F7DE"
+			size: 0.85d
+			tasks: [
+				{
+					id: "6D2C92A2690C0305"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:mud"
+						}
+					}
+					title: "{ftbquests.tfcc.q.c95e3dd9ec}"
+					type: "item"
+				}
+				{
+					id: "2DA380A2E13272DE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:mud_bricks"
+						}
+					}
+					title: "{ftbquests.tfcc.q.c308da22c7}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.15078bb5ef}"
+			x: 32.2d
+			y: 0.9749999999999996d
+		}
+		{
+			dependencies: ["333CDC2BBF41A474"]
+			description: ["{ftbquests.tfcc.q.1b7a39f1df}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -2L
+						foodData: {
+							dairy: 0.0f
+							decay: 0.0f
+							food: 0
+							fruit: 0.0f
+							grain: 0.0f
+							meat: 0.0f
+							sat: 0.0f
+							veg: 0.0f
+							water: 0.0f
+						}
+						ingredients: [ ]
+						traits: [ ]
+					}
+				}
+				id: "tfc:food/barley_bread_sandwich"
+			}
+			id: "0805DD141158FB98"
+			tasks: [{
+				id: "3AC76FEB971CF2EF"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:sandwiches"
+					}
+				}
+				title: "{ftbquests.tfcc.q.a178cdc0f7}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.f8aa1b64d0}"
+			x: 34.125d
+			y: 4.625d
+		}
+		{
+			dependencies: ["0D9AB19AC9858CD5"]
+			description: [
+				"{ftbquests.tfcc.q.e23e79f799}"
+				""
+				"{ftbquests.tfcc.q.839d13a9b6}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/support/oak"
+			id: "33DCE04D03E2B0E2"
+			tasks: [{
+				count: 10L
+				id: "74ADB2F0526A79B8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:support_beams"
+					}
+				}
+				title: "{ftbquests.tfcc.q.de3a31fb6d}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.8ef08cb0c0}"
+			x: 35.625d
+			y: -2.375d
+		}
+		{
+			dependencies: ["39820BDE846B569C"]
+			description: ["{ftbquests.tfcc.q.fef59a591d}"]
+			hide_until_deps_visible: true
+			icon: "tfc:jute_fiber"
+			id: "15D5D5E7100231B9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5CD700D4138AE4F7"
+					item: "firmaciv:rope_coil"
+					type: "item"
+				}
+				{
+					id: "3BD750F3E56167D7"
+					item: "minecraft:lead"
+					type: "item"
+				}
+				{
+					id: "55318101ADE96FC1"
+					item: "tfc:burlap_cloth"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.260dbeb1a9}"
+			x: 38.69047619047619d
+			y: 1.8392857142857153d
+		}
+		{
+			dependencies: ["47E0A369AD9607DF"]
+			description: [
+				"{ftbquests.tfcc.q.69bcd5fb33}"
+				""
+				"{ftbquests.tfcc.q.d1c5b137b8}"
+			]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:cooking_pot"
+			id: "7D5D736E510313F1"
+			shape: "circle"
+			tasks: [
+				{
+					id: "03F5AE8CDED8F120"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "703955551A1705C9"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.2253475fc3}"
+			x: 38.625d
+			y: 3.625d
+		}
+		{
+			dependencies: ["47E0A369AD9607DF"]
+			description: [
+				"{ftbquests.tfcc.q.c07e1f3193}"
+				""
+				"{ftbquests.tfcc.q.3d1bda9210}"
+				""
+				"{ftbquests.tfcc.q.15efa992df}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: 702000L
+						traits: [ ]
+					}
+				}
+				id: "farmersrespite:coffee"
+			}
+			id: "4E1511AC0D5A2648"
+			shape: "circle"
+			tasks: [
+				{
+					id: "673E6566A00A1AB8"
+					item: "farmersrespite:coffee_berries"
+					type: "item"
+				}
+				{
+					id: "0DA03DEBDF6F6F6E"
+					item: "kubejs:coffee_beans_roasted"
+					type: "item"
+				}
+				{
+					id: "038B9CCA278AFEFC"
+					item: "farmersrespite:kettle"
+					type: "item"
+				}
+				{
+					id: "2D65BAC84986E2ED"
+					item: "farmersrespite:tea_seeds"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c3a98af1d2}"
+			x: 36.625d
+			y: 3.625d
+		}
+		{
+			dependencies: ["07DA482BC9E86FC2"]
+			description: [
+				"{ftbquests.tfcc.q.6a7fddde37}"
+				""
+				"{ftbquests.tfcc.q.24af1909f1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/double_ingot/copper"
+			}
+			id: "1C968E0159A0C714"
+			tasks: [{
+				count: 7L
+				id: "0C685F7850A29DC5"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"tfc:item_heat": {
+							heat: 0.0f
+							ticks: 0L
+						}
+					}
+					id: "tfc:metal/double_ingot/copper"
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.3330a73643}"
+			x: 47.56547619047618d
+			y: 1.6130952380952337d
+		}
+		{
+			dependencies: ["52D289D761CD3327"]
+			dependency_requirement: "one_completed"
+			description: [
+				"{ftbquests.tfcc.q.8a008db57e}"
+				""
+				"{ftbquests.tfcc.q.cd1f16bc54}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:pan/empty"
+			id: "70FFB7289674431E"
+			tasks: [{
+				id: "07F368B9F4D648DB"
+				item: "tfc:pan/empty"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.dca95d9cc3}"
+			x: 39.125d
+			y: -0.875d
+		}
+		{
+			dependencies: ["39F9D2F52D44E27C"]
+			description: ["{ftbquests.tfcc.q.21ab78baea}"]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/barrel/pine"
+			id: "3EA085779648342C"
+			tasks: [{
+				id: "65E4D05008B7B82A"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.707b3c39ff}"
+			x: 37.595238095238095d
+			y: -7.071428571428569d
+		}
+		{
+			dependencies: ["24EAAA5C0DDFB14E"]
+			description: [
+				"{ftbquests.tfcc.q.2d0a66eaec}"
+				""
+				"{ftbquests.tfcc.q.ff67dbeed0}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:quern"
+			id: "379795FD828D8056"
+			tasks: [
+				{
+					id: "222633EB91C9D66E"
+					item: "tfc:quern"
+					type: "item"
+				}
+				{
+					id: "196629AD77F336C6"
+					item: {
+						Count: 1
+						id: "tfc:handstone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.3b2d9204b6}"
+			x: 45.82619047619047d
+			y: 0.4964285714285843d
+		}
+		{
+			dependencies: ["6FCF5A9819C15FCA"]
+			dependency_requirement: "one_completed"
+			description: ["{ftbquests.tfcc.q.c2a2be16e8}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/chisel/copper"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "24EAAA5C0DDFB14E"
+			size: 0.85d
+			tasks: [{
+				id: "5D31A2C088CF45CF"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tfc:chisels"
+					}
+				}
+				title: "{ftbquests.tfcc.q.323e689c59}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.9194837c93}"
+			x: 44.30357142857142d
+			y: 0.4821428571428541d
+		}
+		{
+			dependencies: ["4A3435AC1ED7D541"]
+			description: ["{ftbquests.tfcc.q.ec39e2ebfa}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "sewingkit:wool_shirt"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "40F9EB0E231916D5"
+			tasks: [
+				{
+					id: "0ED2B741A17EDFB9"
+					type: "checkmark"
+				}
+				{
+					id: "792E4C8299989E63"
+					item: "toolbelt:belt"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.efe0bd2c21}"
+			x: 31.339285714285715d
+			y: -11.964285714285705d
+		}
+		{
+			dependencies: ["55CF250954785D87"]
+			description: ["{ftbquests.tfcc.q.c1460ccac0}"]
+			hide_until_deps_visible: true
+			icon: "tfc:brass_mechanisms"
+			id: "407466A351B80092"
+			tasks: [
+				{
+					id: "2F84C9BBB7A59E09"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/brass"
+					}
+					type: "item"
+				}
+				{
+					id: "74B6C39BED8D2FCB"
+					item: "tfc:brass_mechanisms"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b0cd10de90}"
+			x: 52.33928571428573d
+			y: 0.10714285714284699d
+		}
+		{
+			dependencies: [
+				"11C2EB0EE6FD6E2D"
+				"68DC32CE4CE4B4F1"
+				"379795FD828D8056"
+			]
+			description: [
+				"{ftbquests.tfcc.q.480c729647}"
+				""
+				"{ftbquests.tfcc.q.e83f2742ec}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfcorewashing:rocky_chunks_copper"
+			id: "7F073818B43C698D"
+			subtitle: "{ftbquests.tfcc.q.ee8a9ea5ca}"
+			tasks: [
+				{
+					id: "19C9C7BD959D8C7B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ores/rocky_chunks"
+						}
+					}
+					title: "{ftbquests.tfcc.q.f3d459fc90}"
+					type: "item"
+				}
+				{
+					id: "2CA77B8F4F131F80"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ores/chunks"
+						}
+					}
+					title: "{ftbquests.tfcc.q.a0e6aa3f51}"
+					type: "item"
+				}
+				{
+					id: "70B999FCB107A1AA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ores/dirty_dusts"
+						}
+					}
+					title: "{ftbquests.tfcc.q.cd46cd5b67}"
+					type: "item"
+				}
+				{
+					id: "6DCDD83B5C7BA055"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ores/clean_dusts"
+						}
+					}
+					title: "{ftbquests.tfcc.q.560caab260}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.74a89dd17e}"
+			x: 45.80357142857142d
+			y: -0.8750000000000071d
+		}
+		{
+			dependencies: ["13C6B5603AB4A496"]
+			description: [
+				"{ftbquests.tfcc.q.d026b2f07b}"
+				"{image:tfc:textures/item/loose_rock/chalk.png width:15 height:15 align:1}"
+				"{ftbquests.tfcc.q.3167b32ee6}"
+				""
+				"{ftbquests.tfcc.q.ac27462a9c}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:rock/loose/dacite"
+			id: "0DFD612BF8EF6367"
+			tasks: [
+				{
+					id: "72F0248039D9027B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:rods/wooden"
+						}
+					}
+					title: "{ftbquests.tfcc.q.e68ee2bd74}"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "4FF58D412970905A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:rock_knapping"
+						}
+					}
+					title: "{ftbquests.tfcc.q.2f7b22bac3}"
+					type: "item"
+				}
+				{
+					count: 21L
+					id: "2361DD169ED829E7"
+					item: { Count: 12, id: "tfc_stone_tools:plant_fiber" }
+					type: "item"
+				}
+				{
+					id: "20A86BA2605FE0F1"
+					item: "tfc_stone_tools:plant_fiber_block"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "125EA445B80957C8"
+					item: { Count: 2, id: "tfc_stone_tools:plant_string" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "49D6DAD42A4EE0E8"
+					item: { Count: 3, id: "tfc:straw" }
+					type: "item"
+				}
+				{
+					id: "7F3ABFF1ECA853EC"
+					item: "htm:plant_string"
+					type: "item"
+				}
+				{
+					id: "20BA32AC1AC4277F"
+					item: "tfc:thatch"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.23ce0eb7d1}"
+			x: 29.125d
+			y: -2.375d
+		}
+		{
+			dependencies: ["2BC58239A8706187"]
+			description: [
+				"{ftbquests.tfcc.q.a717275e50}"
+				""
+				""
+				"{image:butchersdelight:item/rabbit_base width:20 height:20 align:center}"
+				"{image:animaltrap:textures/logo.png width:50 height:50 align:center}"
+				""
+				"{ftbquests.tfcc.q.b3e1a3951a}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "animaltrap:empty"
+			id: "77E49D6BDD3D9E32"
+			tasks: [
+				{
+					id: "10AD472BE685F96D"
+					item: "animaltrap:empty"
+					type: "item"
+				}
+				{
+					id: "2E81BD455B99A80E"
+					item: "animaltrap:twine"
+					type: "item"
+				}
+				{
+					id: "45C4739BBED3B7E2"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "minecraft:stick"
+					}
+					type: "item"
+				}
+				{
+					id: "7F2FE5FFEFBFED4E"
+					item: "animaltrap:small_animals_bait"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bee6a57c0e}"
+			x: 28.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["77E49D6BDD3D9E32"]
+			description: ["{ftbquests.tfcc.q.29403eca84}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "supplementaries:cage"
+			id: "124E63936741A247"
+			tasks: [
+				{
+					id: "2C921642837DD052"
+					item: "untamedwilds:trap_cage"
+					type: "item"
+				}
+				{
+					id: "357D37047F8B0ACC"
+					item: "supplementaries:cage"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.e73a7fb718}"
+			x: 27.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: ["{ftbquests.tfcc.q.dfcd4f1ff1}"]
+			hide_until_deps_visible: true
+			icon: "workshop_for_handsome_adventurer:workstation_placer_oak"
+			id: "4DBE4A411EBEEB5D"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6C7A9CA9497D33D2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:workbench/single"
+						}
+					}
+					title: "{ftbquests.tfcc.q.1e7c765a3b}"
+					type: "item"
+				}
+				{
+					id: "1BA89F3BF5FCF58E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:workbench/double"
+						}
+					}
+					title: "{ftbquests.tfcc.q.03e64af25f}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c75dae7cff}"
+			x: 41.10119047619048d
+			y: -5.017857142857139d
+		}
+		{
+			dependencies: ["4D412159C87AA1A0"]
+			dependency_requirement: "one_completed"
+			description: [
+				"{ftbquests.tfcc.q.fc3673ad4c}"
+				""
+				"{ftbquests.tfcc.q.3835da36cf}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						maps: [I; ]
+					}
+				}
+				id: "map_atlases:atlas"
+				tag: { }
+			}
+			id: "40349E3447BE1D71"
+			min_required_dependencies: 1
+			min_required_tasks: 1
+			tasks: [
+				{
+					id: "3BEC346FBFA9E9C4"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:sextant"
+					}
+					type: "item"
+				}
+				{
+					id: "2968632622518486"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:nav_clock"
+					}
+					type: "item"
+				}
+				{
+					id: "7AF3DBD24386321F"
+					item: "minecraft:book"
+					type: "item"
+				}
+				{
+					id: "5299C73A483D077F"
+					item: "minecraft:map"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.46f3ea056c}"
+			x: 29.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["70FFB7289674431E"]
+			description: [
+				"{ftbquests.tfcc.q.7cbacec287}"
+				""
+				"{ftbquests.tfcc.q.0e80ddf616}"
+				""
+				"{ftbquests.tfcc.q.221c0e4543}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "520F2F2167263828"
+			size: 0.75d
+			tasks: [
+				{
+					id: "575B73D038BC3F1C"
+					item: "htm:flint_arrow_head"
+					type: "item"
+				}
+				{
+					id: "2E292A9752DB4E61"
+					item: "htm:bone_arrow_head"
+					type: "item"
+				}
+				{
+					id: "38B2834BE2B638D6"
+					item: "spartanweaponry:wooden_arrow"
+					title: "{ftbquests.tfcc.q.2f99b210a6}"
+					type: "item"
+				}
+				{
+					id: "763378D22D2A550A"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61602DB119321861"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								SelectedSlot: 0
+								Size: 6
+							}
+						}
+						id: "supplementaries:quiver"
+					}
+					type: "item"
+				}
+				{
+					id: "12050F08055A3D74"
+					item: {
+						Count: 1
+						id: "htm:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C04084CD04E33EB"
+					item: {
+						Count: 1
+						id: "htm:flint_shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2536B4C54F0A7540"
+					item: {
+						Count: 1
+						id: "htm:hatchet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "033E54FE8A6CF113"
+					item: {
+						Count: 1
+						id: "htm:bone_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.05b30d25b3}"
+			x: 39.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["78680C14017852A4"]
+			description: [
+				"{ftbquests.tfcc.q.6b04d3b929}"
+				""
+				"{ftbquests.tfcc.q.3bd8d05f9a}"
+			]
+			hide_until_deps_visible: true
+			icon: "kubejs:copper_mechanisms"
+			id: "23867BE31F393702"
+			tasks: [{
+				id: "298ECFF6AB74051F"
+				item: "kubejs:copper_mechanisms"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.2b9afd49e3}"
+			x: 48.317857142857115d
+			y: 0.08214285714287684d
+		}
+		{
+			dependencies: ["23867BE31F393702"]
+			description: [
+				"{ftbquests.tfcc.q.34e78cac11}"
+				""
+				"{ftbquests.tfcc.q.cd6ddead2b}"
+				""
+				"{ftbquests.tfcc.q.12e178bb76}"
+				""
+				"{ftbquests.tfcc.q.7831fdd3c2}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "firmaciv:sextant"
+			}
+			id: "4526F5945775EC26"
+			tasks: [
+				{
+					id: "59A754928DDBCEA9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:sextant"
+					}
+					type: "item"
+				}
+				{
+					id: "4FE85397729A4C0F"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:nav_clock"
+					}
+					type: "item"
+				}
+				{
+					id: "23D36B97047A09B6"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:barometer"
+					}
+					type: "item"
+				}
+				{
+					id: "757D5F3099FF9FF4"
+					item: "firmaciv:firmaciv_compass"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1dbbf3dd4c}"
+			x: 48.34166666666663d
+			y: -1.2273809523809334d
+		}
+		{
+			dependencies: ["1124CE75F3E2D185"]
+			description: [
+				"{ftbquests.tfcc.q.cbdcf752f5}"
+				""
+				"{ftbquests.tfcc.q.001465ee53}"
+				""
+				"{ftbquests.tfcc.q.e95f260146}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:wood/planks/douglas_fir_loom"
+			id: "7100C2D63A7D4AE1"
+			size: 1.0d
+			tasks: [
+				{
+					id: "788720051F833F90"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:looms"
+						}
+					}
+					title: "{ftbquests.tfcc.q.f8d1ce1913}"
+					type: "item"
+				}
+				{
+					id: "01724012B8534791"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:cloth"
+						}
+					}
+					title: "{ftbquests.tfcc.q.b9d27d6b3d}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bc723fb2c0}"
+			x: 42.81071428571428d
+			y: -3.701190476190483d
+		}
+		{
+			dependencies: ["18477940F29BD7F5"]
+			description: [
+				"{ftbquests.tfcc.q.f94406f94f}"
+				""
+				"{ftbquests.tfcc.q.eeb710da90}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "musketmod:musket"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0C882177B41625C6"
+			subtitle: "{ftbquests.tfcc.q.db125b6e4c}"
+			tasks: [
+				{
+					id: "484A895F44E16AD0"
+					item: {
+						Count: 1
+						id: "musketmod:musket"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BE492540FB328A6"
+					item: {
+						Count: 1
+						id: "musketmod:musket_with_bayonet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "58959FB6A8B83915"
+					item: {
+						Count: 1
+						id: "musketmod:musket_with_scope"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1747E5618FA4575E"
+					item: {
+						Count: 1
+						id: "musketmod:pistol"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "1AA5A2930A8EF7D4"
+					item: { Count: 10, id: "musketmod:cartridge" }
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.884b22dadb}"
+			x: 53.589285714285715d
+			y: 5.000000000000014d
+		}
+		{
+			dependencies: ["407466A351B80092"]
+			description: [
+				"{ftbquests.tfcc.q.42f8a4ba54}"
+				""
+				"{ftbquests.tfcc.q.eeb710da90}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "musketmod:blunderbuss"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "067872CC6FF7233C"
+			tasks: [
+				{
+					id: "6C7C981230B5CDD3"
+					item: {
+						Count: 1
+						id: "musketmod:blunderbuss"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "4EDB0572C4241785"
+					item: { Count: 10, id: "musketmod:cartridge" }
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c6711562e0}"
+			x: 52.339285714285715d
+			y: -1.2499999999999858d
+		}
+		{
+			dependencies: ["7D5D736E510313F1"]
+			description: ["{ftbquests.tfcc.pre.0f9e58e02ade0503.desc}"]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:cutting_board"
+			id: "0F9E58E02ADE0503"
+			rewards: [{
+				id: "062CA03833DBDDA9"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6CA8FB7FA17FEAEE"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					id: "15077AE793C36BA6"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.pre.0f9e58e02ade0503.title}"
+			x: 38.625d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7D5D736E510313F1"]
+			description: ["{ftbquests.tfcc.pre.0664ab1949d70877.desc}"]
+			hide_until_deps_visible: true
+			icon: "tfcfertigation:fertigation_injector"
+			id: "0664AB1949D70877"
+			tasks: [
+				{
+					id: "1051F72548B5371E"
+					item: "tfcfertigation:drip_irrigation_rack"
+					type: "item"
+				}
+				{
+					id: "740B91D2952947B3"
+					item: "tfcfertigation:fertigation_injector"
+					type: "item"
+				}
+				{
+					id: "2D5BB3B590D55813"
+					item: "tfcfertigation:compost_tea_bucket"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.pre.0664ab1949d70877.title}"
+			x: 40.5d
+			y: 5.2d
+		}
+	]
+	title: "{ftbquests.tfcc.q.4c081c4e89}"
+}

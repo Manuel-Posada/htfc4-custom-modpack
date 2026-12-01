@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.first_aid_medicine"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "firstaid:bandage"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

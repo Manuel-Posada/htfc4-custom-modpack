@@ -1,0 +1,14 @@
+{
+  "type": "tfc:knapping",
+  "knapping_type": "tfc:dragon_bone",
+  "pattern": [
+    "    X",
+    "   X ",
+    "  X  ",
+    " X   ",
+    "X    "
+  ],
+  "result": {
+    "item": "iceandfire:dragon_flute"
+  }
+}

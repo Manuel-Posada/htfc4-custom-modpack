@@ -1,0 +1,1 @@
+﻿{"level_limit":30,"experience_per_level":{"type":"expression","data":{"expression":"min(level * 85 + 110, 1800)"}},"sources":[{"type":"puffish_skills:kill_entity","data":{"variables":{},"experience":"24"}},{"type":"puffish_skills:deal_damage","data":{"variables":{},"experience":"0.6"}}]}

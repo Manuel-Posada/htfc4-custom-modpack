@@ -1,0 +1,73 @@
+{
+  "name": "Prospección de Corto Alcance",
+  "category": "tfc:mechanics",
+  "icon": "precisionprospecting:metal/prospector_hammer/bronze",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "¿Te pierde el radio tan amplio del $(l:mechanics/prospecting)Prospector's Pick$() al excavar buscando la veta? El $(thing)Prospector's Hammer$() y el $(thing)Prospector's Drill$() afinan la búsqueda."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_hammer/bismuth_bronze",
+      "title": "Martillo de Prospector",
+      "text": "El Prospector's Hammer funciona igual que el pico de prospector pero en un radio reducido de 13x13x13, ideal para localizar con precisión una veta cercana."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_hammer_head_mold",
+      "text": "Puedes moldear su cabeza de $(l:getting_started/pottery)arcilla$() y cocerla para $(l:getting_started/finding_ores#casting)verter$() metal fundido."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/prospector_hammer/bronze_head",
+      "text": "También puede $(l:mechanics/anvils#working)forjarse$() con un $(thing)lingote doble$() en el $(l:mechanics/anvils)Yunque$() y combinarse con un palo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_drill/bismuth_bronze",
+      "title": "Taladro de Prospector",
+      "text": "Si no sabes en qué dirección excavar, el $(thing)Prospector's Drill$() escanea un volumen alargado de 7x25x7 en línea hacia la cara golpeada, centrado a 10 bloques de distancia."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_drill_head_mold",
+      "text": "Molde de cabeza de Prospector's Drill en arcilla."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/prospector_drill/bronze_head",
+      "text": "También puede forjarse a partir de una tobera (tuyere) metálica en el Yunque."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "precisionprospecting:crafting/metal/prospector_drill/bronze",
+      "text": "Combina el cabezal con dos palos para ensamblar el Prospector's Drill."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ten en cuenta que al tener un radio más pequeño, será raro que estos dos instrumentos reporten una muestra $(thing)Muy Grande (Very Large)$()."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_hammer/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/black_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/copper": 1,
+    "precisionprospecting:metal/prospector_hammer/wrought_iron": 1,
+    "precisionprospecting:metal/prospector_hammer/steel": 1,
+    "precisionprospecting:metal/prospector_hammer/black_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/blue_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/red_steel": 1,
+    "precisionprospecting:metal/prospector_drill/bismuth_bronze": 4,
+    "precisionprospecting:metal/prospector_drill/black_bronze": 4,
+    "precisionprospecting:metal/prospector_drill/bronze": 4,
+    "precisionprospecting:metal/prospector_drill/copper": 4,
+    "precisionprospecting:metal/prospector_drill/wrought_iron": 4,
+    "precisionprospecting:metal/prospector_drill/steel": 4,
+    "precisionprospecting:metal/prospector_drill/black_steel": 4,
+    "precisionprospecting:metal/prospector_drill/blue_steel": 4,
+    "precisionprospecting:metal/prospector_drill/red_steel": 4
+  }
+}

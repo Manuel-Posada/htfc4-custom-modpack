@@ -1,0 +1,14 @@
+{
+  "type": "vintageimprovements:curving",
+  "mode": 1,
+  "ingredients": [
+    {
+      "tag": "forge:plates/andesite"
+    }
+  ],
+  "results": [
+    {
+      "item": "createmetallurgy:faucet"
+    }
+  ]
+}

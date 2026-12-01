@@ -1,0 +1,18 @@
+{
+  "level_limit": 32,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level * 110 + 140, 3200)"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:eat_food",
+      "data": {
+        "variables": {},
+        "experience": "5"
+      }
+    }
+  ]
+}

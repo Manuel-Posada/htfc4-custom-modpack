@@ -1,0 +1,163 @@
+{
+  "root": {
+    "definition": "ms_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "f2": {
+    "definition": "ms_fist_2",
+    "x": -60,
+    "y": -49
+  },
+  "f3": {
+    "definition": "ms_fist_3",
+    "x": -146,
+    "y": -51
+  },
+  "f4": {
+    "definition": "ms_fist_4",
+    "x": -69,
+    "y": -122
+  },
+  "f5": {
+    "definition": "ms_fist_5",
+    "x": -170,
+    "y": -126
+  },
+  "f6": {
+    "definition": "ms_fist_6",
+    "x": -267,
+    "y": -103
+  },
+  "f7": {
+    "definition": "ms_fist_7",
+    "x": -136,
+    "y": -211
+  },
+  "f8": {
+    "definition": "ms_fist_8",
+    "x": -253,
+    "y": -208
+  },
+  "s1": {
+    "definition": "ms_syn_1",
+    "x": 60,
+    "y": -49
+  },
+  "s2": {
+    "definition": "ms_syn_2",
+    "x": 146,
+    "y": -51
+  },
+  "s3": {
+    "definition": "ms_syn_3",
+    "x": 69,
+    "y": -122
+  },
+  "s4": {
+    "definition": "ms_syn_4",
+    "x": 170,
+    "y": -126
+  },
+  "s5": {
+    "definition": "ms_syn_5",
+    "x": 267,
+    "y": -103
+  },
+  "s6": {
+    "definition": "ms_syn_6",
+    "x": 136,
+    "y": -211
+  },
+  "c1": {
+    "definition": "ms_carry_1",
+    "x": -60,
+    "y": 49
+  },
+  "c2": {
+    "definition": "ms_carry_2",
+    "x": -146,
+    "y": 51
+  },
+  "c3": {
+    "definition": "ms_carry_3",
+    "x": -69,
+    "y": 122
+  },
+  "c4": {
+    "definition": "ms_carry_4",
+    "x": -170,
+    "y": 126
+  },
+  "c5": {
+    "definition": "ms_carry_5",
+    "x": -267,
+    "y": 103
+  },
+  "v1": {
+    "definition": "ms_vel_1",
+    "x": 60,
+    "y": 49
+  },
+  "v2": {
+    "definition": "ms_vel_2",
+    "x": 146,
+    "y": 51
+  },
+  "v3": {
+    "definition": "ms_vel_3",
+    "x": 69,
+    "y": 122
+  },
+  "v4": {
+    "definition": "ms_vel_4",
+    "x": 170,
+    "y": 126
+  },
+  "v5": {
+    "definition": "ms_vel_5",
+    "x": 267,
+    "y": 103
+  },
+  "bn": {
+    "definition": "ms_bn",
+    "x": -12,
+    "y": -97
+  },
+  "bn2": {
+    "definition": "ms_bn2",
+    "x": 20,
+    "y": -156
+  },
+  "bn3": {
+    "definition": "ms_bn3",
+    "x": -27,
+    "y": -215
+  },
+  "bw": {
+    "definition": "ms_bw",
+    "x": -166,
+    "y": 0
+  },
+  "be": {
+    "definition": "ms_be",
+    "x": 166,
+    "y": 0
+  },
+  "bs1": {
+    "definition": "ms_bs1",
+    "x": -12,
+    "y": 97
+  },
+  "bs2": {
+    "definition": "ms_bs2",
+    "x": 17,
+    "y": 159
+  },
+  "cap": {
+    "definition": "ms_cap",
+    "x": -28,
+    "y": 219
+  }
+}

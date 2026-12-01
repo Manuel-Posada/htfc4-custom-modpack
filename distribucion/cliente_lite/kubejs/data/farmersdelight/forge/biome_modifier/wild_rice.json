@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "tfc:river",
+    "tfc:lake",
+    "tfc:salt_marsh",
+    "tfc:lowlands"
+  ],
+  "features": "farmersdelight:patch_wild_rice",
+  "step": "vegetal_decoration"
+}

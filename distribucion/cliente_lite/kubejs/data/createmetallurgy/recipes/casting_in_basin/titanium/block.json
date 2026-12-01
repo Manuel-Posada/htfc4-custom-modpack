@@ -1,0 +1,23 @@
+{
+  "type": "createmetallurgy:casting_in_basin",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/titanium"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "amount": 900,
+      "fluid": "immersivegeology:fluid_titanium",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 860,
+  "result": {
+    "tag": "forge:storage_blocks/titanium"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "La Fragua Infernal (Hellforge)",
+  "category": "tfc:beneath",
+  "icon": "beneath:cursecoal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)Hellforge$() es una enorme fragua multibloque de alta capacidad construida con Hellbricks, $(l:beneath/ores_and_minerals#cursecoal)Cursecoal$() y Acueductos de Blackstone."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "ZXXXZ",
+            "XYYYX",
+            "XY0YX",
+            "XYYYX",
+            "ZXXXZ"
+          ],
+          [
+            "     ",
+            " XXX ",
+            " XXX ",
+            " XXX ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "Z": "beneath:blackstone_aqueduct[fluid=lava]",
+          "Y": "beneath:hellforge_side",
+          "0": "beneath:hellforge",
+          "X": "beneath:hellbricks"
+        }
+      },
+      "name": "Hellforge",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Requiere lava fluyendo en acueductos en sus cuatro esquinas, 21 Hellbricks y un centro de 3x3 relleno con pilas de $(l:beneath/ores_and_minerals#cursecoal)Cursecoal$() que luego se enciende."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sus ranuras aceptan tanto combustible como objetos a fundir y muestran un medidor térmico de lava similar al de la fragua de carbón."
+    }
+  ],
+  "read_by_default": true
+}

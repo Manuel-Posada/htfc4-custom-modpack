@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "cataclysm:cursium_ingot"
+  },
+  "second_input": {
+    "item": "cataclysm:cursium_ingot"
+  },
+  "tier": 6,
+  "result": {
+    "item": "kubejs:cursium_double_ingot"
+  }
+}

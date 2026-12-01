@@ -1,0 +1,1081 @@
+{
+  "vg_root": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_chestplate"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "vg_res_1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "vg_res_2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "vg_res_3": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "vg_res_4": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_res_5": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_res_6": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_res_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/blue_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "vg_agil_1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:jump",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_agil_2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:rabbit_foot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_agil_3": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/boots/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:step_height_addition",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "vg_agil_4": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:kelp"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:swim_speed",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_agil_5": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/boots/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_agil_6": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_agil_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shield"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "vg_carry_1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_end_1",
+          "lock_command": "tag @s remove tfcc_carry_end_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_carry_2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_end_2",
+          "lock_command": "tag @s remove tfcc_carry_end_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_carry_3": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_end_3",
+          "lock_command": "tag @s remove tfcc_carry_end_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_carry_4": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_end_4",
+          "lock_command": "tag @s remove tfcc_carry_end_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_carry_5": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_carry_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_end_5",
+          "lock_command": "tag @s remove tfcc_carry_end_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "vg_vit_1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/cooked_beef"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_vit_2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_vit_3": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/greaves/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_vit_4": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/wheat_bread"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_vit_5": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/helmet/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "vg_vit_6": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_vit_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/red_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor_toughness",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "vg_bn1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:cactus"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_bn2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/shield/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_bn3": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bn3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_bw": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/greaves/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_be": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather_boots"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_bs1": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/boots/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_bs2": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bs2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_bs2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.armor",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "vg_cap": {
+    "title": {
+      "translate": "skills.tfcc.vigor_endurance.vg_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.vigor_endurance.vg_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/blue_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:resistance",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

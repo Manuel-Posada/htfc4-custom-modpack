@@ -1,0 +1,17 @@
+# Comandos para pre-generar chunks en consola del servidor ANTES de abrir a jugadores
+
+# 1. Overworld (radio 3800 bloques = cubre cuevas Alex's Caves + umbral 3500 de Ice and Fire):
+chunky world minecraft:overworld
+chunky center 0 0
+chunky radius 3800
+chunky start
+
+# Comandos de control durante la pre-generacion:
+chunky progress
+chunky pause
+chunky continue
+
+# 2. Diagnostico de rendimiento en vivo (Spark y ServerCore):
+spark tps
+spark profiler start --timeout 60
+servercore status

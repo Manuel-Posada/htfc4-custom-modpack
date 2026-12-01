@@ -1,0 +1,24 @@
+# Valkyrien Skies 2 - Configuracion global de servidor (optimizada para multijugador 1.20.1)
+aiOnShips = false
+allowMobSpawns = false
+buoyancyFactorPerPocketVolume = 0.05
+defaultBlockElasticity = 0.25
+# Mayor friccion en cubiertas para reducir deslizamientos/caidas en modo crucero
+defaultBlockFriction = 0.78
+defaultBlockHardness = 1.0
+defaultBlockMass = 1000.0
+defaultSplitGraceTimer = 4
+# Desactivar limite vanilla de alcance para poder interactuar con cofres/timon en barcos grandes
+enableInteractDistanceChecks = false
+# Evita rubberbanding y "moved too quickly" sobre barcos en movimiento
+enableMovementChecks = false
+enablePocketBuoyancy = false
+enableWorldSplitting = false
+explosionBlastForce = 500000.0
+minScaling = 0.25
+miniShipSize = 0.5
+preventFluidEscapingShip = true
+preventVinesEscapingShip = true
+saveMobsPositionOnShip = true
+teleportReconnectedPlayers = true
+transformTeleports = true

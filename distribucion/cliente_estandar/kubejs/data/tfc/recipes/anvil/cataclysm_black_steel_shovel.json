@@ -1,0 +1,15 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "cataclysm:black_steel_ingot"
+  },
+  "result": {
+    "item": "kubejs:unfinished_cataclysm_black_steel_shovel"
+  },
+  "tier": 5,
+  "rules": [
+    "punch_last",
+    "hit_not_last"
+  ],
+  "apply_forging_bonus": false
+}

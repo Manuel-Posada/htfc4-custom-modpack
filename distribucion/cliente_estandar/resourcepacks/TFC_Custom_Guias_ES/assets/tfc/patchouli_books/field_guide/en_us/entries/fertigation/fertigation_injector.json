@@ -1,0 +1,84 @@
+{
+  "name": "Inyector de Fertirrigación",
+  "category": "tfc:fertigation",
+  "icon": "tfcfertigation:fertigation_injector",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "overview",
+      "text": "El $(thing)Fertigation Injector$() almacena hasta $(thing)10000 mB$() de fertilizante líquido o herbicida de compost podrido y trata automáticamente las tierras conectadas por debajo. Se rellena desde $(l:tfc:mechanics/barrels)Barriles$(), sobre $(l:tfc:mechanics/aqueducts)Acueductos$(), o combinado con una $(l:tfc:fertigation/sprinkler_rack)Sprinkler Rack$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "recipe",
+      "recipe": "tfcfertigation:crafting/fertigation_injector",
+      "text": "Sus componentes son $(thing)Copper Sheets$(), $(thing)Copper Trapdoor$(), $(thing)Brass Mechanisms$(), un $(thing)Barrel$() y $(thing)Glass Panes$()."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "aqueduct_setup",
+      "name": "Aqueduct Setup",
+      "text": "Coloca el inyector directamente sobre un tramo de acueducto con fluido; toda la red inferior definirá el área de cultivo cubierta.",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " 0 "
+          ],
+          [
+            " A "
+          ],
+          [
+            "BCD"
+          ]
+        ],
+        "mapping": {
+          "A": "tfcfertigation:fertigation_injector[facing=north,bottom_pipe_connected=false]",
+          "B": "tfc:rock/aqueduct/shale[east=true,fluid=water]",
+          "C": "tfc:rock/aqueduct/shale[east=true,west=true,fluid=water]",
+          "D": "tfc:rock/aqueduct/shale[west=true,fluid=water]"
+        }
+      }
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "aqueduct_mode",
+      "text": "Sobre un $(l:tfc:mechanics/aqueducts)Acueducto$(), escanea toda la red y fertiliza la tierra de cultivo cercana. Su interfaz y clic derecho muestran el fluido almacenado, segmentos activos, cultivos cubiertos y tiempo hasta el siguiente ciclo."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "ui",
+      "text": "Puedes usar cubos, jarras o barriles para llenar o vaciar su depósito.$(br2)Si contiene herbicida de compost podrido, cambia a modo herbicida en lugar de aportar nutrientes $(thing)N / P / K$() al suelo."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "firmalife_pipe",
+      "flag": "mod:firmalife",
+      "text": "Sobre una $(thing)Copper Pipe$() u $(thing)Oxidized Copper Pipe$(), entra en modo tubería de Firmalife y fertiliza las $(thing)jardineras (planters)$() e $(thing)hidropónicos$() al ritmo de los aspersores conectados."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Entradas Relacionadas",
+      "text": "Consulta estas entradas sobre suministro de líquidos, acueductos y aspersión local.",
+      "entries": [
+        "tfc:mechanics/barrels",
+        "tfc:mechanics/aqueducts",
+        "tfc:fertigation/sprinkler_rack"
+      ]
+    },
+    {
+      "type": "patchouli:relations",
+      "flag": "mod:firmalife",
+      "title": "Referencias de Firmalife",
+      "text": "Guías del sistema de aspersores y jardineras de invernadero compatibles con el modo tubería.",
+      "entries": [
+        "tfc:firmalife/irrigation",
+        "tfc:firmalife/planters"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfcfertigation:fertigation_injector": 0
+  }
+}

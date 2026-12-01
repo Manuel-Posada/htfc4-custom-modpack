@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "tfc:badlands",
+    "tfc:low_canyons",
+    "tfc:lowlands"
+  ],
+  "features": "farmersdelight:patch_wild_tomatoes",
+  "step": "vegetal_decoration"
+}

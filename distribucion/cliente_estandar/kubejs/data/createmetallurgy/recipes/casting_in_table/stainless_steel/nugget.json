@@ -1,0 +1,17 @@
+{
+  "type": "createmetallurgy:casting_in_table",
+  "ingredients": [
+    {
+      "item": "createmetallurgy:graphite_nugget_mold"
+    },
+    {
+      "amount": 10,
+      "fluidTag": "forge:molten_stainless_steel",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 40,
+  "result": {
+    "tag": "forge:nuggets/stainless_steel"
+  }
+}

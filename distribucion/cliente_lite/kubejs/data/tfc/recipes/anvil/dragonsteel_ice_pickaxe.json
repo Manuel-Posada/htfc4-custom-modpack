@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "kubejs:dragonsteel_ice_double_ingot"
+  },
+  "result": {
+    "item": "kubejs:unfinished_dragonsteel_ice_pickaxe"
+  },
+  "tier": 6,
+  "rules": [
+    "punch_last",
+    "bend_not_last",
+    "draw_not_last"
+  ],
+  "apply_forging_bonus": false
+}

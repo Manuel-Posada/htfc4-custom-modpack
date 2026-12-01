@@ -1,0 +1,1025 @@
+{
+  "fc_root": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:stone/axe/igneous_intrusive"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "fc_axe_1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_axe_2": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_axe_3": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/bismuth_bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_axe_4": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_axe_5": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_axe_6": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_axe_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fc_carp_1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/saw/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_carp_2": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/saw/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_carp_3": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/saw/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_carp_4": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/saw/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_carp_5": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_planks"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_carp_6": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_carp_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/saw/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fc_woodstr_1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_log"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_wood_str_1",
+          "lock_command": "tag @s remove tfcc_wood_str_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_woodstr_2": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:birch_log"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_wood_str_2",
+          "lock_command": "tag @s remove tfcc_wood_str_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_woodstr_3": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:spruce_log"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_wood_str_3",
+          "lock_command": "tag @s remove tfcc_wood_str_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_woodstr_4": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:acacia_log"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_wood_str_4",
+          "lock_command": "tag @s remove tfcc_wood_str_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_woodstr_5": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_woodstr_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:dark_oak_log"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_wood_str_5",
+          "lock_command": "tag @s remove tfcc_wood_str_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fc_for_1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:charcoal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mining_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_for_2": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:barrel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_for_3": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:straw"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fall_reduction",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_for_4": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chisel/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_for_5": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_for_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "vs_eureka:oak_ship_helm"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fc_bn1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bn2": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:iron_axe"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:breaking_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bn3": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bn3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bw": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/cooked_pork"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fc_be": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:crafting_table"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_bs1": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:oak_sapling"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:fortune",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fc_cap": {
+    "title": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.forestry_carpentry.fc_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/red_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_speed",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:axe_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:repair_cost",
+          "value": -0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

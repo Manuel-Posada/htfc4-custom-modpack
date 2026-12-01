@@ -1,0 +1,51 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Altares Antiguos",
+  "category": "tfc:beneath",
+  "icon": "beneath:lost_page",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Existen $(thing)Sacrificios$() rituales que puedes realizar en Beneath utilizando $(thing)Lost Pages$(), fragmentos de conocimiento prohibido hallados en $(thing)Fortalezas$(), $(thing)Portales en Ruinas$() y $(thing)Bastiones$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/ancient_altar",
+      "text": "El $(thing)Ancient Altar$() muestra y almacena hasta un stack de cualquier ítem. Usa $(item)$(k:key.use)$() para colocar o intercambiar objetos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Si no dispones de $(thing)Blackstone$(), el altar también puede fabricarse combinando $(thing)Hollín (Soot)$() con piedra común."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_from_soot",
+      "recipe2": "beneath:crafting/blackstone_bricks_from_soot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Casi todos los sacrificios exigen una $(thing)Gema tallada$() para activarse y la consumen al completarse. Coloca una página en blanco sobre el altar y usa $(item)$(k:key.use)$() con la gema para revelarla; luego pulsa $(item)$(k:key.use)$() con la página en la mano para leerla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada página activada detalla su $(thing)Coste$(), $(thing)Recompensa$() y $(thing)Castigo$(). Los valores se generan aleatoriamente al revelarse, así que dos páginas similares pueden tener utilidades distintas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Coste$() del sacrificio debe colocarse sobre otros altares antiguos situados al mismo nivel en un radio de 5 bloques del altar central con la página. Ten cuidado: cualquier exceso en un altar también se consumirá."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)Recompensa$() se obtiene pulsando $(item)$(k:key.use)$() sobre el altar central con la página en mano cuando el coste está presente. $(thing)Las recompensas se reducen a la mitad$() si el ritual se realiza en el Overworld."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Castigo$() aparece indicado en la propia página y varía desde «Sin Castigo» hasta objetos menores o ataques de monstruos peligrosos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Consulta los ejemplos conocidos en el capítulo $(l:beneath/list_of_sacrifices)Lista de Sacrificios$()."
+    }
+  ],
+  "read_by_default": true
+}

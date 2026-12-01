@@ -1,0 +1,85 @@
+{
+  "name": "Comida, Nutrición y Sed",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/item/food/orange.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Además del hambre, debes cuidar tu $(thing)Sed (Thirst)$() y tu $(thing)Nutrición$(). Comer restaura hambre y saturación."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Correr, nadar o ir $(l:getting_started/size_and_weight#overburdening)sobrecargado$() consume hambre y agua más rápido. Mantén pulsado $(item)$(k:key.sneak)$() sobre cualquier alimento en el inventario para ver sus nutrientes, agua y fecha de caducidad."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Todos los alimentos tienen fecha de $(l:mechanics/decay)caducidad (Decay)$(). Cocinarlos, salarlos, meterlos en vasijas ([Small Vessel]) o bodegas ([Cellar]) prolonga su duración."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A food tooltip may look like:$(br2)$(bold)Orange$()$(br)  $(2)$(bold)Expires on: 11:59 July 6, 1004 (in 1 month(s) and 1 day(s))$()$(br)  $(8)Nutrition:$(br)  - Saturation: 2%$(br)  - Water: 10%$(br)$(a)  - Fruit: 0.5"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/nutrition.png"
+      ],
+      "text": "Pantalla de Nutrición con las 5 barras dietéticas.",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "nutrients",
+      "text": "Existen 5 grupos: $(l)$(a)Fruta$()$(), $(l)$(2)Verdura$()$(), $(l)$(c)Proteína$()$(), $(l)$(6)Grano$()$() y $(l)$(5)Lácteos$()$(). Mantener una dieta equilibrada aumenta notablemente tu vida máxima; comer sopas o sándwiches combina varios nutrientes en un solo plato.",
+      "title": "Los 5 Nutrientes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)$(a)Fruit$()$(): Fruit nutrients are mostly found from $(l:the_world/wild_fruits)Fruiting Plants$(), like berry bushes, and fruit trees. A notable exception to this is $(l:mechanics/crops#pumpkin)Pumpkins$() and $(l:mechanics/crops#pumpkin)Melons$(), which nutritionally are fruits.$(br2)$(l)$(2)Vegetables$()$(): Found in nearly every $(l:mechanics/crops)Crop$().$(br2)$(l)$(c)Protein$()$(): Protein can be gotten from the meat of $(l:the_world/wild_animals)Animals$(). It can also be obtained from $(l:mechanics/crops#soybean)Soybeans$(), which have protein and vegetable nutrients."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)$(6)Grain$()$(): Grain is found in grain crops, such as $(l:mechanics/crops#barley)Barley$(). The processing of grain is on the $(l:mechanics/bread)Bread$() page. $(thing)Cattail$() and $(thing)Taro$() Roots are also grains.$(br2)$(l)$(5)Dairy$()$(): All dairy comes from $(thing)Milk$(), which comes from $(l:mechanics/animal_husbandry#dairy_animals)Dairy Animals$(). Processing and drinking milk is covered on the $(l:mechanics/dairy)Dairy$() page.$(br2)All the food in the world is not useful if it rots. See the $(l:mechanics/decay)Preservation$() page for information on preventing that."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thirst",
+      "text": "Bebe agua purificada o $(thing)agua dulce (Fresh Water)$() de ríos y lagos usando una [Jug] (¡hervirla en olla evita enfermedades!). Beber agua salada de mar deshidrata gravemente.",
+      "title": "La Sed (Thirst)"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "Y"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:air",
+          "Y": "tfc:plant/cattail[part=lower,fluid=water]"
+        }
+      },
+      "name": "Water Safety",
+      "text": "Ríos, lagos interiores y plantas como [Cattails] indican agua dulce.",
+      "enable_visualize": false
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/jug",
+      "text": "Fabrica y cuece una $(l:getting_started/pottery#jug)Ceramic Jug$() para llevar agua contigo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quedarte sin comida o agua reduce drásticamente tu velocidad y empieza a dañarte."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 10
+}

@@ -1,0 +1,39 @@
+
+
+    Combina [Gelatin] con [Sundrop] para crear §lRainbounce §lBoots§r, botas que anulan el daño por caída rebotando con una estela arcoíris.
+
+
+
+
+
+
+
+    Con [Sharpened Candy Cane] se fabrica el gancho §lCandy §lCane §lHook§r (ideal usar dos a la vez para balancearte entre desfiladeros).
+
+
+
+
+
+
+    Las [Pile of Gumballs] sirven para crear el arma §lShot §lGum§r (dispara proyectiles que rebotan en paredes) y el bloque §lGobthumper§r, que atrae a los colosales Gum Worms a la superficie.
+
+
+
+
+
+
+    Con el [Sweet Tooth] del Gum Worm se teje el §lSack §lof §lSating§r, un saco capaz de almacenar comida y alimentar automáticamente al portador.
+
+
+
+
+
+
+    Las [Gingerbread Crumbs] permiten crear el §lGingerbarrel§r y el §lConfection §lOven§r (que al recibir redstone hornea pequeños soldados de jengibre recolectores).
+
+
+
+
+
+
+    Finalmente, el §lConversion §lCrucible§r de las Licowitches junto con §lBiome §lTreats§r permite transmutar el bioma de un área pequeña entregándole bloques y catalizadores del bioma vinculado.

@@ -1,0 +1,41 @@
+{
+  "name": "Vagonetas",
+  "category": "tfc:mechanics",
+  "icon": "tfc:wood/chest_minecart/kapok",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)Vagonetas (Minecarts)$() permiten transportar jugadores, entidades y bloques pesados sin sufrir $(l:getting_started/size_and_weight#overburdening)sobrecarga$(). Puedes montar $(l:mechanics/decay#large_vessels)Large Vessels$(), $(l:mechanics/barrels)Barriles$(), $(l:mechanics/powderkegs)Powderkegs$(), $(l:mechanics/anvils)Yunques$() y $(l:mechanics/crucible)Crisoles$() pulsando $(item)$(k:key.use)$() + $(item)$(k:key.sneak)$(). Usa $(item)$(k:key.sneak)$() con la mano vacía para desmontarlos. Se forjan con $(thing)Hierro$() o $(thing)Acero$() (el acero rinde más piezas)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/redstone/activator_rail",
+      "recipe2": "tfc:crafting/vanilla/redstone/steel_activator_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/redstone/detector_rail",
+      "recipe2": "tfc:crafting/vanilla/redstone/steel_detector_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/redstone/minecart",
+      "recipe2": "tfc:crafting/vanilla/redstone/steel_minecart"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/redstone/rail",
+      "recipe2": "tfc:crafting/vanilla/redstone/steel_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/redstone/powered_rail"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/kapok_chest_minecart",
+      "text": "Las $(thing)vagonetas con cofre$() funcionan igual que los cofres de TFC: disponen de 18 ranuras y no admiten objetos enormes como troncos."
+    }
+  ],
+  "read_by_default": true
+}

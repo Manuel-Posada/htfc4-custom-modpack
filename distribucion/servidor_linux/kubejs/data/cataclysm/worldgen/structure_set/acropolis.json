@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:acropolis",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 913530101,
+    "spacing": 120,
+    "separation": 80,
+    "climate": {
+      "min_temperature": 8
+    }
+  }
+}

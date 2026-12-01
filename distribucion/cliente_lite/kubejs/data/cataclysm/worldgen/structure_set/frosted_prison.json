@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:frosted_prison",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 5872139439,
+    "spacing": 120,
+    "separation": 80,
+    "climate": {
+      "max_temperature": -5
+    }
+  }
+}

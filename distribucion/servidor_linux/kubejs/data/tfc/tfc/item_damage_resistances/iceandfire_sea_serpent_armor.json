@@ -1,0 +1,91 @@
+{
+  "ingredient": [
+    {
+      "item": "iceandfire:tide_blue_helmet"
+    },
+    {
+      "item": "iceandfire:tide_blue_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_blue_leggings"
+    },
+    {
+      "item": "iceandfire:tide_blue_boots"
+    },
+    {
+      "item": "iceandfire:tide_bronze_helmet"
+    },
+    {
+      "item": "iceandfire:tide_bronze_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_bronze_leggings"
+    },
+    {
+      "item": "iceandfire:tide_bronze_boots"
+    },
+    {
+      "item": "iceandfire:tide_deepblue_helmet"
+    },
+    {
+      "item": "iceandfire:tide_deepblue_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_deepblue_leggings"
+    },
+    {
+      "item": "iceandfire:tide_deepblue_boots"
+    },
+    {
+      "item": "iceandfire:tide_green_helmet"
+    },
+    {
+      "item": "iceandfire:tide_green_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_green_leggings"
+    },
+    {
+      "item": "iceandfire:tide_green_boots"
+    },
+    {
+      "item": "iceandfire:tide_purple_helmet"
+    },
+    {
+      "item": "iceandfire:tide_purple_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_purple_leggings"
+    },
+    {
+      "item": "iceandfire:tide_purple_boots"
+    },
+    {
+      "item": "iceandfire:tide_red_helmet"
+    },
+    {
+      "item": "iceandfire:tide_red_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_red_leggings"
+    },
+    {
+      "item": "iceandfire:tide_red_boots"
+    },
+    {
+      "item": "iceandfire:tide_teal_helmet"
+    },
+    {
+      "item": "iceandfire:tide_teal_chestplate"
+    },
+    {
+      "item": "iceandfire:tide_teal_leggings"
+    },
+    {
+      "item": "iceandfire:tide_teal_boots"
+    }
+  ],
+  "piercing": 35,
+  "slashing": 35,
+  "crushing": 30
+}

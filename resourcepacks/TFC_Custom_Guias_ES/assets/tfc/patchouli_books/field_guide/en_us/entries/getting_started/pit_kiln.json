@@ -1,0 +1,33 @@
+{
+  "name": "Horno de Pozo (Pit Kiln)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/pit_kiln.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Pit Kiln$() es tu primer horno de alta temperatura: durante 8 horas del juego calienta su contenido hasta 1400 °C ($(bold)$(e)Yellow White$()), cociendo cerámica y fundiendo cobre o bronce."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Materiales necesarios:$(br)$(li)Hasta 4 piezas pequeñas (o 1 grande como [Small Vessel]).$(li)8 de paja ($(thing)Straw$()).$(li)8 troncos ($(thing)Logs$()).$(li)Un [Firestarter] o arrojar una [Torch] encendida encima."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Construcción paso a paso:$(br2)$(bold)1.$() En un hoyo de 1x1 rodeado de bloques sólidos, coloca las piezas en el suelo con $(item)$(k:tfc.key.place_block)$() (tecla V).$(br)$(bold)2.$() Añade 8 de $(thing)Straw$() con click derecho.$(br)$(bold)3.$() Añade 8 $(thing)Logs$() con click derecho.$(br)$(bold)4.$() ¡Préndele fuego a la parte superior y espera a que consuma todo!"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/tutorial/pit_kiln_1.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_2.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_3.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_4.png",
+        "tfc:textures/gui/book/tutorial/pit_kiln_5.png"
+      ],
+      "text": "Secuencia visual de armado de un Pit Kiln.",
+      "border": true
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

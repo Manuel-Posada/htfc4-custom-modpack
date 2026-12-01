@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_dragonsteel_ice_pickaxe"
+  },
+  "second_input": {
+    "item": "tfc:metal/rod/black_steel"
+  },
+  "tier": 6,
+  "result": {
+    "item": "iceandfire:dragonsteel_ice_pickaxe"
+  }
+}

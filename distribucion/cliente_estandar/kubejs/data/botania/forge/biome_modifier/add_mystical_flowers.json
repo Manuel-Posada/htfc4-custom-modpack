@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#custom:mystical_flower_biomes",
+  "features": "botania:mystical_flowers",
+  "step": "vegetal_decoration"
+}

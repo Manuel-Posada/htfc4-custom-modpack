@@ -1,0 +1,21 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cómo Entrar en Beneath",
+  "category": "tfc:beneath",
+  "icon": "minecraft:flint_and_steel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Abrir paso hacia Beneath exige un ritual de sacrificio. Sostén una $(thing)Guadaña (Scythe)$(), busca un cerdo, cabra u oveja y reúne siete ofrendas alrededor (calaveras, yunques o lingotes/bloques chapados de oro, arrabio o acero negro colocados)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Abate al animal con la guadaña dentro de un radio de 5 bloques respecto a las ofrendas. Se abrirá un portal al inframundo, ¡pero cuidado con la invasión inicial de criaturas!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para sacrificios menores que no abren portales dimensionales, consulta $(l:beneath/ancient_altar)Altares Antiguos$()."
+    }
+  ],
+  "read_by_default": true
+}

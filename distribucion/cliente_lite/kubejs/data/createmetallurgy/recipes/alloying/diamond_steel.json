@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:alloying",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:dusts/diamond"
+    },
+    {
+      "amount": 40,
+      "fluid": "tfc:metal/nickel",
+      "nbt": {}
+    },
+    {
+      "amount": 60,
+      "fluid": "tfc:metal/black_steel",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "amount": 100,
+      "fluid": "kubejs:diamond_steel"
+    }
+  ]
+}

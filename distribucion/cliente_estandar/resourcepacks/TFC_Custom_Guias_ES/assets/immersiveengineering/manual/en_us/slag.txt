@@ -1,0 +1,6 @@
+Reciclaje de Escoria
+Cero Residuos
+La escoria ([Slag]) del alto horno se aprovecha en hormigón (<link;concrete;Concrete>), vidrio aislante y <link;chemicals;fertilizante industrial;fertilizer>.
+<&slag_gravel>Triturarla en la <link;crusher;Crusher> produce §2Slag Gravel§r (acelera el crecimiento de plantas acuáticas y puede volver a triturarse en arena).
+<&slag_glass>Fundirla produce §2Slag Glass§r, útil como aislante en relés de alta tensión.
+<&slag_bricks>También puede tallarse en §2Slag Bricks§r de alta resistencia a explosiones.

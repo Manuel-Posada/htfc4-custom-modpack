@@ -1,0 +1,75 @@
+{
+  "name": "Aleaciones Primitivas (Bronce y Latón)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ceramic/ingot_mold{tank:{\"Amount\":100,\"FluidName\":\"tfc:metal/bronze\"}}",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las $(thing)aleaciones$() combinan dos o más metales en porcentajes exactos para crear un metal superior. Tras el cobre, el siguiente escalón es cualquiera de los tres tipos de $(thing)Bronze$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Al inicio puedes alear directamente dentro de una $(thing)Small Vessel$() antes de meterla al [Pit Kiln], cuidando que la suma de mB de cada mineral caiga dentro del rango porcentual permitido."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Por ejemplo, para 1000 mB de $(thing)Bronze$() necesitas entre 880–920 mB de $(thing)Copper$() y 80–120 mB de $(thing)Tin$().$(br2)Los tres bronces permiten fabricar herramientas, $(l:mechanics/armor)armaduras$() y yunques de nivel Bronce."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/bronze",
+      "title": "Bronze",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)88 - 92 % : $(thing)Copper$()$(li)8 - 12 % : $(thing)Tin$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/bismuth_bronze",
+      "title": "Bismuth Bronze",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)20 - 30 % : $(thing)Zinc$()$(li)50 - 65 % : $(thing)Copper$()$(li)10 - 20 % : $(thing)Bismuth$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/black_bronze",
+      "title": "Black Bronze",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)50 - 70 % : $(thing)Copper$()$(li)10 - 25 % : $(thing)Silver$()$(li)10 - 25 % : $(thing)Gold$()$(br2)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Brass$() (Latón = Cobre + Zinc) es clave para mecanismos de $(l:mechanics/mechanical_power)Create$(), barcos y magia arcana.$(br2)$(thing)Rose Gold$() y $(thing)Sterling Silver$() se emplean más adelante en aceros especiales y rituales.",
+      "title": "Aleaciones Utilitarias"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "brass",
+      "item": "tfc:metal/ingot/brass",
+      "title": "Brass",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)88 - 92 % : $(thing)Copper$()$(li)8 - 12 % : $(thing)Zinc$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/rose_gold",
+      "title": "Rose Gold",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)15 - 30 % : $(thing)Copper$()$(li)70 - 85 % : $(thing)Gold$()$(br2)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:metal/ingot/sterling_silver",
+      "title": "Sterling Silver",
+      "link_recipes": false,
+      "text": "$(br)$(bold)Requirements:$()$(br)$(li)20 - 40 % : $(thing)Copper$()$(li)60 - 80 % : $(thing)Silver$()$(br2)"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "tfc:metal/ingot/bronze": 3,
+    "tfc:metal/ingot/bismuth_bronze": 4,
+    "tfc:metal/ingot/black_bronze": 5,
+    "tfc:metal/ingot/brass": 7
+  }
+}

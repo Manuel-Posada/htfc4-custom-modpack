@@ -1,0 +1,4 @@
+Planeador Plegable
+Surcando los Cielos
+<&recipe>El §2Collapsible Glider§r ofrece vuelo planeado de ingeniería sin necesidad de conseguir unos Elytra mágicos.
+<br>Construido con tela de cáñamo ([Hemp Fabric]) y aluminio, tiene menor durabilidad y sufre desgaste extra en picados bruscos o con cohetes, pero se repara fácilmente con [Hemp Fabric].

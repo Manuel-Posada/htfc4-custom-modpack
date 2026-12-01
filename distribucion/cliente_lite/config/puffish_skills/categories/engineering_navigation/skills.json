@@ -1,0 +1,163 @@
+{
+  "root": {
+    "definition": "en_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "w1": {
+    "definition": "en_work_1",
+    "x": -66,
+    "y": -44
+  },
+  "w2": {
+    "definition": "en_work_2",
+    "x": -152,
+    "y": -38
+  },
+  "w3": {
+    "definition": "en_work_3",
+    "x": -84,
+    "y": -115
+  },
+  "w4": {
+    "definition": "en_work_4",
+    "x": -185,
+    "y": -110
+  },
+  "w5": {
+    "definition": "en_work_5",
+    "x": -279,
+    "y": -79
+  },
+  "w6": {
+    "definition": "en_work_6",
+    "x": -162,
+    "y": -198
+  },
+  "n1": {
+    "definition": "en_nav_1",
+    "x": 53,
+    "y": -54
+  },
+  "n2": {
+    "definition": "en_nav_2",
+    "x": 139,
+    "y": -63
+  },
+  "n3": {
+    "definition": "en_nav_3",
+    "x": 53,
+    "y": -127
+  },
+  "n4": {
+    "definition": "en_nav_4",
+    "x": 153,
+    "y": -139
+  },
+  "n5": {
+    "definition": "en_nav_5",
+    "x": 253,
+    "y": -125
+  },
+  "n6": {
+    "definition": "en_nav_6",
+    "x": 109,
+    "y": -221
+  },
+  "l1": {
+    "definition": "en_log_1",
+    "x": -53,
+    "y": 54
+  },
+  "l2": {
+    "definition": "en_log_2",
+    "x": -139,
+    "y": 63
+  },
+  "l3": {
+    "definition": "en_log_3",
+    "x": -53,
+    "y": 127
+  },
+  "l4": {
+    "definition": "en_log_4",
+    "x": -153,
+    "y": 139
+  },
+  "l5": {
+    "definition": "en_log_5",
+    "x": -253,
+    "y": 125
+  },
+  "c1": {
+    "definition": "en_ord_1",
+    "x": 66,
+    "y": 44
+  },
+  "c2": {
+    "definition": "en_ord_2",
+    "x": 152,
+    "y": 38
+  },
+  "c3": {
+    "definition": "en_ord_3",
+    "x": 84,
+    "y": 115
+  },
+  "c4": {
+    "definition": "en_ord_4",
+    "x": 185,
+    "y": 110
+  },
+  "c5": {
+    "definition": "en_ord_5",
+    "x": 279,
+    "y": 79
+  },
+  "c6": {
+    "definition": "en_ord_6",
+    "x": 162,
+    "y": 198
+  },
+  "ex1": {
+    "definition": "en_ex_1",
+    "x": -25,
+    "y": -96
+  },
+  "ex2": {
+    "definition": "en_ex_2",
+    "x": 0,
+    "y": -157
+  },
+  "ex3": {
+    "definition": "en_ex_3",
+    "x": -55,
+    "y": -212
+  },
+  "bw": {
+    "definition": "en_bw",
+    "x": -165,
+    "y": 14
+  },
+  "be": {
+    "definition": "en_be",
+    "x": 165,
+    "y": -14
+  },
+  "bs1": {
+    "definition": "en_bs1",
+    "x": 0,
+    "y": 98
+  },
+  "bs2": {
+    "definition": "en_bs2",
+    "x": 37,
+    "y": 156
+  },
+  "cap": {
+    "definition": "en_cap",
+    "x": 0,
+    "y": 220
+  }
+}

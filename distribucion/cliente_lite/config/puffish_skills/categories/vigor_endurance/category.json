@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.vigor_endurance"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:metal/chestplate/wrought_iron"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

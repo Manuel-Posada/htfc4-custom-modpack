@@ -1,0 +1,77 @@
+{
+  "name": "Torre de Aspersión",
+  "category": "tfc:fertigation",
+  "icon": "tfcfertigation:drip_irrigation_rack",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "overview",
+      "text": "La $(thing)Sprinkler Rack$() extrae fluido de un $(l:tfc:mechanics/barrels)Barril$() abierto o contenedor superior y pulveriza la capa de $(l:tfc:mechanics/fertilizers)Tierra de Cultivo$() inferior con fertilizante líquido o herbicida. Para redes amplias en acueductos, usa el $(l:tfc:fertigation/fertigation_injector)Fertigation Injector$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "recipe",
+      "recipe": "tfcfertigation:crafting/drip_irrigation_rack",
+      "recipe2": "tfcfertigation:crafting/drip_irrigation_rack_leg",
+      "text": "Se ensambla con un $(thing)Barrel Rack$(), $(thing)Brass Mechanisms$() y una $(thing)Rack Leg$(). Las patas extra permiten elevar posteriormente el aspersor."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "structure",
+      "name": "Minimal Setup",
+      "text": "Coloca un contenedor abierto encima de la boquilla; los cultivos pulverizados deben quedar dos bloques por debajo de la base.",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ],
+          [
+            "C"
+          ],
+          [
+            "D"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "A": "tfc:wood/barrel/oak",
+          "B": "tfcfertigation:drip_irrigation_rack[enabled=false,half=upper,part=head]",
+          "C": "tfcfertigation:drip_irrigation_rack[enabled=false,half=lower,part=base]",
+          "D": "tfc:farmland/loam"
+        }
+      }
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "operation",
+      "text": "Pulsa $(item)Shift + Clic Derecho$() en la boquilla para encenderla o apagarla. Su radio inicial es $(thing)2$(). Usando una $(thing)Rack Leg$() sobre la torre sin contenedor arriba la eleva y suma $(thing)+1$() de radio por pata extra."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "modes",
+      "text": "$(thing)Modo Fertilizante$(): nutre la tierra de cultivo inferior consumiendo fertilizante líquido.$(br2)$(thing)Modo Herbicida$(): limpia malas hierbas, seca cultivos y devuelve la hierba a tierra desnuda en el área.$(br2)El agua simple no activa la aspersión."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Entradas Relacionadas",
+      "text": "Consulta las guías de barriles, nutrientes del suelo e inyectores automáticos.",
+      "entries": [
+        "tfc:mechanics/barrels",
+        "tfc:mechanics/pot",
+        "tfc:mechanics/fertilizers",
+        "tfc:fertigation/fertigation_injector"
+      ]
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfcfertigation:drip_irrigation_rack": 0,
+    "tfcfertigation:drip_irrigation_rack_leg": 1
+  }
+}

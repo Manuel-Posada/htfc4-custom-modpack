@@ -1,0 +1,21 @@
+{
+  "structures": [
+    {
+      "structure": "tfc_trees:plum_giant_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "climate": {
+      "min_temperature": 15,
+      "max_temperature": 40,
+      "min_rainfall": 220,
+      "max_rainfall": 450,
+      "min_forest": "sparse"
+    },
+    "spacing": 60,
+    "separation": 30,
+    "salt": 415936066
+  }
+}

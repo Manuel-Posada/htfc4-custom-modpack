@@ -1,0 +1,54 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cultivos del Inframundo",
+  "category": "tfc:beneath",
+  "icon": "beneath:gleamflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La tierra de almas puede ararse para crear $(thing)Soul Farmland$(). Aquí existen cinco nutrientes: Death, Destruction, Decay, Sorrow y Flame (visibles con una azada si son mayores que cero)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada cultivo abisal tiene un nutriente predilecto que va regenerando en lugar de consumir mientras absorbe los otros cuatro. No mueren, pero necesitan luz de bloque para crecer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fertilizantes compatibles: $(br)$(br)Azufre (Sulfur): 20% Decay, 10% Flame$(br)Pólvora: 60% Destruction, 10% Flame, 40% Death$(br)Lágrima de Ghast: 30% Sorrow$(br)Polvo de Blaze: 20% Flame"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También existen versiones puras en cofres que, combinadas, crean $(thing)Agonizing Fertilizer$() con los cinco nutrientes juntos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las Raíces Carmesíes (Decay), Raíces Distorsionadas (Destruction) y la Verruga del Nether (Death) pueden cultivarse para recargar nutrientes del suelo."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:gleamflower"
+        }
+      },
+      "name": "Gleamflower",
+      "text": "La Gleamflower (Flame) crece como cultivo y planta silvestre, sirviendo también como fuente de luz infinita.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "beneath:ghost_pepper",
+      "link_recipes": false,
+      "text": "Los Ghost Peppers (Sorrow) son chiles comestibles que puedes cosechar en Beneath."
+    }
+  ],
+  "read_by_default": true
+}

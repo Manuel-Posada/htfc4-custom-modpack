@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_soul_render"
+  },
+  "second_input": {
+    "item": "cataclysm:black_steel_ingot"
+  },
+  "tier": 6,
+  "result": {
+    "item": "cataclysm:soul_render"
+  }
+}

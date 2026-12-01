@@ -1,0 +1,173 @@
+{
+  "root": {
+    "definition": "ar_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "a1": {
+    "definition": "ar_ars_1",
+    "x": -62,
+    "y": -50
+  },
+  "a2": {
+    "definition": "ar_ars_2",
+    "x": -151,
+    "y": -53
+  },
+  "a3": {
+    "definition": "ar_ars_3",
+    "x": -71,
+    "y": -126
+  },
+  "a4": {
+    "definition": "ar_ars_4",
+    "x": -175,
+    "y": -129
+  },
+  "a5": {
+    "definition": "ar_ars_5",
+    "x": -276,
+    "y": -106
+  },
+  "a6": {
+    "definition": "ar_ars_6",
+    "x": -141,
+    "y": -217
+  },
+  "a7": {
+    "definition": "ar_ars_7",
+    "x": -261,
+    "y": -214
+  },
+  "b1": {
+    "definition": "ar_bot_1",
+    "x": 62,
+    "y": -50
+  },
+  "b2": {
+    "definition": "ar_bot_2",
+    "x": 151,
+    "y": -53
+  },
+  "b3": {
+    "definition": "ar_bot_3",
+    "x": 71,
+    "y": -126
+  },
+  "b4": {
+    "definition": "ar_bot_4",
+    "x": 175,
+    "y": -129
+  },
+  "b5": {
+    "definition": "ar_bot_5",
+    "x": 276,
+    "y": -106
+  },
+  "b6": {
+    "definition": "ar_bot_6",
+    "x": 141,
+    "y": -217
+  },
+  "b7": {
+    "definition": "ar_bot_7",
+    "x": 261,
+    "y": -214
+  },
+  "o1": {
+    "definition": "ar_occ_1",
+    "x": -62,
+    "y": 50
+  },
+  "o2": {
+    "definition": "ar_occ_2",
+    "x": -151,
+    "y": 53
+  },
+  "o3": {
+    "definition": "ar_occ_3",
+    "x": -71,
+    "y": 126
+  },
+  "o4": {
+    "definition": "ar_occ_4",
+    "x": -175,
+    "y": 129
+  },
+  "o5": {
+    "definition": "ar_occ_5",
+    "x": -276,
+    "y": 106
+  },
+  "o6": {
+    "definition": "ar_occ_6",
+    "x": -141,
+    "y": 217
+  },
+  "s1": {
+    "definition": "ar_sb_1",
+    "x": 62,
+    "y": 50
+  },
+  "s2": {
+    "definition": "ar_sb_2",
+    "x": 151,
+    "y": 53
+  },
+  "s3": {
+    "definition": "ar_sb_3",
+    "x": 71,
+    "y": 126
+  },
+  "s4": {
+    "definition": "ar_sb_4",
+    "x": 175,
+    "y": 129
+  },
+  "s5": {
+    "definition": "ar_sb_5",
+    "x": 276,
+    "y": 106
+  },
+  "s6": {
+    "definition": "ar_sb_6",
+    "x": 141,
+    "y": 217
+  },
+  "w1": {
+    "definition": "ar_w_1",
+    "x": -13,
+    "y": -100
+  },
+  "w2": {
+    "definition": "ar_w_2",
+    "x": 21,
+    "y": -161
+  },
+  "w3": {
+    "definition": "ar_w_3",
+    "x": -28,
+    "y": -221
+  },
+  "bw": {
+    "definition": "ar_bw",
+    "x": -172,
+    "y": 0
+  },
+  "be": {
+    "definition": "ar_be",
+    "x": 172,
+    "y": 0
+  },
+  "t1": {
+    "definition": "ar_t_1",
+    "x": -13,
+    "y": 100
+  },
+  "cap": {
+    "definition": "ar_cap",
+    "x": 17,
+    "y": 163
+  }
+}

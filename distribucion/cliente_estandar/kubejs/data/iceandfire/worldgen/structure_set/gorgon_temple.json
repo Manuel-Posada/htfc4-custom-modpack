@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "iceandfire:gorgon_temple",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 76489509,
+    "spacing": 104,
+    "separation": 64,
+    "climate": {
+      "min_temperature": 6
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Cuencos",
+  "category": "tfc:mechanics",
+  "icon": "tfc:ceramic/bowl",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los $(thing)Cuencos (Bowls)$() son utensilios muy versátiles para preparar $(l:mechanics/salad)Ensaladas$(), $(l:mechanics/pot)Sopas$(), $(l:mechanics/decay#salting)salar$() carne o aplicar $(thing)Polvo$() al $(l:mechanics/glassworking_applications#coloring)vidrio$() para teñirlo.$(br2)Pueden hacerse en $(thing)Cerámica$() moldeándolos con arcilla y cociéndolos en horno."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfc:clay_knapping/bowl_4",
+      "text": "En un solo tallado de arcilla se obtienen varios cuencos crudos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/bowl",
+      "title": "Cuencos de Madera",
+      "text": "También puedes fabricar cuencos de madera combinándola con $(thing)Pegamento (Glue)$().$(br2)El $(thing)Glue$() se prepara remojando $(thing)Bone Meal$() en un barril con $(l:mechanics/barrels#limewater)Limewater$()."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/glue",
+      "text": "Los cuencos pueden colocarse en el suelo como bloques y rellenarse con cualquier $(thing)Polvo$() obtenido moliendo menas, minerales o gemas en el $(l:mechanics/quern)Quern$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:tfc:powders",
+      "title": "Polvos en Cuenco",
+      "link_recipes": false,
+      "text": "Un cuenco admite hasta 16 unidades del mismo polvo. Para introducir polvo, pulsa $(item)$(k:key.use)$() sosteniéndolo. Para sacar uno, usa $(item)$(k:key.use)$() con la mano vacía.$(br2)Pulsa $(item)$(k:key.sneak)$() para vaciar todo el contenido de golpe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:powder/salt",
+      "link_recipes": false,
+      "text": "Si el cuenco contiene sal, hacer clic con carne cruda sin salar la salará al instante, igual que combinándola en tu inventario."
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfc:ceramic/unfired_bowl": 1,
+    "tfc:ceramic/bowl": 1,
+    "minecraft:bowl": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "tfc:plains",
+    "tfc:hills",
+    "tfc:rolling_hills"
+  ],
+  "features": "farmersdelight:patch_wild_onions",
+  "step": "vegetal_decoration"
+}

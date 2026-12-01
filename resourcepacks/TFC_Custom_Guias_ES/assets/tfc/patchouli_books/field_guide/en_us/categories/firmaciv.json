@@ -1,0 +1,6 @@
+{
+  "name": "Navegación Clásica (FirmaCiv)",
+  "description": "Canoas pirogas, kayaks, botes de remos, balandras ([Sloop]), sextantes, barómetros y navegación marítima tradicional.",
+  "icon": "firmaciv:textures/item/sextant_icon.png",
+  "sortnum": 50
+}

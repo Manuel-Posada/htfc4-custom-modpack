@@ -1,0 +1,47 @@
+{
+  "name": "Mesa de Escriba",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:black_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)Scribing Table$() permite renombrar objetos consumiendo $(l:mechanics/dye)Tinte Negro (Black Dye)$(), ya sea en ítem o en cubo de tinte líquido."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:wood/scribing_table/kapok"
+        }
+      },
+      "name": "",
+      "text": "La mesa de escriba.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/birch_scribing_table",
+      "text": "Receta de fabricación de la mesa de escriba."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/scribing.png"
+      ],
+      "text": "Escribe el nuevo nombre arriba, coloca el objeto a la izquierda y el tinte en el centro para recoger el resultado a la derecha.",
+      "border": false
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tag:tfc:scribing_tables": 2
+  }
+}

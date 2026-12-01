@@ -1,0 +1,1163 @@
+{
+  "ms_root": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:stick"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_1",
+          "lock_command": "tag @s remove tfcc_fist_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.01,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "ms_fist_2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:leather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_2",
+          "lock_command": "tag @s remove tfcc_fist_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_3": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_3",
+          "lock_command": "tag @s remove tfcc_fist_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_4": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_4",
+          "lock_command": "tag @s remove tfcc_fist_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_5": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_5",
+          "lock_command": "tag @s remove tfcc_fist_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_6": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_6",
+          "lock_command": "tag @s remove tfcc_fist_6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_7": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_7.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_7.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_7",
+          "lock_command": "tag @s remove tfcc_fist_7"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_fist_8": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_8.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_fist_8.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/red_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fist_8",
+          "lock_command": "tag @s remove tfcc_fist_8"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ms_syn_1": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/sword/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_1",
+          "lock_command": "tag @s remove tfcc_melee_syn_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_syn_2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/axe/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_2",
+          "lock_command": "tag @s remove tfcc_melee_syn_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_syn_3": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/sword/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_3",
+          "lock_command": "tag @s remove tfcc_melee_syn_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_syn_4": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/mace/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_4",
+          "lock_command": "tag @s remove tfcc_melee_syn_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_syn_5": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/sword/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_5",
+          "lock_command": "tag @s remove tfcc_melee_syn_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_syn_6": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_syn_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "iceandfire:dragonbone_sword"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_melee_syn_6",
+          "lock_command": "tag @s remove tfcc_melee_syn_6"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ms_carry_1": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:ceramic/vessel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_str_1",
+          "lock_command": "tag @s remove tfcc_carry_str_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_carry_2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:chest"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_str_2",
+          "lock_command": "tag @s remove tfcc_carry_str_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_carry_3": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:ceramic/large_vessel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_str_3",
+          "lock_command": "tag @s remove tfcc_carry_str_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_carry_4": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_str_4",
+          "lock_command": "tag @s remove tfcc_carry_str_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_carry_5": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_carry_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/blue_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_carry_str_5",
+          "lock_command": "tag @s remove tfcc_carry_str_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.025,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ms_vel_1": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/copper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.015,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_vel_2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.035,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_vel_3": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/mace/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:entity_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:protection_shred",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_vel_4": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:life_steal",
+          "value": 0.02,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_vel_5": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_vel_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ms_bn": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bn.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bn.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/hammer/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:knockback",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:toughness_shred",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_bn2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bn2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bn2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/mace/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.035,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_bn3": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bn3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bn3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/black_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:entity_reach",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ms_bw": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/cooked_beef"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ms_be": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:feather"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_bs1": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/chestplate/bronze"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_bs2": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_bs2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_bs2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ms_cap": {
+    "title": {
+      "translate": "skills.tfcc.martial_strength.ms_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.martial_strength.ms_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/ingot/red_steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

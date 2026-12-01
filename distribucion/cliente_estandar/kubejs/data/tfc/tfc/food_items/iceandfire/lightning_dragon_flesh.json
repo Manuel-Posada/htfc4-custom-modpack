@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "item": "iceandfire:lightning_dragon_flesh"
+  },
+  "hunger": 4,
+  "saturation": 2.0,
+  "decay_modifier": 1.5,
+  "protein": 3.0
+}

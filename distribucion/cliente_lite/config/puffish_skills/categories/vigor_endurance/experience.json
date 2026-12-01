@@ -1,0 +1,26 @@
+{
+  "level_limit": 34,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level * 110 + 140, 3200)"
+    }
+  },
+  "sources": [
+    {
+      "type": "puffish_skills:take_damage",
+      "data": {
+        "variables": {
+          "dmg": {
+            "operations": [
+              {
+                "type": "get_taken_damage"
+              }
+            ]
+          }
+        },
+        "experience": "max(1, dmg * 0.65)"
+      }
+    }
+  ]
+}

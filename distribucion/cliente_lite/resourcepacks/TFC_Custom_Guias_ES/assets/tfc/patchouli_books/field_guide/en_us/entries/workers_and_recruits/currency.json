@@ -1,0 +1,16 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Monedas",
+  "category": "tfc:workers_and_recruits",
+  "icon": "workerstfc:coin",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "WorkersTFC unifica la moneda de reclutas y comerciantes en el ítem $(thing)coin$().$(br)Para acuñar $(thing)coins$(), trabaja un lingote de cobre, bronce, plata u oro en el $(thing)Yunque$(); los metales más valiosos producen más monedas."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "workerstfc:anvil/coins1"
+    }
+  ]
+}

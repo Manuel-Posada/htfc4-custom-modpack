@@ -1,0 +1,136 @@
+{
+  "root_combat": {
+    "title": { "translate": "skills.tfcc.combat.root.title" },
+    "description": { "translate": "skills.tfcc.combat.root.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_sword" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:melee_damage", "value": 0.03, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:ranged_damage", "value": 0.03, "operation": "multiply_base" } }
+    ]
+  },
+  "bow_draw": {
+    "title": { "translate": "skills.tfcc.combat.bow_draw.title" },
+    "description": { "translate": "skills.tfcc.combat.bow_draw.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:bow" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:bow_projectile_speed", "value": 0.06, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:ranged_damage", "value": 0.04, "operation": "multiply_base" } }
+    ]
+  },
+  "crossbow_musket": {
+    "title": { "translate": "skills.tfcc.combat.ballistics.title" },
+    "description": { "translate": "skills.tfcc.combat.ballistics.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:crossbow" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:crossbow_projectile_speed", "value": 0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:armor_shred", "value": 0.05, "operation": "multiply_base" } }
+    ]
+  },
+  "sniper_capstone": {
+    "title": { "translate": "skills.tfcc.combat.sniper_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.sniper_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:spectral_arrow" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:ranged_damage", "value": 0.10, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:bow_projectile_speed", "value": 0.10, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:ranged_resistance_shred", "value": 0.10, "operation": "multiply_base" } }
+    ]
+  },
+  "sword_finesse": {
+    "title": { "translate": "skills.tfcc.combat.sword.title" },
+    "description": { "translate": "skills.tfcc.combat.sword.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_sword" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:sword_damage", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:repair_cost", "value": -0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "duelist_cap": {
+    "title": { "translate": "skills.tfcc.combat.duelist_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.duelist_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:diamond_sword" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:sword_damage", "value": 0.10, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "minecraft:generic.attack_speed", "value": 0.08, "operation": "multiply_base" } }
+    ]
+  },
+  "heavy_cleave": {
+    "title": { "translate": "skills.tfcc.combat.axe.title" },
+    "description": { "translate": "skills.tfcc.combat.axe.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_axe" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:axe_damage", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:toughness_shred", "value": 0.05, "operation": "multiply_base" } }
+    ]
+  },
+  "juggernaut_cap": {
+    "title": { "translate": "skills.tfcc.combat.jug_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.jug_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:netherite_axe" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:melee_damage", "value": 0.09, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:armor_shred", "value": 0.12, "operation": "multiply_base" } }
+    ]
+  },
+  "shield_wall": {
+    "title": { "translate": "skills.tfcc.combat.shield.title" },
+    "description": { "translate": "skills.tfcc.combat.shield.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:shield" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:melee_resistance", "value": 0.04, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:ranged_resistance", "value": 0.04, "operation": "multiply_base" } }
+    ]
+  },
+  "bastion_cap": {
+    "title": { "translate": "skills.tfcc.combat.bastion_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.bastion_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:iron_chestplate" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:resistance", "value": 0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "minecraft:generic.knockback_resistance", "value": 0.15, "operation": "addition" } }
+    ]
+  },
+  "battle_fervor": {
+    "title": { "translate": "skills.tfcc.combat.fervor.title" },
+    "description": { "translate": "skills.tfcc.combat.fervor.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:golden_apple" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:healing", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:stamina", "value": 0.05, "operation": "multiply_base" } }
+    ]
+  },
+  "warlord_cap": {
+    "title": { "translate": "skills.tfcc.combat.warlord_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.warlord_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:blaze_powder" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:life_steal", "value": 0.03, "operation": "addition" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:healing", "value": 0.10, "operation": "multiply_base" } }
+    ]
+  },
+  "beast_bond": {
+    "title": { "translate": "skills.tfcc.combat.tamed.title" },
+    "description": { "translate": "skills.tfcc.combat.tamed.desc" },
+    "icon": { "type": "item", "data": { "item": "minecraft:lead" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:tamed_damage", "value": 0.08, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:tamed_resistance", "value": 0.08, "operation": "multiply_base" } }
+    ]
+  },
+  "captain_cap": {
+    "title": { "translate": "skills.tfcc.combat.captain_cap.title" },
+    "description": { "translate": "skills.tfcc.combat.captain_cap.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "minecraft:saddle" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:tamed_damage", "value": 0.16, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:tamed_resistance", "value": 0.16, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:mount_speed", "value": 0.12, "operation": "multiply_base" } }
+    ]
+  }
+}

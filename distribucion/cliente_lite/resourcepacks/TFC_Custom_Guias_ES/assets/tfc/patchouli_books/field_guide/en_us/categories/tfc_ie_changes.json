@@ -1,0 +1,7 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Integración Immersive Engineering",
+  "description": "Cambios específicos de minerales, moldes, aleaciones, taladros y multibloques entre TerraFirmaCraft e Immersive Engineering.",
+  "icon": "immersiveengineering:manual",
+  "sortnum": 10
+}

@@ -1,0 +1,5 @@
+Ácido de Redstone
+Electrolito Industrial
+Al disolver §2Redstone Dust§r en agua dentro de una <link;mixer;Mixer> (1 polvo por 250 mB de agua) se obtiene [Redstone Acid], el electrolito esencial para fabricar <link;accumulators;Accumulators;recipes>.
+<&mixer>Producción continua en la <link;mixer;Mixer>.
+<&copper>Aplicado con un <link;chemthrower;Chemthrower> o <link;bottling_machine;Bottling Machine>, oxida y envejece bloques de cobre al instante.

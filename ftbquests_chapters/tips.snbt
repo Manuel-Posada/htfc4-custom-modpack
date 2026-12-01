@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tips"
+	group: ""
+	icon: "minecraft:diamond"
+	id: "1C0CF5C66C7CAB72"
+	images: [
+		{
+			dependency: "68DC32CE4CE4B4F1"
+			height: 6.0d
+			image: "kubejs:textures/item/img_ores.png"
+			rotation: 0.0d
+			width: 17.0d
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			click: "https://docs.google.com/spreadsheets/d/1w95cAerqIekwe78Djde422CGlTruIpq3CbLbakYdyMY/edit?usp=sharing"
+			dependency: "68DC32CE4CE4B4F1"
+			height: 1.0d
+			hover: ["{ftbquests.tfcc.q.77739b71de}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -10.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["68DC32CE4CE4B4F1"]
+		description: [
+			""
+			"{ftbquests.tfcc.q.32b0f08e1f}"
+			""
+			"{ftbquests.tfcc.q.fb2bb13b27}"
+			""
+			""
+			"{ftbquests.tfcc.q.42a7632635}"
+		]
+		hide_until_deps_complete: true
+		hide_until_deps_visible: true
+		icon: {
+			Count: 1
+			ForgeCaps: {
+				"tfc:item_heat": {
+					heat: 0.0f
+					ticks: 0L
+				}
+			}
+			id: "tfc:metal/pickaxe/copper"
+			tag: {
+				Damage: 0
+			}
+		}
+		id: "2C2C004C26DB9E93"
+		shape: "gear"
+		size: 3.0d
+		title: "{ftbquests.tfcc.q.b51b9b540c}"
+		x: -3.0d
+		y: -10.5d
+	}]
+	title: "{ftbquests.tfcc.q.f9bf6ced60}"
+}

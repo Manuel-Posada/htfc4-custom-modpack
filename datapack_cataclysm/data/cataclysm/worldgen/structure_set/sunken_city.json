@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:sunken_city",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 1673928450,
+    "spacing": 128,
+    "separation": 85,
+    "climate": {
+      "min_temperature": -15,
+      "max_temperature": 35
+    },
+    "spread_type": "triangular"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "structures": [
+    {
+      "structure": "iceandfire:mausoleum",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 14200531,
+    "spacing": 112,
+    "separation": 72,
+    "climate": {
+      "max_temperature": -4
+    }
+  }
+}

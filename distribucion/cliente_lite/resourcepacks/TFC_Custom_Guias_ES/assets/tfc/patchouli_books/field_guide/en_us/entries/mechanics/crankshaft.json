@@ -1,0 +1,28 @@
+{
+  "name": "Cigüeñales",
+  "category": "tfc:mechanics",
+  "icon": "tfc:crankshaft",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Cigüeñal (Crankshaft)$() transforma la $(l:mechanics/mechanical_power)Energía Rotacional$() en $(thing)Movimiento Lineal de Vaivén$(). Permite accionar máquinas como los $(l:mechanics/bellows)Fuelles (Bellows)$() o las $(l:mechanics/pumps)Bombas de Agua$().$(br2)Consta de dos piezas: la base y el eje. La base debe conectarse a un $(l:mechanics/mechanical_power#axle)Eje (Axle)$() y el dispositivo se coloca al extremo del eje."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfc:crankshaft",
+      "name": "",
+      "text": "Un $(thing)Crankshaft$() impulsado por un $(l:mechanics/mechanical_power#axle)Axle$().",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/crankshaft",
+      "text": "La base se fabrica con $(l:getting_started/primitive_alloys#brass)Latón (Brass)$(). Una vez colocada, añade el brazo usando una $(thing)Steel Rod$() sobre la base si hay un espacio libre en su lateral."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Conecta un $(l:mechanics/bellows)Fuelle (Bellows)$() junto al extremo del brazo para que sople automáticamente en cada ciclo (no se podrá accionar a mano mientras esté conectado).$(br2)También puede impulsar una $(l:mechanics/pumps)Bomba (Pump)$() para elevar y mover fluidos."
+    }
+  ],
+  "read_by_default": true
+}

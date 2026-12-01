@@ -1,0 +1,12 @@
+{
+  "ui.pvp_flagging.pvp_on": "Has activado tu modo PVP",
+  "ui.pvp_flagging.pvp_off": "Has desactivado tu modo PVP",
+  "ui.pvp_flagging.pvp_status": "PVP Activo: %s",
+  "ui.pvp_flagging.pvp_off_scheduled": "Saldrás del modo PVP en %s segundos",
+  "ui.pvp_flagging.pvp_off_scheduled_cancelled": "Cancelada la desactivación de PVP",
+  "ui.pvp_flagging.pvp_zone.entry_warning.unflagged": "Estás entrando en una zona PVP y quedarás marcado para combate.",
+  "ui.pvp_flagging.pvp_zone.entry_warning.flagged": "Estás entrando en una zona PVP.",
+  "ui.pvp_flagging.pvp_zone.prevent_unflag": "No puedes desactivar el PVP dentro de una zona PVP.",
+  "ui.pvp_flagging.welcome": "¡El modo PVP consensuado está activo! Para combatir con otros jugadores, usa %s",
+  "ui.pvp_flagging.system_message": "[PVP]: %s"
+}

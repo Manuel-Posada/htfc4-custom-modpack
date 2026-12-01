@@ -1,0 +1,35 @@
+# Eureka! Ships - Configuracion global de servidor (balance y estabilidad en crucero multijugador)
+allowDisassembly = true
+allowFloatersAndBalloonsOnNonEurekaShips = true
+antiVelocityMassRelevance = 1.4
+ballastNoWeight = 1000.0
+ballastWeight = 10000.0
+# Velocidad de elevacion moderada para evitar desincronizacion cliente-servidor entre chunks
+balloonElevationMaxSpeed = 3.5
+baseImpulseDescendRate = 3.0
+baseImpulseElevationRate = 1.8
+diagonals = true
+disassemblingTimeUntilForced = 60
+doFluidDrag = false
+elevationSnappiness = 1.0
+engineBoost = 0.25
+engineBoostExponentialPower = 1.0E-6
+engineBoostOffset = 2.0
+engineFuelMultiplier = 2.0
+# Ahorra combustible cuando el motor ya alcanzo 100% de calor
+engineFuelSaving = true
+engineHeatChangeExponent = 0.10000000149011612
+engineHeatGain = 0.029999999329447746
+engineHeatLoss = 0.009999999776482582
+# Empuje por motor, penalizacion por masa/tamano y topes realistas de velocidad
+enginePowerLinear = 120000.0
+enginePowerLinearMin = 4000.0
+linearBaseSpeed = 2.2
+speedMassScale = 1.6
+turnSpeed = 2.4
+maxSizeForTurnSpeedPenalty = 24.0
+# Limite seguro por barco en multijugador (6 jugadores + artilleria naval)
+maxShipBlocks = 8192
+maxBalloonsPerEngine = 64
+maxSpeedFromEngines = 13.0
+maxReverseSpeedFromEngines = 5.5

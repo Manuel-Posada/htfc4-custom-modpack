@@ -1,0 +1,17 @@
+{
+  "name": "Aislamiento del Alto Horno",
+  "category": "tfc:mechanics",
+  "icon": "tfcbetterbf:insulation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)Blast Furnace Insulation$() es una forma compacta de revestir tu $(l:mechanics/blast_furnace)Alto Horno$(). En lugar de cubrir todo alrededor con chapas, aplícalo directamente sobre los $(l:mechanics/fire_clay#fire_bricks)Fire Bricks$() con $(item)$(k:key.use)$(). Al picar el bloque recupera ambos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcbetterbf:crafting/insulation",
+      "text": "Fabricarlo consume la misma cantidad de $(thing)Wrought Iron Sheets$() que rodear un bloque entero de ladrillos refractarios."
+    }
+  ],
+  "read_by_default": true
+}

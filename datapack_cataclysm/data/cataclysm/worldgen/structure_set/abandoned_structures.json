@@ -1,0 +1,25 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:abandoned_spire",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:abandoned_temple",
+      "weight": 1
+    },
+    {
+      "structure": "cataclysm:abandoned_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 514659267,
+    "spacing": 96,
+    "separation": 64,
+    "climate": {
+      "max_temperature": -2
+    }
+  }
+}

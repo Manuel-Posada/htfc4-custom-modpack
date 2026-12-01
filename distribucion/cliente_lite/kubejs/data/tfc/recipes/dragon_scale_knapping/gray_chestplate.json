@@ -1,0 +1,17 @@
+{
+  "type": "tfc:knapping",
+  "knapping_type": "tfc:dragon_scale",
+  "pattern": [
+    "X   X",
+    "XXXXX",
+    "XXXXX",
+    "XXXXX",
+    " XXX "
+  ],
+  "ingredient": {
+    "item": "iceandfire:dragonscales_gray"
+  },
+  "result": {
+    "item": "iceandfire:armor_gray_chestplate"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "tfc:knapping",
+  "knapping_type": "tfc:dragon_scale",
+  "pattern": [
+    "     ",
+    "X   X",
+    "X   X",
+    "XX XX",
+    "     "
+  ],
+  "ingredient": {
+    "item": "iceandfire:dragonscales_sapphire"
+  },
+  "result": {
+    "item": "iceandfire:armor_sapphire_boots"
+  }
+}

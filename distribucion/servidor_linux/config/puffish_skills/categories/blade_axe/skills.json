@@ -1,0 +1,178 @@
+{
+  "root": {
+    "definition": "ba_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "sw1": {
+    "definition": "ba_sw_1",
+    "x": -57,
+    "y": -53
+  },
+  "sw2": {
+    "definition": "ba_sw_2",
+    "x": -146,
+    "y": -60
+  },
+  "sw3": {
+    "definition": "ba_sw_3",
+    "x": -61,
+    "y": -128
+  },
+  "sw4": {
+    "definition": "ba_sw_4",
+    "x": -164,
+    "y": -138
+  },
+  "sw5": {
+    "definition": "ba_sw_5",
+    "x": -266,
+    "y": -120
+  },
+  "sw6": {
+    "definition": "ba_sw_6",
+    "x": -122,
+    "y": -222
+  },
+  "sw7": {
+    "definition": "ba_sw_7",
+    "x": -242,
+    "y": -226
+  },
+  "ax1": {
+    "definition": "ba_ax_1",
+    "x": 66,
+    "y": -46
+  },
+  "ax2": {
+    "definition": "ba_ax_2",
+    "x": 155,
+    "y": -43
+  },
+  "ax3": {
+    "definition": "ba_ax_3",
+    "x": 82,
+    "y": -120
+  },
+  "ax4": {
+    "definition": "ba_ax_4",
+    "x": 186,
+    "y": -118
+  },
+  "ax5": {
+    "definition": "ba_ax_5",
+    "x": 284,
+    "y": -89
+  },
+  "ax6": {
+    "definition": "ba_ax_6",
+    "x": 159,
+    "y": -206
+  },
+  "ax7": {
+    "definition": "ba_ax_7",
+    "x": 278,
+    "y": -197
+  },
+  "c1": {
+    "definition": "ba_cond_1",
+    "x": -66,
+    "y": 46
+  },
+  "c2": {
+    "definition": "ba_cond_2",
+    "x": -155,
+    "y": 43
+  },
+  "c3": {
+    "definition": "ba_cond_3",
+    "x": -82,
+    "y": 120
+  },
+  "c4": {
+    "definition": "ba_cond_4",
+    "x": -186,
+    "y": 118
+  },
+  "c5": {
+    "definition": "ba_cond_5",
+    "x": -284,
+    "y": 89
+  },
+  "c6": {
+    "definition": "ba_cond_6",
+    "x": -159,
+    "y": 206
+  },
+  "p1": {
+    "definition": "ba_parry_1",
+    "x": 57,
+    "y": 53
+  },
+  "p2": {
+    "definition": "ba_parry_2",
+    "x": 146,
+    "y": 60
+  },
+  "p3": {
+    "definition": "ba_parry_3",
+    "x": 61,
+    "y": 128
+  },
+  "p4": {
+    "definition": "ba_parry_4",
+    "x": 164,
+    "y": 138
+  },
+  "p5": {
+    "definition": "ba_parry_5",
+    "x": 266,
+    "y": 120
+  },
+  "p6": {
+    "definition": "ba_parry_6",
+    "x": 122,
+    "y": 222
+  },
+  "sp1": {
+    "definition": "ba_sp_1",
+    "x": -4,
+    "y": -100
+  },
+  "sp2": {
+    "definition": "ba_sp_2",
+    "x": 34,
+    "y": -158
+  },
+  "sp3": {
+    "definition": "ba_sp_3",
+    "x": -9,
+    "y": -220
+  },
+  "sp4": {
+    "definition": "ba_sp_4",
+    "x": 60,
+    "y": -277
+  },
+  "bw": {
+    "definition": "ba_bw",
+    "x": -171,
+    "y": -10
+  },
+  "be": {
+    "definition": "ba_be",
+    "x": 171,
+    "y": 10
+  },
+  "bs1": {
+    "definition": "ba_bs1",
+    "x": -21,
+    "y": 98
+  },
+  "cap": {
+    "definition": "ba_cap",
+    "x": 3,
+    "y": 162
+  }
+}

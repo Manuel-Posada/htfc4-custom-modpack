@@ -1,0 +1,1372 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age-steel"
+	group: "4B506126B0B8AA84"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			"tfc:item_heat": {
+				heat: 0.0f
+				ticks: 0L
+			}
+		}
+		id: "firmalife:metal/ingot/stainless_steel"
+	}
+	id: "36C108823B7424ED"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2C1F40C6E45C5388"]
+			description: ["{ftbquests.tfcc.q.e92cdf429c}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "43D80720A648B27E"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{ftbquests.tfcc.q.9925fbda6e}"
+			tasks: [{
+				id: "373F56C4E35EB8A4"
+				item: "immersiveengineering:manual"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.3dc1553efc}"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43D80720A648B27E"]
+			description: ["{ftbquests.tfcc.q.995229b947}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "tfc:metal/ingot/steel"
+			}
+			id: "373DD844B47B408E"
+			tasks: [
+				{
+					count: 32L
+					id: "4697B7AD4D8ADD5D"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "147E167232A34C42"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/rod/steel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "23B04A9DA6AF0A48"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					id: "7FF37E611AD2CA86"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.d1a2afa776}"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["373DD844B47B408E"]
+			description: [
+				"{ftbquests.tfcc.q.cd75380036}"
+				"{ftbquests.tfcc.q.c75f5762d7}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:dynamo"
+			id: "30F07C1929542A93"
+			tasks: [
+				{
+					id: "770CA8E060E0D718"
+					item: "immersiveengineering:watermill"
+					type: "item"
+				}
+				{
+					id: "453E34B37E12BA65"
+					item: "immersiveengineering:windmill"
+					type: "item"
+				}
+				{
+					id: "62455FD791B28BF8"
+					item: "immersiveengineering:dynamo"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "41243668BB13318E"
+					item: "immersiveengineering:connector_lv"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "03B5F5471099C452"
+					item: "immersiveengineering:connector_lv_relay"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2DFD3A7E05A5764D"
+					item: "immersiveengineering:wirecoil_copper"
+					type: "item"
+				}
+				{
+					id: "3E9E542DE1CC9A21"
+					item: "immersiveengineering:treated_post"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1e39f4b7f0}"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.67432a2f67}"
+				"{ftbquests.tfcc.q.0b8fb4161b}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+				"{image:immersiveengineering:textures/item/tool_manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_crusher.png"
+				}
+			}
+			id: "1C7CB4780DE235F3"
+			tasks: [
+				{
+					count: 10L
+					id: "78332C92C7A3533F"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "703417E7C65B49FF"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "71099757EB703400"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "305428E672EF448E"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1056b63fdc}"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2C1F40C6E45C5388"
+				"0131052F551C8267"
+			]
+			description: ["{ftbquests.tfcc.q.20f4fdc2a3}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "45DFA5CC612AAB64"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{ftbquests.tfcc.q.9925fbda6e}"
+			tasks: [{
+				id: "652EE9A5F96BDC05"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "pneumaticcraft:book"
+					}
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.033ebdb924}"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45DFA5CC612AAB64"]
+			description: [
+				"{ftbquests.tfcc.q.14d552143a}"
+				"{ftbquests.tfcc.q.c11e346ef0}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+			id: "1BB2C94F47D40D17"
+			subtitle: "{ftbquests.tfcc.q.6a61653dc6}"
+			tasks: [
+				{
+					count: 5L
+					id: "7E1C99BBBB5710C9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfc:metal/double_ingot/wrought_iron"
+					}
+					title: "{ftbquests.tfcc.q.fae332e0ae}"
+					type: "item"
+				}
+				{
+					id: "3B96EF29B084D99A"
+					item: "minecraft:tnt"
+					type: "item"
+				}
+				{
+					id: "4AB022CFFAF2BE33"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "pneumaticcraft:ingot_iron_compressed"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.ea5c31a7f0}"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.7c98fa7c73}"
+				"{ftbquests.tfcc.q.0b8fb4161b}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+				"{image:immersiveengineering:textures/item/tool_manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_metalpress.png"
+				}
+			}
+			id: "491F114EDDF827AC"
+			tasks: [
+				{
+					count: 2L
+					id: "01758A01D06A8DDD"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					id: "75E2C5362A1F1E42"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					id: "27E6EC23F959373B"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					id: "6C7AA549A7A8EF0A"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2913F5EDB363B9E4"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.e243e62553}"
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.a13939c722}"
+				""
+				"{ftbquests.tfcc.q.deea3e6507}"
+				"{ftbquests.tfcc.q.036e33d4ed}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_arcfurnace.png"
+				}
+			}
+			id: "18861B01D62463AB"
+			tasks: [
+				{
+					count: 5L
+					id: "5565D850F99C8188"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "23CCE309F1838938"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "1D496BFA6206DE20"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "7E10C251AE4CDA4A"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 27L
+					id: "0F118769B8606865"
+					item: "tfc:fire_bricks"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5A99C7CF9F973CC7"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					id: "2C5BCDDC860E90BF"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "02F33F466F912EF4"
+					item: "immersiveengineering:sheetmetal_steel"
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "14F365771B9FFE6C"
+					item: "immersiveengineering:slab_sheetmetal_steel"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1c3b7a046a}"
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.beb8716305}"
+				"{ftbquests.tfcc.q.9b73a37a95}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_sawmill.png"
+				}
+			}
+			id: "6F249D70A8A5A365"
+			tasks: [
+				{
+					count: 8L
+					id: "3ECEBC9ECDBFEA35"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C64952D7437CFBE"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5AF0A14341872861"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "7B846576CA7C54D1"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7F48D5BD544339C6"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "10E88D04933F5343"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.6fff5405f2}"
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2787ABC6AB238E88"]
+			description: ["{ftbquests.tfcc.q.ea394853ad}"]
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:sample_drill"
+			id: "70ECED9DE7F25427"
+			tasks: [{
+				id: "20D142ED0F332C3F"
+				item: "immersiveengineering:sample_drill"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.afa769f6a4}"
+			x: -2.4642857142857153d
+			y: -9.392857142857139d
+		}
+		{
+			dependencies: ["2787ABC6AB238E88"]
+			description: [
+				"{ftbquests.tfcc.q.cfa07ea11f}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_refinery.png"
+				}
+			}
+			id: "276A0C4688CE6EDA"
+			tasks: [
+				{
+					count: 8L
+					id: "7346D4187BDE71F8"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "0DD749E277EE875E"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0AB71C38AEB4F517"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "07DAF934EAB86F53"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "57B69D69F5E79A50"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5260F35381FC4C45"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.a7a49e134b}"
+			x: 0.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["276A0C4688CE6EDA"]
+			description: [
+				"{ftbquests.tfcc.q.0e93e74a43}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_diesel.png"
+				}
+			}
+			id: "12D6E3396EFCBA0E"
+			tasks: [
+				{
+					count: 8L
+					id: "385DDE65DAFFD14C"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "343B4EE2C4E79012"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "388A76CA27C78A14"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "7D4A62A487919EB8"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7575FB843AAAF78A"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7FE9E97EECE1B56B"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.32f709c368}"
+			x: -1.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"12D6E3396EFCBA0E"
+				"70ECED9DE7F25427"
+			]
+			description: [
+				"{ftbquests.tfcc.q.dfa9e08f5a}"
+				""
+				"{ftbquests.tfcc.q.01ecf763d1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_excavator.png"
+				}
+			}
+			id: "29A45271A949120C"
+			tasks: [
+				{
+					count: 26L
+					id: "5DEF573A45886A5A"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "70E2C7B785FD6CF9"
+					item: "immersiveengineering:radiator"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "70185B53C9520495"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "72489A1DED396A3F"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4535D3C4D5173591"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "12FBFD401E8E9D75"
+					item: "immersiveengineering:sheetmetal_steel"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "76F95012061E8846"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8e59b04c6a}"
+			x: -2.392857142857139d
+			y: -10.964285714285712d
+		}
+		{
+			dependencies: ["18861B01D62463AB"]
+			description: [
+				"{ftbquests.tfcc.q.a13939c722}"
+				"{ftbquests.tfcc.q.0b8fb4161b}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+				"{ftbquests.tfcc.q.036e33d4ed}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_cokker.png"
+				}
+			}
+			id: "7CA1B561305D1769"
+			tasks: [
+				{
+					count: 5L
+					id: "422D3C079F92ED52"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 82L
+					id: "0C53C7EAFB886527"
+					item: "immersiveengineering:slab_steel_scaffolding_grate_top"
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "44C076803F438D9E"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "4D8A4CCD1DFF5369"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 193L
+					id: "08B7694B62384900"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "immersiveengineering:steel_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "28046813A245BBE3"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					id: "2F8900BC044F51C1"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+				{
+					id: "36C6E87241E0ECCB"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "739C7198BC83B36B"
+					item: "immersiveengineering:slab_storage_steel"
+					type: "item"
+				}
+				{
+					count: 182L
+					id: "15B0988912DB5D1A"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "34BBA731687F07F6"
+					item: "immersiveengineering:concrete"
+					type: "item"
+				}
+				{
+					count: 27L
+					id: "4AB45C33AC3E4ED2"
+					item: "immersiveengineering:concrete_tile"
+					type: "item"
+				}
+				{
+					count: 51L
+					id: "18C434B42697B887"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.2ba650d9d0}"
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["05DB83EADA0C373C"]
+			description: [
+				"{ftbquests.tfcc.q.afc73e3ad5}"
+				"{ftbquests.tfcc.q.27e6389ea1}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_destillation.png"
+				}
+			}
+			id: "19AD8E828CCCDDBA"
+			tasks: [
+				{
+					count: 25L
+					id: "1C16A46ED77328AA"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 60L
+					id: "2FB5A4F2A66E6560"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+				{
+					id: "4F8B027708B01608"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "08E1A877D1B85E81"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5A8426E1EF35A23C"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "3D01B5B75A315C6D"
+					item: "immersiveengineering:slab_steel_scaffolding_grate_top"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.afc73e3ad5}"
+			x: 2.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.600e30e22e}"
+				"{ftbquests.tfcc.q.3dcb30c600}"
+				"{image:immersiveengineering:textures/item/tool_manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:coal_coke"
+			id: "6904F9FB6960E0BD"
+			tasks: [
+				{
+					count: 8L
+					id: "1D88E00C1A967C65"
+					item: "immersiveengineering:coal_coke"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "513406482036E013"
+					item: { Count: 9, id: "tfmg:coke_oven" }
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.cd11b40306}"
+			x: -1.0357142857142847d
+			y: -6.9285714285714235d
+		}
+		{
+			dependencies: [
+				"18861B01D62463AB"
+				"6904F9FB6960E0BD"
+			]
+			description: [
+				"{ftbquests.tfcc.q.b72c7e23b9}"
+				"{ftbquests.tfcc.q.3dff6d0f25}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersiveengineering:storage_steel"
+			id: "2787ABC6AB238E88"
+			tasks: [
+				{
+					count: 64L
+					id: "56924F9C1994628A"
+					item: "immersiveengineering:dust_coke"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6AE31B4A5EB87739"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/irons"
+						}
+					}
+					title: "{ftbquests.tfcc.q.fae332e0ae}"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.030b06b794}"
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.6dbd9e9e7f}"
+				"{ftbquests.tfcc.q.7b725cf6b1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_squezzer.png"
+				}
+			}
+			id: "0094EADB6FDB4B13"
+			tasks: [
+				{
+					count: 6L
+					id: "15DF07AC7DE360D8"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "046AFE3CF51FD6DD"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "74B4AE0DE7471041"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "1892A8D324E933C8"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1CA85AE8CAD8E83D"
+					item: "immersiveengineering:wooden_barrel"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4D15F1B256A3C63A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "immersiveengineering:steel_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3BF2089E9E086741"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.fc95dcc699}"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4303E25D027452E9"]
+			description: [
+				"{ftbquests.tfcc.q.16cf768634}"
+				"{ftbquests.tfcc.q.16ef91239e}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+				"{image:immersiveengineering:textures/item/tool_manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_derrik.png"
+				}
+			}
+			id: "3539A35820F5283F"
+			tasks: [
+				{
+					count: 5L
+					id: "37F093C8641C13AB"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 119L
+					id: "2F199CED320F0CC0"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "immersiveengineering:steel_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7B149F93C5B234D6"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "45F80CCF0A9989E5"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "2518781554670E83"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "55CBE2C698D9A764"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "1177415FA465D266"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "56CD5B3B5DE0AD28"
+					item: "immersiveengineering:slab_steel_scaffolding_standard"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.b32f5fc8c4}"
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2787ABC6AB238E88"]
+			description: [
+				"{ftbquests.tfcc.q.6fb6d52abe}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: "tfc:bucket/metal/unknown"
+			id: "665DDA9CC99F582F"
+			title: "{ftbquests.tfcc.q.6935a689fc}"
+			x: 0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["30F07C1929542A93"]
+			description: [
+				"{ftbquests.tfcc.q.1f15bffc15}"
+				"{ftbquests.tfcc.q.ce2ad86fd0}"
+			]
+			hide_until_deps_visible: true
+			icon: "mekanism:pigment_mixer"
+			id: "3C277EBB6E9A0DB3"
+			tasks: [
+				{
+					count: 5L
+					id: "77723764CA472D17"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					id: "05D0A46756A6A934"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "immersiveengineering:steel_fence"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "65574FE4CFD09474"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "3BCC8F0FE7ABE296"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "345E9EEA3A26CCFA"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7E25A65D01B4065B"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.709f0e1052}"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["26C796BFC4F33E55"]
+			description: [
+				"{ftbquests.tfcc.q.5b6d664f8f}"
+				"{ftbquests.tfcc.q.a875c9b317}"
+				"{image:pneumaticcraft:textures/item/manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "pneumaticcraft:pressure_chamber_interface"
+			id: "759538C10540F07F"
+			tasks: [
+				{
+					count: 2L
+					id: "7EF66F6E54988E63"
+					item: "pneumaticcraft:pressure_chamber_interface"
+					type: "item"
+				}
+				{
+					id: "6C22F0C1AF22E4AA"
+					item: "pneumaticcraft:pressure_chamber_valve"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "1F56AF769094C51E"
+					item: "pneumaticcraft:pressure_chamber_wall"
+					type: "item"
+				}
+				{
+					id: "08474A71C092004F"
+					item: "pneumaticcraft:pressure_chamber_glass"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.47a2bef1af}"
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1BB2C94F47D40D17"]
+			description: [
+				"{ftbquests.tfcc.q.9ca8d43f41}"
+				"{ftbquests.tfcc.q.a875c9b317}"
+				"{image:pneumaticcraft:textures/item/manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "pneumaticcraft:air_compressor"
+			id: "26C796BFC4F33E55"
+			tasks: [
+				{
+					count: 6L
+					id: "346E54FA4635B42D"
+					item: "pneumaticcraft:pressure_tube"
+					type: "item"
+				}
+				{
+					id: "3C21ABB1F370FB89"
+					item: "pneumaticcraft:air_compressor"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.bddf6fdb0e}"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["45DFA5CC612AAB64"]
+			description: [
+				""
+				"{ftbquests.tfcc.q.65cba527c7}"
+			]
+			hide_until_deps_visible: true
+			icon: "pneumaticcraft:plastic"
+			id: "7ECEB1B69DA49C01"
+			subtitle: "{ftbquests.tfcc.q.cc8244bf98}"
+			tasks: [
+				{
+					id: "76452ACE0B7E9275"
+					item: "pneumaticcraft:plastic"
+					type: "item"
+				}
+				{
+					id: "2202A647BBE3532D"
+					item: "pneumaticcraft:heat_frame"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1c230158ba}"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3539A35820F5283F"]
+			description: [
+				"{ftbquests.tfcc.q.a08fb0728b}"
+				"{ftbquests.tfcc.q.deea3e6507}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "kubejs:textures/item/img_pumpjack.png"
+				}
+			}
+			id: "05DB83EADA0C373C"
+			tasks: [
+				{
+					count: 11L
+					id: "72EB6FE06AB6ACEB"
+					item: "immersiveengineering:steel_scaffolding_standard"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7ED56B1EE058AB46"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					id: "414585CB2B38811A"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "71F5400F9FE7C841"
+					item: "immersiveengineering:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "14647E70C2FC38F0"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5C4A853CDB3E2648"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "57A1417C6377ADCC"
+					item: "immersiveengineering:sheetmetal_steel"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "022D3E1D181B01B9"
+					item: "immersiveengineering:treated_fence"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.cb7ad295e3}"
+			x: 1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["18861B01D62463AB"]
+			description: ["{ftbquests.tfcc.q.f72b5d0bbe}"]
+			hide_until_deps_visible: true
+			icon: "refinedstorage:silicon"
+			id: "3490ED7CDC9A2831"
+			subtitle: "{ftbquests.tfcc.q.14332ee3d8}"
+			tasks: [{
+				id: "636136F8C828BD54"
+				item: "refinedstorage:silicon"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.ec47388b27}"
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["759538C10540F07F"]
+			description: [
+				"{ftbquests.tfcc.q.d105135134}"
+				"{ftbquests.tfcc.q.82a553b743}"
+				"{image:pneumaticcraft:textures/item/manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "minecraft:wolf_spawn_egg"
+			id: "284FB0B8DF53D0DC"
+			tasks: [{
+				id: "1E47FBB4140E8271"
+				item: "minecraft:wolf_spawn_egg"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.3eb7f4b843}"
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"70ECED9DE7F25427"
+				"29A45271A949120C"
+			]
+			description: [
+				"{ftbquests.tfcc.q.b91e136551}"
+				"{ftbquests.tfcc.q.f12e4ee42d}"
+				"{ftbquests.tfcc.q.01ecf763d1}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersivegeology:compound_dust_osmium"
+			id: "50E538CA2080453C"
+			tasks: [
+				{
+					id: "318153FD23E6CEBE"
+					item: "immersivegeology:crushed_ore_millerite"
+					type: "item"
+				}
+				{
+					id: "6B42F8ED854A2A41"
+					item: "immersivegeology:dirty_crushed_ore_cobaltite"
+					type: "item"
+				}
+				{
+					id: "125A9F86BAB72AE4"
+					item: "tfc:ore/pyrite"
+					type: "item"
+				}
+				{
+					id: "5FDDD4F0E9C1BA06"
+					item: "immersivegeology:dirty_crushed_ore_uraninite"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.4419f1c20b}"
+			x: -4.464285714285715d
+			y: -10.928571428571423d
+		}
+		{
+			dependencies: ["6904F9FB6960E0BD"]
+			description: [
+				"{ftbquests.tfcc.q.5058f1af83}"
+				"{ftbquests.tfcc.q.501c53d24d}"
+				"{image:immersiveengineering:textures/item/tool_manual.png width:15 height:15 align:1}"
+			]
+			hide_until_deps_visible: true
+			icon: "tfmg:coal_coke_dust"
+			id: "74994858ACA9FEB0"
+			tasks: [{
+				count: 8L
+				id: "6FD15B4330A8BB1C"
+				item: "tfmg:coal_coke_dust"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.d1f29a9ba4}"
+			x: -2.6785714285714235d
+			y: -6.9285714285714235d
+		}
+	]
+	title: "{ftbquests.tfcc.q.d54a9ece56}"
+}

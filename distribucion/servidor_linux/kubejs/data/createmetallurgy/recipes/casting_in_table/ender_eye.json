@@ -1,0 +1,17 @@
+{
+  "type": "createmetallurgy:casting_in_table",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "amount": 10,
+      "fluid": "kubejs:molten_blaze",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 80,
+  "result": {
+    "item": "minecraft:ender_eye"
+  }
+}

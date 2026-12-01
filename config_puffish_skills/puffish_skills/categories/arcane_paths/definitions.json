@@ -1,0 +1,74 @@
+﻿{
+  "root_arcane": {
+    "title": { "translate": "skills.tfcc.arcane.root.title" },
+    "description": { "translate": "skills.tfcc.arcane.root.desc" },
+    "icon": { "type": "item", "data": { "item": "botania:mana_powder" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_damage", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_resistance", "value": 0.05, "operation": "multiply_base" } }
+    ]
+  },
+  "source_weave": {
+    "title": { "translate": "skills.tfcc.arcane.source.title" },
+    "description": { "translate": "skills.tfcc.arcane.source.desc" },
+    "icon": { "type": "item", "data": { "item": "ars_nouveau:source_gem" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_damage", "value": 0.06, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_resistance_shred", "value": 0.05, "operation": "multiply_base" } }
+    ]
+  },
+  "botanic_vitality": {
+    "title": { "translate": "skills.tfcc.arcane.botania.title" },
+    "description": { "translate": "skills.tfcc.arcane.botania.desc" },
+    "icon": { "type": "item", "data": { "item": "botania:livingrock" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:natural_regeneration", "value": 0.06, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:healing", "value": 0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "occult_pact": {
+    "title": { "translate": "skills.tfcc.arcane.occult.title" },
+    "description": { "translate": "skills.tfcc.arcane.occult.desc" },
+    "icon": { "type": "item", "data": { "item": "occultism:spirit_attuned_gem" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_resistance", "value": 0.07, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:stealth", "value": 0.06, "operation": "multiply_base" } }
+    ]
+  },
+  "spellblade": {
+    "title": { "translate": "skills.tfcc.arcane.spellblade.title" },
+    "description": { "translate": "skills.tfcc.arcane.spellblade.desc" },
+    "icon": { "type": "item", "data": { "item": "botania:manasteel_sword" } },
+    "rewards": [
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:magic_damage", "value": 0.05, "operation": "multiply_base" } },
+      { "type": "puffish_skills:attribute", "data": { "attribute": "puffish_attributes:melee_damage", "value": 0.04, "operation": "multiply_base" } }
+    ]
+  },
+  "unlock_ring": {
+    "title": { "translate": "skills.tfcc.arcane.ring.title" },
+    "description": { "translate": "skills.tfcc.arcane.ring.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "botania:mana_ring" } },
+    "rewards": [
+      { "type": "puffish_skills:command", "data": { "command": "curios add ring @s 1" } }
+    ]
+  },
+  "unlock_bracelet": {
+    "title": { "translate": "skills.tfcc.arcane.bracelet.title" },
+    "description": { "translate": "skills.tfcc.arcane.bracelet.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "ars_nouveau:ring_of_greater_discount" } },
+    "rewards": [
+      { "type": "puffish_skills:command", "data": { "command": "curios add bracelet @s 1" } }
+    ]
+  },
+  "unlock_charm": {
+    "title": { "translate": "skills.tfcc.arcane.charm.title" },
+    "description": { "translate": "skills.tfcc.arcane.charm.desc" },
+    "frame": { "type": "advancement", "data": { "frame": "challenge" } },
+    "icon": { "type": "item", "data": { "item": "tombstone:ankh_of_prayer" } },
+    "rewards": [
+      { "type": "puffish_skills:command", "data": { "command": "curios add charm @s 1" } }
+    ]
+  }
+}

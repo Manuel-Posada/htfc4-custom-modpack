@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.blade_axe"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:metal/sword/wrought_iron"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

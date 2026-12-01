@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.martial_strength"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "minecraft:leather_chestplate"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

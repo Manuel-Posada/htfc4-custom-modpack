@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "tfc:shore",
+    "tfc:tidal_flats",
+    "tfc:plains"
+  ],
+  "features": "farmersdelight:patch_wild_cabbages",
+  "step": "vegetal_decoration"
+}

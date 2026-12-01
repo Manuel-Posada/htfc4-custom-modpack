@@ -1,0 +1,64 @@
+{
+  "name": "Materiales Avanzados",
+  "category": "tfc:mechanics",
+  "icon": "tfc:brick/rhyolite",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Además de los $(l:getting_started/building_materials)materiales de construcción$() primitivos de la Edad de Piedra, las herramientas metálicas permiten elaborar materiales arquitectónicos más avanzados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br) 1. $(l:mechanics/advanced_building_materials#alabaster)Alabastro$()$(br) 2. $(l:mechanics/advanced_building_materials#bricks_and_mortar)Ladrillos y Mortero$()$(br)",
+      "title": "Índice"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "alabaster",
+      "text": "El Alabastro es un bloque decorativo fabricado con $(l:the_world/ores_and_minerals#gypsum)Yeso (Gypsum)$(). Se puede craftear directamente con $(l:the_world/ores_and_minerals#gypsum)Gypsum$(), aunque rinde mucho más sellándolo con 100 mB de $(thing)Limewater$() dentro de un barril.",
+      "title": "Alabastro"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/alabaster_brick",
+      "recipe2": "tfc:crafting/alabaster_bricks",
+      "title": "Ladrillos de Alabastro"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El Alabastro se puede $(l:mechanics/dye)teñir$() de cualquier color en un $(l:mechanics/barrels)Barril$() con tinte. Los bloques en bruto también se pueden $(l:mechanics/chisel)cincelar$() en $(thing)Polished Alabaster$() usando el modo $(thing)Smooth$(), o tallar en escaleras, losas y muros.",
+      "title": "Decoración en Alabastro"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/alabaster/magenta_bricks_stairs",
+      "recipe2": "tfc:crafting/alabaster/magenta_polished_slab",
+      "title": "Escaleras y Losas"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "bricks_and_mortar",
+      "text": "Los ladrillos de piedra ($(thing)Stone Bricks$()) se tallan usando un $(l:mechanics/chisel)Cincel$() sobre rocas sueltas individuales y luego requieren $(thing)Mortar$() para unirse en un bloque sólido.$(br2)El mortero se obtiene añadiendo $(thing)Arena (Sand)$() a un barril con $(l:mechanics/barrels#limewater)Limewater$().",
+      "title": "Ladrillos y Mortero"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/rock/gneiss_brick",
+      "recipe2": "tfc:crafting/rock/gneiss_bricks"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También existen variantes como $(thing)Ladrillos Agrietados$() y $(thing)Piedra Cincelada$(). Para crear bloques $(thing)Musgosos$(), coloca adoquines o ladrillos bajo el agua junto a otros ya cubiertos de musgo y espera a que se propague."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/rock/gneiss_chiseled",
+      "recipe2": "tfc:crafting/rock/gneiss_cracked"
+    }
+  ],
+  "read_by_default": true,
+  "extra_recipe_mappings": {
+    "tfc:alabaster/raw": 2,
+    "tfc:alabaster/polished": 2
+  }
+}

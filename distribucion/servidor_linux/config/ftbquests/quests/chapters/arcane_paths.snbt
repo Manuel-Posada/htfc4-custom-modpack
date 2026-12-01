@@ -1,0 +1,674 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "arcane_paths"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "waystones:warp_stone"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "7B42C19E3F508800"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"55CF250954785D87"
+				"18477940F29BD7F5"
+			]
+			description: ["{ftbquests.tfcc.arc.b7a1a5ca43f71878.desc}"]
+			hide_until_deps_complete: true
+			icon: "minecraft:amethyst_shard"
+			id: "16639D7CB3818FC8"
+			min_required_dependencies: 1
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				id: "404DD79DB134A1B7"
+				title: "{ftbquests.tfcc.arc.b7a1a5ca43f71878.title}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.arc.b7a1a5ca43f71878.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16639D7CB3818FC8"]
+			description: ["{ftbquests.tfcc.arc.6c4d0afbce0c131f.desc}"]
+			icon: "botania:apothecary_default"
+			id: "6C4D0AFBCE0C131F"
+			tasks: [
+				{
+					id: "7A313B5C056896C8"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "59EF508D605F590C"
+					item: "botania:apothecary_default"
+					type: "item"
+				}
+				{
+					id: "74587845D49DED05"
+					item: "botania:lexicon"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.6c4d0afbce0c131f.title}"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6C4D0AFBCE0C131F"]
+			description: ["{ftbquests.tfcc.arc.8425808b3f3b39e1.desc}"]
+			icon: "botania:pure_daisy"
+			id: "3F989DA640E7958C"
+			tasks: [
+				{
+					id: "78B80ECBBEB49966"
+					item: "botania:pure_daisy"
+					type: "item"
+				}
+				{
+					id: "7123F52ED0AA993B"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+				{
+					id: "4E126842651AD225"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.8425808b3f3b39e1.title}"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3F989DA640E7958C"]
+			description: ["{ftbquests.tfcc.arc.c574dc12bcc5bf01.desc}"]
+			icon: "botania:mana_pool"
+			id: "18EC6FD301013D59"
+			tasks: [
+				{
+					id: "019C9F6BDF2BE324"
+					item: "botania:mana_spreader"
+					type: "item"
+				}
+				{
+					id: "35733440688092B0"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.c574dc12bcc5bf01.title}"
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["18EC6FD301013D59"]
+			description: ["{ftbquests.tfcc.arc.c596effe8e5e7664.desc}"]
+			icon: "botania:mana_diamond"
+			id: "270091796129F3BD"
+			rewards: [{
+				id: "42B8B6A71BC9FDBD"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5618C8062AE85EB3"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "3D3C84143427167A"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					id: "2C65E86D4AFB8002"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.c596effe8e5e7664.title}"
+			x: -8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["270091796129F3BD"]
+			description: ["{ftbquests.tfcc.arc.1145657f85dcbc2f.desc}"]
+			icon: "botania:runic_altar"
+			id: "1145657F85DCBC2F"
+			tasks: [{
+				id: "5E1117921221FE5E"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.1145657f85dcbc2f.title}"
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1145657F85DCBC2F"]
+			description: ["{ftbquests.tfcc.arc.95064a013f6d2a73.desc}"]
+			icon: "botania:terrasteel_ingot"
+			id: "634F4C16D88EBAF1"
+			rewards: [{
+				command: "/curios add ring @p 1"
+				elevate_perms: true
+				id: "30CFED327F624585"
+				silent: true
+				title: "{ftbquests.tfcc.arc.95064a013f6d2a73.cmd_0}"
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "14EF74173CB93014"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+				{
+					id: "5D62AE7BB4F5575A"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.95064a013f6d2a73.title}"
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["634F4C16D88EBAF1"]
+			description: ["{ftbquests.tfcc.arc.d224d44d376aee1a.desc}"]
+			icon: "botania:alfheim_portal"
+			id: "7DD244552086744F"
+			tasks: [{
+				id: "3DAB5F0E6D867B56"
+				item: "botania:alfheim_portal"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.d224d44d376aee1a.title}"
+			x: -10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["270091796129F3BD"]
+			description: ["{ftbquests.tfcc.arc.a47f17bf0a147483.desc}"]
+			icon: "botania:mana_ring"
+			id: "6F3B34F879F274D8"
+			tasks: [
+				{
+					id: "57CE40CBBBADABB7"
+					item: "botania:mana_tablet"
+					type: "item"
+				}
+				{
+					id: "0B8391E297CCEF67"
+					item: "botania:mana_ring"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.a47f17bf0a147483.title}"
+			x: -10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16639D7CB3818FC8"]
+			description: ["{ftbquests.tfcc.arc.f71abab2fa9d5b25.desc}"]
+			icon: "ars_nouveau:novice_spell_book"
+			id: "47F5FF6F2A2D55C5"
+			tasks: [
+				{
+					id: "294A248E5AE71219"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+				{
+					id: "0F38979C69C618DF"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.f71abab2fa9d5b25.title}"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["47F5FF6F2A2D55C5"]
+			description: ["{ftbquests.tfcc.arc.6cd316a6c3b34af5.desc}"]
+			icon: "ars_nouveau:imbuement_chamber"
+			id: "6CD316A6C3B34AF5"
+			tasks: [
+				{
+					id: "57691EF13A061BD1"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+				{
+					id: "5E9F867B3A60F63C"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.6cd316a6c3b34af5.title}"
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CD316A6C3B34AF5"]
+			description: ["{ftbquests.tfcc.arc.98b2eb93f6069c74.desc}"]
+			icon: "ars_nouveau:source_jar"
+			id: "4718085C12B08045"
+			tasks: [
+				{
+					id: "6793CA4459F7F39E"
+					item: "ars_nouveau:source_jar"
+					type: "item"
+				}
+				{
+					id: "6D49EF7B32D01AA1"
+					item: "ars_nouveau:agronomic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.98b2eb93f6069c74.title}"
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6CD316A6C3B34AF5"]
+			description: ["{ftbquests.tfcc.arc.d172c1726a60ada0.desc}"]
+			icon: "ars_nouveau:scribes_table"
+			id: "1312E05DADBF73F3"
+			tasks: [{
+				id: "2FE85CEBF6FC3160"
+				item: "ars_nouveau:scribes_table"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.d172c1726a60ada0.title}"
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4718085C12B08045"
+				"1312E05DADBF73F3"
+			]
+			description: ["{ftbquests.tfcc.arc.03b67c711752402d.desc}"]
+			icon: "ars_nouveau:enchanting_apparatus"
+			id: "03B67C711752402D"
+			rewards: [{
+				id: "03D0AA955B98F5BD"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1D8E3E63022981CF"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					id: "7B9F52E891B0180B"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.03b67c711752402d.title}"
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["03B67C711752402D"]
+			description: ["{ftbquests.tfcc.arc.5a8dda3b1ac15946.desc}"]
+			icon: "ars_nouveau:apprentice_spell_book"
+			id: "5A8DDA3B1AC15946"
+			tasks: [{
+				id: "66B069D8F2B58624"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.5a8dda3b1ac15946.title}"
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["03B67C711752402D"]
+			description: ["{ftbquests.tfcc.arc.097f06a42aea2601.desc}"]
+			icon: "ars_nouveau:ritual_brazier"
+			id: "097F06A42AEA2601"
+			tasks: [
+				{
+					id: "0E87365B0EFEB159"
+					item: "ars_nouveau:ritual_brazier"
+					type: "item"
+				}
+				{
+					id: "703C09354CF5C51C"
+					item: "ars_nouveau:volcanic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.097f06a42aea2601.title}"
+			x: -8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5A8DDA3B1AC15946"
+				"097F06A42AEA2601"
+			]
+			description: ["{ftbquests.tfcc.arc.806eded5df3be071.desc}"]
+			icon: "ars_nouveau:archmage_spell_book"
+			id: "382C64C8F2FF7F55"
+			rewards: [{
+				command: "/curios add charm @p 1"
+				elevate_perms: true
+				id: "2B3D7B9362A7A9E3"
+				silent: true
+				title: "{ftbquests.tfcc.arc.806eded5df3be071.cmd_0}"
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "4164860E4DCB02D2"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+				{
+					id: "206341E438F34340"
+					item: "ars_nouveau:amulet_of_mana_boost"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.806eded5df3be071.title}"
+			x: -10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16639D7CB3818FC8"]
+			description: ["{ftbquests.tfcc.arc.256dcb19fd407c71.desc}"]
+			icon: {
+				Count: 1
+				id: "occultism:dictionary_of_spirits"
+				tag: {
+					"modonomicon:book_id": "occultism:dictionary_of_spirits"
+				}
+			}
+			id: "256DCB19FD407C71"
+			tasks: [
+				{
+					id: "3AB6857CD4DCF31A"
+					item: "occultism:datura_seeds"
+					type: "item"
+				}
+				{
+					id: "452B8C67537209BD"
+					item: "occultism:dictionary_of_spirits"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.256dcb19fd407c71.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["256DCB19FD407C71"]
+			description: ["{ftbquests.tfcc.arc.cdf39c13450ac6be.desc}"]
+			icon: "occultism:otherstone"
+			id: "2213648E8CA06655"
+			tasks: [
+				{
+					id: "3A7DBC7315CA8512"
+					item: "occultism:otherstone"
+					type: "item"
+				}
+				{
+					id: "3EA5E30F6352BF24"
+					item: "occultism:otherworld_ashes"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.cdf39c13450ac6be.title}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2213648E8CA06655"]
+			description: ["{ftbquests.tfcc.arc.1c1112ebc646f3e5.desc}"]
+			icon: {
+				Count: 1
+				id: "occultism:chalk_gold"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C1112EBC646F3E5"
+			tasks: [
+				{
+					id: "67224E9700178805"
+					item: {
+						Count: 1
+						id: "occultism:chalk_white"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6CC6EB2F28371943"
+					item: {
+						Count: 1
+						id: "occultism:chalk_gold"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.1c1112ebc646f3e5.title}"
+			x: 6.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["2213648E8CA06655"]
+			description: ["{ftbquests.tfcc.arc.3056a606e47722b6.desc}"]
+			icon: "occultism:golden_sacrificial_bowl"
+			id: "3056A606E47722B6"
+			tasks: [
+				{
+					id: "14C685F8140F1E32"
+					item: "occultism:golden_sacrificial_bowl"
+					type: "item"
+				}
+				{
+					id: "3F8FC7B6BCFB5E47"
+					item: "occultism:sacrificial_bowl"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.3056a606e47722b6.title}"
+			x: 6.5d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1C1112EBC646F3E5"
+				"3056A606E47722B6"
+			]
+			description: ["{ftbquests.tfcc.arc.fe4e0daea1dc69a2.desc}"]
+			icon: "occultism:spirit_attuned_gem"
+			id: "2A9965B623A626AB"
+			rewards: [{
+				id: "3BED41B38B8E4F22"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1564447A62CF7E17"
+					item: "occultism:spirit_attuned_gem"
+					type: "item"
+				}
+				{
+					id: "2F2A2D5D99BB984A"
+					item: {
+						Count: 1
+						id: "occultism:chalk_purple"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.fe4e0daea1dc69a2.title}"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A9965B623A626AB"]
+			description: ["{ftbquests.tfcc.arc.4ae4fa73677fe60e.desc}"]
+			icon: "occultism:satchel"
+			id: "4AE4FA73677FE60E"
+			tasks: [
+				{
+					id: "3A3605F326415C97"
+					item: "occultism:satchel"
+					type: "item"
+				}
+				{
+					id: "1D8910DF4F1C6B45"
+					item: "occultism:familiar_ring"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.4ae4fa73677fe60e.title}"
+			x: 10.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["2A9965B623A626AB"]
+			description: ["{ftbquests.tfcc.arc.2cfd4b23d9983c73.desc}"]
+			icon: "occultism:storage_controller"
+			id: "2CFD4B23D9983C73"
+			tasks: [{
+				id: "0458D5422E97B3BE"
+				item: "occultism:storage_controller"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.2cfd4b23d9983c73.title}"
+			x: 10.5d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"4AE4FA73677FE60E"
+				"2CFD4B23D9983C73"
+			]
+			description: ["{ftbquests.tfcc.arc.3ed9ebc07f30ac62.desc}"]
+			icon: "occultism:dimensional_mineshaft"
+			id: "3ED9EBC07F30AC62"
+			rewards: [{
+				command: "/curios add ring @p 1"
+				elevate_perms: true
+				id: "18A4C212801E6590"
+				silent: true
+				title: "{ftbquests.tfcc.arc.3ed9ebc07f30ac62.cmd_0}"
+				type: "command"
+			}]
+			tasks: [
+				{
+					id: "6586C7D734009A05"
+					item: "occultism:dimensional_mineshaft"
+					type: "item"
+				}
+				{
+					id: "32AB756A3FA46E21"
+					item: {
+						Count: 1
+						id: "occultism:chalk_red"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.arc.3ed9ebc07f30ac62.title}"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"270091796129F3BD"
+				"6CD316A6C3B34AF5"
+				"2A9965B623A626AB"
+			]
+			description: ["{ftbquests.tfcc.arc.19eec93cb6ca44ab.desc}"]
+			icon: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "19EEC93CB6CA44AB"
+			min_required_dependencies: 1
+			tasks: [{
+				id: "7B7620300BE33452"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.19eec93cb6ca44ab.title}"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["19EEC93CB6CA44AB"]
+			description: ["{ftbquests.tfcc.arc.d3c7e2d43387126b.desc}"]
+			icon: "waystones:waystone"
+			id: "0BFC73D18CD1FFD4"
+			tasks: [{
+				id: "240756C7A5B14C48"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.d3c7e2d43387126b.title}"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6CD316A6C3B34AF5"]
+			description: ["{ftbquests.tfcc.arc.94e6cb3016b05cb9.desc}"]
+			icon: "kubejs:magic_crystal"
+			id: "0BA4F1309A69F453"
+			min_required_dependencies: 3
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "254798A8D53AA5A1"
+				item: "kubejs:magic_crystal"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.arc.94e6cb3016b05cb9.title}"
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+	title: "{ftbquests.tfcc.arc.chapter_title}"
+}

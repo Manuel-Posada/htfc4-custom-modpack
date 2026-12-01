@@ -1,0 +1,39 @@
+{
+  "name": "Colada con Canales",
+  "category": "tfc:tfcchannelcasting",
+  "icon": "tfcchannelcasting:channel",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Puedes verter metal desde un $(thing)Crisol (Crucible)$() a múltiples moldes a la vez mediante $(thing)Canales (Channels)$() y $(thing)Mesas de Moldeo (Mold Tables)$(). Conecta la red y haz clic derecho en el canal junto al crisol. Usa Shift+clic derecho en la $(thing)Mold Table$() para colocar o retirar un $(l:getting_started/pottery#mold)Molde$()."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfcchannelcasting:fire_clay_knapping/unfired_channel_4",
+      "text": "Tallado de varios $(thing)Canales Crudos$() en arcilla."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "tfcchannelcasting:fire_clay_knapping/unfired_mold_table",
+      "text": "Tallado de una $(thing)Mesa de Moldeo Cruda$() en arcilla."
+    },
+    {
+      "type": "tfc:heat_recipe",
+      "recipe": "tfcchannelcasting:heating/channel",
+      "text": "Tras tallarlos, tanto los canales como la mesa de moldeo deben $(thing)cocerse$() como cualquier cerámica."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock_id": "tfcchannelcasting:example",
+      "name": "A casting set up",
+      "text": "",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Un fuelle apuntando a la $(thing)Mold Table$() enfría las piezas más deprisa.$()$(li)Aplicar un pulso de redstone a un $(thing)Channel$() inicia el vertido automático.$()$(li)Las $(thing)Mold Tables$() emiten señal de comparador.",
+      "title": "Automatización"
+    }
+  ],
+  "read_by_default": true
+}

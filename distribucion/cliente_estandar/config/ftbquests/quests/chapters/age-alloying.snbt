@@ -1,0 +1,201 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age-alloying"
+	group: "4B506126B0B8AA84"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: "createmetallurgy:casting_table"
+	id: "5F9A8BEBE8762B4F"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1EA8FFB7D51E2A12"
+				"0A5504B2E07129CE"
+			]
+			description: ["{ftbquests.tfcc.alloy.6b003676e78ee5d7.desc}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:crucible"
+			id: "6B003676E78EE5D7"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "04B63CA3A2C1B3A9"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5AC76AC7872EC57F"
+					item: "tfc:crucible"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3A62D7ABF7572E72"
+					item: "createmetallurgy:refractory_mortar"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.6b003676e78ee5d7.title}"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B003676E78EE5D7"]
+			description: ["{ftbquests.tfcc.alloy.5ae978cadc8bc927.desc}"]
+			hide_until_deps_visible: true
+			icon: "createmetallurgy:foundry_mixer"
+			id: "5AE978CADC8BC927"
+			tasks: [
+				{
+					id: "325471B3AA2F46FC"
+					item: "createmetallurgy:foundry_basin"
+					type: "item"
+				}
+				{
+					id: "51A60B324051D505"
+					item: "createmetallurgy:foundry_lid"
+					type: "item"
+				}
+				{
+					id: "401F91F676C77C28"
+					item: "createmetallurgy:foundry_mixer"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.5ae978cadc8bc927.title}"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AE978CADC8BC927"]
+			description: ["{ftbquests.tfcc.alloy.573bc5536bfa4e1e.desc}"]
+			hide_until_deps_visible: true
+			icon: "createmetallurgy:casting_table"
+			id: "573BC5536BFA4E1E"
+			tasks: [
+				{
+					id: "7E22E239766FB4B0"
+					item: "createmetallurgy:casting_table"
+					type: "item"
+				}
+				{
+					id: "25A548472FC99B30"
+					item: "createmetallurgy:casting_basin"
+					type: "item"
+				}
+				{
+					id: "3EDE820A3BD62642"
+					item: "createmetallurgy:faucet"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.573bc5536bfa4e1e.title}"
+			x: 4.0d
+			y: -1.2d
+		}
+		{
+			dependencies: ["5AE978CADC8BC927"]
+			description: ["{ftbquests.tfcc.alloy.626c843c159b45d1.desc}"]
+			hide_until_deps_visible: true
+			icon: "createmetallurgy:graphite_gear_mold"
+			id: "626C843C159B45D1"
+			tasks: [
+				{
+					id: "0F4743203916C205"
+					item: "createmetallurgy:graphite"
+					type: "item"
+				}
+				{
+					id: "56034CFE5A23C4B5"
+					item: "createmetallurgy:graphite_blank_mold"
+					type: "item"
+				}
+				{
+					id: "00AB1310B319C19C"
+					item: "createmetallurgy:graphite_ingot_mold"
+					type: "item"
+				}
+				{
+					id: "502F5C17DCDB0570"
+					item: "createmetallurgy:graphite_plate_mold"
+					type: "item"
+				}
+				{
+					id: "061374BA84FE71F8"
+					item: "createmetallurgy:graphite_rod_mold"
+					type: "item"
+				}
+				{
+					id: "5F654C8AE45A672F"
+					item: "createmetallurgy:graphite_gear_mold"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.626c843c159b45d1.title}"
+			x: 4.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["626C843C159B45D1"]
+			description: ["{ftbquests.tfcc.alloy.31522357eabcf399.desc}"]
+			hide_until_deps_visible: true
+			icon: "createmetallurgy:mechanical_belt_grinder"
+			id: "31522357EABCF399"
+			tasks: [
+				{
+					id: "090FD92DB20605A4"
+					item: "createmetallurgy:mechanical_belt_grinder"
+					type: "item"
+				}
+				{
+					id: "70213EC1EAC4B501"
+					item: "createmetallurgy:sandpaper_belt"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.31522357eabcf399.title}"
+			x: 6.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["573BC5536BFA4E1E"]
+			description: ["{ftbquests.tfcc.alloy.6c6398963c23f988.desc}"]
+			hide_until_deps_visible: true
+			icon: "createmetallurgy:industrial_crucible"
+			id: "6C6398963C23F988"
+			rewards: [{
+				id: "68839C1E92A4E343"
+				item: "kubejs:slot_pocket"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "22CF4BB4CAA71DC3"
+					item: "createmetallurgy:industrial_crucible"
+					type: "item"
+				}
+				{
+					id: "36D8E2CE479A01EB"
+					item: "createmetallurgy:foundry_unit"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "394DD34CB479CC28"
+					item: "createmetallurgy:coke"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.alloy.6c6398963c23f988.title}"
+			x: 6.5d
+			y: -1.2d
+		}
+	]
+	title: "{ftbquests.tfcc.q.1b9253018e}"
+}

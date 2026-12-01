@@ -1,0 +1,1163 @@
+{
+	autofocus_id: "42F115614DC103D7"
+	default_hide_dependency_lines: false
+	default_quest_shape: "pentagon"
+	filename: "survive"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "minecraft:lingering_potion"
+		tag: {
+			Potion: "minecraft:water"
+		}
+	}
+	id: "06B6FD62E2BD027C"
+	images: [
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/the_world/climate.html"
+			dependency: "42F115614DC103D7"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 2.9702380952381233d
+			y: -6.241071428571448d
+		}
+		{
+			click: "https://mc-wiki.com/minecraft-mods/technology/pollution-of-the-realms-forge/"
+			dependency: "4659489FEB8EA50D"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.017911fc3e}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 3.472619047619091d
+			y: 9.651785714285673d
+		}
+		{
+			click: "https://github.com/Momo-Softworks/Cold-Sweat/wiki"
+			dependency: "4448FC9B28E30815"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.307de83036}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 0.7321428571428825d
+			y: -0.3363095238095255d
+		}
+		{
+			click: "https://github.com/Momo-Softworks/Cold-Sweat/wiki"
+			dependency: "4448FC9B28E30815"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.307de83036}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 5.446428571428598d
+			y: -0.3363095238095255d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/the_world/climate.html"
+			dependency: "43A3F6984C4136E3"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.d3bcf8cc70}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 3.1666666666666856d
+			y: -8.33630952380954d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4448FC9B28E30815"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.7a67409e13}"
+				""
+				"{ftbquests.tfcc.q.a4b249cff9}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:blue_ice"
+			id: "2450F1AC75601AC2"
+			size: 2.0d
+			tasks: [{
+				id: "1BCBEF0768B6C251"
+				title: "{ftbquests.tfcc.q.c980d9e50d}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.1ff575734d}"
+			x: -0.02976190476187668d
+			y: 0.3779761904761827d
+		}
+		{
+			dependencies: ["2F9C67F4A3684B2D"]
+			dependency_requirement: "one_started"
+			description: [
+				""
+				"{ftbquests.tfcc.q.ed43be517c}"
+				""
+				""
+				"{ftbquests.tfcc.q.7f9651741b}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "cold_sweat:goat_fur_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B9D186CEF6B9C2D"
+			tasks: [
+				{
+					id: "3EA462894DD2067E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:goat_fur_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5D5CCFE828124BB4"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:goat_fur_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "419008111F03E2DB"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:goat_fur_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "78A2896B8D3865EF"
+					item: {
+						Count: 1
+						id: "cold_sweat:goat_fur_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c674f0e996}"
+			x: 0.8773809523809888d
+			y: 7.90178571428568d
+		}
+		{
+			dependencies: ["2450F1AC75601AC2"]
+			description: ["{ftbquests.tfcc.q.9a92890658}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:firepit"
+			id: "595D54A6418D8DEA"
+			size: 1.5d
+			tasks: [{
+				id: "771D39CB46AE089E"
+				title: "{ftbquests.tfcc.q.aee50795cf}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.4bb2b9a69c}"
+			x: -0.02976190476187668d
+			y: 2.3779761904761827d
+		}
+		{
+			dependencies: ["595D54A6418D8DEA"]
+			description: ["{ftbquests.tfcc.q.8048cd9824}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:lava_bucket"
+			id: "416A4C5CC1EAE6EC"
+			size: 1.5d
+			tasks: [{
+				id: "1AB73DE65267D13D"
+				title: "{ftbquests.tfcc.q.1d18fe2cdd}"
+				type: "checkmark"
+			}]
+			x: 0.06547619047621112d
+			y: 4.235119047619044d
+		}
+		{
+			dependencies: ["4448FC9B28E30815"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.c515bea789}"
+				""
+				"{ftbquests.tfcc.q.d460a51db1}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:sunflower"
+			id: "7E0D6F601DF62AD9"
+			size: 2.0d
+			tasks: [{
+				id: "7980E8FE77DEB410"
+				title: "{ftbquests.tfcc.q.18297117d3}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.5222fe01d3}"
+			x: 4.684523809523839d
+			y: 0.4255952380952337d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: ["{ftbquests.tfcc.q.f16ab6c2e2}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:silk_cloth"
+			id: "51FC9CB225C9C78B"
+			tasks: [
+				{
+					id: "6FD261D3C8263C81"
+					item: "minecraft:clay_ball"
+					type: "item"
+				}
+				{
+					id: "1B3BB767CC8801BA"
+					item: "textile:linen_cloth"
+					type: "item"
+				}
+				{
+					id: "3D18BD3DAD443752"
+					item: "tfc:silk_cloth"
+					type: "item"
+				}
+				{
+					id: "568DE672DCD8B95A"
+					type: "checkmark"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8f6a562667}"
+			x: 3.9130952380952735d
+			y: 6.90178571428568d
+		}
+		{
+			dependencies: ["7E0D6F601DF62AD9"]
+			description: ["{ftbquests.tfcc.q.dbb738490b}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:water_bucket"
+			id: "0847B8484857A0B0"
+			size: 1.5d
+			tasks: [{
+				id: "294C8F68F7ADDAAB"
+				title: "{ftbquests.tfcc.q.e244879481}"
+				type: "checkmark"
+			}]
+			x: 4.684523809523839d
+			y: 2.4255952380952337d
+		}
+		{
+			dependencies: ["51FC9CB225C9C78B"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.24417a7f75}"
+				""
+				"{ftbquests.tfcc.q.2dc689f514}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "cold_sweat:hoglin_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "34F81D875F4CF2E4"
+			tasks: [
+				{
+					id: "2DB311885366E4B2"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:hoglin_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46FA598DC5F46D72"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:hoglin_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C4E37628BE382A3"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:hoglin_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "32347CA2EB840B31"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "cold_sweat:hoglin_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.7b72d11eba}"
+			x: 3.9488095238095653d
+			y: 7.9374999999999645d
+		}
+		{
+			dependencies: ["0847B8484857A0B0"]
+			description: ["{ftbquests.tfcc.q.6d47cc6ab9}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:ice"
+			id: "4044261E6BA73C1F"
+			size: 1.5d
+			tasks: [{
+				id: "2E4CA52D830F1043"
+				title: "{ftbquests.tfcc.q.7bdff76536}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.583d6a9fe1}"
+			x: 4.684523809523839d
+			y: 4.235119047619023d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.365e5236a6}"
+				""
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:piglin_head"
+			id: "45851CF30EE3C043"
+			size: 2.0d
+			tasks: [{
+				id: "413379DB864020A4"
+				title: "{ftbquests.tfcc.q.6b2ded51d8}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.47bf88fb98}"
+			x: 4.8535714285714775d
+			y: 10.2708333333333d
+		}
+		{
+			dependencies: ["5852A15C1C544857"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.3752bf59fd}"
+				""
+				"{ftbquests.tfcc.q.97eb7727ce}"
+				""
+				"{ftbquests.tfcc.q.5ab00453b1}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:water"
+				}
+			}
+			id: "4000B42666202503"
+			size: 2.0d
+			tasks: [{
+				id: "1A2D5037B7712713"
+				title: "{ftbquests.tfcc.q.6b2ded51d8}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.27634ff800}"
+			x: 2.148809523809547d
+			y: -3.336309523809547d
+		}
+		{
+			dependencies: ["4000B42666202503"]
+			description: [
+				"{ftbquests.tfcc.q.4243ab7610}"
+				""
+				"{ftbquests.tfcc.q.7acda50b92}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:ceramic/jug"
+			id: "4EB64621C9851B24"
+			size: 1.5d
+			tasks: [{
+				id: "17E38D772595113C"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.bf2a874375}"
+			x: 2.2202380952381233d
+			y: -1.693452380952408d
+		}
+		{
+			dependencies: ["4EB64621C9851B24"]
+			description: ["{ftbquests.tfcc.q.b7e66294da}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:rock/aqueduct/granite"
+			id: "4448FC9B28E30815"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0C533BEDC941E405"
+					type: "checkmark"
+				}
+				{
+					id: "4C6004C7E83B8936"
+					item: "tfc:rock/aqueduct/marble"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.2b527a1e02}"
+			x: 2.255952380952408d
+			y: -0.19345238095240092d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.3417d6eac6}"
+				"{ftbquests.tfcc.q.e061ddd878}"
+				""
+				"{ftbquests.tfcc.q.4db6697e71}"
+				""
+				"{ftbquests.tfcc.q.482f328893}"
+				""
+				"{ftbquests.tfcc.q.bc84bd0fe8}"
+				"{ftbquests.tfcc.q.7d3280248f}"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "mekanism:hazmat_mask"
+			}
+			id: "489E01FD9A7D8A21"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5645F5442652056A"
+					title: "{ftbquests.tfcc.q.6b2ded51d8}"
+					type: "checkmark"
+				}
+				{
+					id: "2C6281C8CD9061D4"
+					item: "adpother:iron_filter_frame"
+					type: "item"
+				}
+				{
+					id: "12F6D17B0CA3040F"
+					item: {
+						Count: 1
+						id: "adpother:iron_respirator"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "04E4717C12B9BFF7"
+					item: {
+						Count: 1
+						id: "adpother:iron_vacuum_bag"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: "minecraft:mangrove_leaves"
+					id: "4955FE4EABA69BCB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:leaves"
+						}
+					}
+					title: "{ftbquests.tfcc.q.bb397dd530}"
+					type: "item"
+				}
+				{
+					id: "5DAAE1D9335BD3D1"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					id: "5EA3A2B25C5AF724"
+					item: "tfc:burlap_cloth"
+					type: "item"
+				}
+				{
+					id: "72CEC72D2894429F"
+					item: {
+						Count: 1
+						id: "adpother:iron_vacuum_tube"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1ce1925bf3}"
+			x: 2.5678571428571857d
+			y: 10.226190476190446d
+		}
+		{
+			dependencies: ["42F115614DC103D7"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.562ce28da2}"
+				""
+				"{ftbquests.tfcc.q.da821fdddc}"
+				""
+				"{ftbquests.tfcc.q.c0ab7f566c}"
+				""
+				"{ftbquests.tfcc.q.89db9d696d}"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "twilightforest:mining_sapling"
+			id: "5852A15C1C544857"
+			size: 2.0d
+			tasks: [{
+				id: "11FB03CEF6F0C249"
+				title: "{ftbquests.tfcc.q.6b2ded51d8}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.96ebd2bde4}"
+			x: 2.1130952380952692d
+			y: -5.526785714285733d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				""
+				"{ftbquests.tfcc.q.8c4371a3df}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "cold_sweat:goat_fur"
+			id: "2F9C67F4A3684B2D"
+			tasks: [
+				{
+					id: "37916F165E97641A"
+					item: "cold_sweat:goat_fur"
+					type: "item"
+				}
+				{
+					id: "64BEF0D14860320E"
+					item: "tfc:wool"
+					type: "item"
+				}
+				{
+					id: "3B5AE4F2BEE4B0C5"
+					item: "textile:cotton_cloth"
+					type: "item"
+				}
+				{
+					id: "1365B3290A13AC3F"
+					item: "htm:plant_fabric"
+					type: "item"
+				}
+				{
+					id: "4D7846C28DC4B2E7"
+					type: "checkmark"
+				}
+			]
+			title: "{ftbquests.tfcc.q.c3bb5497fe}"
+			x: 0.9130952380952735d
+			y: 6.90178571428568d
+		}
+		{
+			dependencies: ["71FC875D1675D97B"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.6d7e44d1af}"
+				""
+				"{ftbquests.tfcc.q.c59cc3f8f0}"
+				""
+				"{ftbquests.tfcc.q.279ac5dd73}"
+				"{ftbquests.tfcc.q.b0b4a730fd}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "3FF41D560DE9CACA"
+			tasks: [
+				{
+					id: "5043F68E9B116A8D"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FBD2131DF73D61C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "textile:burlap_shirt"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.74acbd8d61}"
+			x: 2.3630952380952763d
+			y: 5.580357142857153d
+		}
+		{
+			dependencies: [
+				"4044261E6BA73C1F"
+				"416A4C5CC1EAE6EC"
+			]
+			description: [
+				"{ftbquests.tfcc.q.150ef38921}"
+				""
+				"{ftbquests.tfcc.q.fe05b47b0a}"
+				""
+				"{ftbquests.tfcc.q.1783860a58}"
+				""
+				"{ftbquests.tfcc.q.4082800541}"
+			]
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "cold_sweat:sewing_table"
+			id: "4659489FEB8EA50D"
+			size: 2.0d
+			tasks: [
+				{
+					id: "216426BBFF7C4D25"
+					item: "cold_sweat:sewing_table"
+					type: "item"
+				}
+				{
+					id: "5A2DD8711538C334"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tfc:shears"
+						}
+					}
+					title: "{ftbquests.tfcc.q.ed1f1cf781}"
+					type: "item"
+				}
+				{
+					id: "2A128DFCDC51BC64"
+					item: "cold_sweat:thermometer"
+					type: "item"
+				}
+				{
+					id: "29EC2CB015F9D074"
+					type: "checkmark"
+				}
+			]
+			x: 2.398809523809554d
+			y: 6.973214285714292d
+		}
+		{
+			dependencies: [
+				"416A4C5CC1EAE6EC"
+				"4044261E6BA73C1F"
+			]
+			description: [
+				"{ftbquests.tfcc.q.37fc9352c5}"
+				""
+				"{ftbquests.tfcc.q.c59cc3f8f0}"
+				""
+				"{ftbquests.tfcc.q.279ac5dd73}"
+				"{ftbquests.tfcc.q.b0b4a730fd}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "71FC875D1675D97B"
+			tasks: [
+				{
+					id: "0DEC5C038C60BB08"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "textile:raw_shirt"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3EBA1323CFC7A497"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "textile:raw_hat"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0648122D315C1A3E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "textile:raw_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C1D75C4EA1EEEE9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "tfc_stone_tools:plant_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A93021C721A6011"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "tfc_stone_tools:plant_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "757E9F8EAC9D8A34"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "tfc_stone_tools:plant_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "119B43B6400FEF05"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "tfc_stone_tools:plant_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.a41f3523ce}"
+			x: 2.3630952380952763d
+			y: 4.580357142857153d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.f67ccea558}"
+				""
+				"{ftbquests.tfcc.q.e6c8b2bae8}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:player_head"
+			id: "3599044D3B27EC56"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2C218BFABFC7405A"
+					item: "tfc:thatch_bed"
+					type: "item"
+				}
+				{
+					id: "2AFF9CAFF90C7870"
+					item: "comforts:sleeping_bag_white"
+					type: "item"
+				}
+				{
+					id: "0B5051D53BAD2BD8"
+					item: "minecraft:white_bed"
+					type: "item"
+				}
+				{
+					id: "22B8EAB0025285B7"
+					type: "checkmark"
+				}
+			]
+			title: "{ftbquests.tfcc.q.cf42adc845}"
+			x: -1.6226190476190112d
+			y: 10.2708333333333d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.28ee2e14d1}"
+				""
+				"{ftbquests.tfcc.q.fb15f9bf76}"
+				""
+				"{ftbquests.tfcc.q.238c8cd1b5}"
+				""
+				"{ftbquests.tfcc.q.4b3dff871d}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "thinair:respirator"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "679C991BFBF73E86"
+			size: 2.0d
+			tasks: [
+				{
+					id: "45DE595BFDFF51C5"
+					item: {
+						Count: 1
+						id: "thinair:respirator"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0989995EDB5BB8C3"
+					item: {
+						Count: 1
+						id: "thinair:air_bladder"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "31D1A946A8CFEE70"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "create:copper_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F53E5E4A83F010E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "create:copper_backtank"
+						tag: {
+							Air: 900
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "791DE0CC935878A8"
+					type: "checkmark"
+				}
+			]
+			title: "{ftbquests.tfcc.q.ec0738a115}"
+			x: 0.4726190476190837d
+			y: 10.2708333333333d
+		}
+		{
+			dependencies: ["4659489FEB8EA50D"]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.93b868ff3f}"
+				""
+				"{ftbquests.tfcc.q.32fe4ac756}"
+				""
+				""
+				"{ftbquests.tfcc.q.d96de29dc3}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+				}
+				id: "cold_sweat:soul_sprout"
+			}
+			id: "75ADFBD1C085BA0B"
+			size: 2.0d
+			tasks: [
+				{
+					count: 10L
+					id: "54983F6EAD0675A5"
+					item: { Count: 10, id: "cold_sweat:soul_sprout" }
+					type: "item"
+				}
+				{
+					id: "7C821D1182236998"
+					item: {
+						Count: 1
+						id: "cold_sweat:soulspring_lamp"
+						tag: {
+							Fuel: 64.0d
+							Lit: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6814999A3FBD4BDC"
+					item: { Count: 5, id: "minecraft:soul_torch" }
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.583c2e3b84}"
+			x: 6.996428571428609d
+			y: 10.2708333333333d
+		}
+		{
+			dependencies: ["43A3F6984C4136E3"]
+			description: [
+				"{image:firmaciv:item/sextant_icon width:18 height:18 align:left}"
+				"{ftbquests.tfcc.q.edbfbeaf74}"
+				"{image:firmaciv:item/nav_clock/nav_clock_00 width:18 height:18 align:left}"
+				"{ftbquests.tfcc.q.feb9607dfa}"
+				"{image:firmaciv:item/barometer width:15 height:15 align:left}"
+				"{ftbquests.tfcc.q.f66a3c7c22}"
+			]
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "firmaciv:sextant"
+			}
+			id: "42F115614DC103D7"
+			size: 2.0d
+			subtitle: "{ftbquests.tfcc.q.1c333ce906}"
+			tasks: [
+				{
+					id: "57E79F0CBEFED878"
+					title: "{ftbquests.tfcc.q.6b2ded51d8}"
+					type: "checkmark"
+				}
+				{
+					id: "35DDDC1B8652ED64"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:sextant"
+					}
+					type: "item"
+				}
+				{
+					id: "7307A19F69C803E9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:nav_clock"
+					}
+					type: "item"
+				}
+				{
+					id: "35A4A8E3066D456B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "firmaciv:barometer"
+					}
+					type: "item"
+				}
+				{
+					id: "5B52F0DA3947BC3B"
+					item: "firmaciv:firmaciv_compass"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.846495f9ce}"
+			x: 2.1130952380952692d
+			y: -7.889880952380974d
+		}
+	]
+	title: "{ftbquests.tfcc.q.0f96337be1}"
+}

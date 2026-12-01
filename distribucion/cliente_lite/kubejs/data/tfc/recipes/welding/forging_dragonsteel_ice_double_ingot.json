@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "iceandfire:dragonsteel_ice_ingot"
+  },
+  "second_input": {
+    "item": "iceandfire:dragonsteel_ice_ingot"
+  },
+  "tier": 6,
+  "result": {
+    "item": "kubejs:dragonsteel_ice_double_ingot"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "tfc:ocean",
+    "tfc:deep_ocean",
+    "tfc:ocean_reef"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+	autofocus_id: "0BD254AA96F54986"
+	default_hide_dependency_lines: false
+	default_quest_shape: "pentagon"
+	filename: "important"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:redstone_torch"
+	id: "2BB45B1C5C5AF92E"
+	images: [
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			click: "https://terrafirmacraft.github.io/Field-Guide/en_us/mechanics/decay.html"
+			dependency: "43A3F6984C4136E3"
+			height: 0.5d
+			hover: ["{ftbquests.tfcc.q.a28f06a0d6}"]
+			image: "kubejs:textures/item/img_wiki.png"
+			rotation: 0.0d
+			width: 0.5d
+			x: 0.5d
+			y: -5.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0BD254AA96F54986"]
+			description: [
+				"{ftbquests.tfcc.q.a6c386d8bd}"
+				""
+				"{ftbquests.tfcc.q.b4e54567e6}"
+				""
+				"{ftbquests.tfcc.q.b246a309ae}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: -9223372036854775808L
+						traits: [ ]
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "untamedwilds:food_bear_raw"
+			}
+			id: "7264E2D6E7D16093"
+			subtitle: "{ftbquests.tfcc.q.c42e5f8838}"
+			tasks: [{
+				id: "6B45163DBB3E9933"
+				title: "{ftbquests.tfcc.q.0f96337be1}"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7264E2D6E7D16093"]
+			description: [
+				"{ftbquests.tfcc.q.ac83d28077}"
+				""
+				"{ftbquests.tfcc.q.ce1fd1ddc4}"
+				"{image:weather2:textures/radar/radar_icon_tornado.png width:20 height:20 align:1}"
+				"{ftbquests.tfcc.q.9bc198d167}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "weather2:weather_item"
+			id: "104CEC537FB146C1"
+			subtitle: "{ftbquests.tfcc.q.65ff04fe03}"
+			tasks: [{
+				id: "0B086A475E05E690"
+				title: "{ftbquests.tfcc.q.1441df6b1c}"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0BD254AA96F54986"]
+			description: [
+				"{ftbquests.tfcc.q.8a094345ac}"
+				"{image:pneumaticcraft:textures/item/bandage.png width:15 height:15 align:1}"
+				"{ftbquests.tfcc.q.38709ee813}"
+				"{ftbquests.tfcc.q.556f49edf6}"
+				""
+				"{image:firstaid:item/bandage width:20 height:20 align:center}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						CreationLocation: 128849014615032703L
+						Location_Set: 0b
+						creationDate: -1L
+					}
+					"lithiccoins:location": {
+						CreationLocation: 128849014615032703L
+						Location_Set: 0b
+						creationDate: -1L
+					}
+					"tfc:item_heat": {
+						heat: 0.0f
+						ticks: 0L
+					}
+				}
+				id: "lithiccoins:coin/heart/red_steel"
+			}
+			id: "488C0939F7E70BB3"
+			rewards: [
+				{
+					count: 10
+					id: "03C653D3FD228232"
+					item: "pneumaticcraft:bandage"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "40B5646531E90FD1"
+					item: "firstaid:plaster"
+					type: "item"
+				}
+				{
+					id: "32FB5AA6C0C7BBF3"
+					item: "firstaid:bandage"
+					type: "item"
+				}
+			]
+			subtitle: "{ftbquests.tfcc.q.e8cbf43c4b}"
+			tasks: [{
+				id: "45C73C42AF9AEA97"
+				title: "{ftbquests.tfcc.q.287b35a330}"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"{ftbquests.tfcc.q.cc2f5a03fd}"
+				"{image:kubejs:textures/item/img_wiki.png width:20 height:20 align:1}"
+				"{ftbquests.tfcc.q.4245617025}"
+				""
+				"{ftbquests.tfcc.q.6dc3cf4c30}"
+				"{image:kubejs:textures/item/img_book.png width:70 height:45 align:1}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "tfc:field_guide"
+				}
+			}
+			id: "0BD254AA96F54986"
+			subtitle: "{ftbquests.tfcc.q.4b90c44469}"
+			tasks: [{
+				id: "4AD0A44E4A34B417"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7264E2D6E7D16093"
+				"104CEC537FB146C1"
+				"488C0939F7E70BB3"
+				"492F4B1770DC5A01"
+				"5FEBEF5D97A1A253"
+			]
+			description: [
+				"{ftbquests.tfcc.q.d852d3d5aa}"
+				""
+				"{ftbquests.tfcc.q.fd1a81e3f4}"
+				""
+				"{ftbquests.tfcc.q.585baa226a}"
+			]
+			hide_details_until_startable: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "43A3F6984C4136E3"
+			progression_mode: "linear"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "4EC59507B0272580"
+				title: "{ftbquests.tfcc.q.f02f438ed2}"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["488C0939F7E70BB3"]
+			description: ["{ftbquests.tfcc.q.4a29686f22}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "untamedwilds:hide_brown"
+			id: "492F4B1770DC5A01"
+			subtitle: "{ftbquests.tfcc.q.350625bf20}"
+			tasks: [{
+				id: "27CB0833D3E63A20"
+				title: "{ftbquests.tfcc.q.06f02042ed}"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0BD254AA96F54986"]
+			description: ["{ftbquests.tfcc.q.58e9305985}"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "tfc:plant/silver_spurflower"
+			id: "5FEBEF5D97A1A253"
+			tasks: [{
+				id: "1414540ED8A34601"
+				title: "{ftbquests.tfcc.q.0f96337be1}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.39362a77c5}"
+			x: -2.0d
+			y: -4.5d
+		}
+	]
+	title: "{ftbquests.tfcc.q.60d9eecc46}"
+}

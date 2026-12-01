@@ -1,0 +1,26 @@
+{
+  "type": "pneumaticcraft:pressure_chamber",
+  "inputs": [
+    {
+      "tag": "tfc:gem_powders"
+    },
+    {
+      "item": "ad_astra:raw_ostrum"
+    },
+    {
+      "item": "ad_astra:raw_desh"
+    },
+    {
+      "item": "ad_astra:raw_calorite"
+    },
+    {
+      "item": "ad_astra:ice_shard"
+    }
+  ],
+  "pressure": 4.5,
+  "results": [
+    {
+      "item": "kubejs:magic_crystal"
+    }
+  ]
+}

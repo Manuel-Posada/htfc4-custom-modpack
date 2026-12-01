@@ -1,0 +1,17 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Lo que Yace Debajo (Beneath)",
+  "category": "tfc:beneath",
+  "icon": "beneath:warped_thatch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Durante años la calma de la superficie fue todo cuanto conocías. Pero soñabas con un mundo maldito de criaturas extrañas, peligros inimaginables y riquezas sin fin. Ese reino inframundano está justo debajo: Beneath."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Beneath equivale al Nether adaptado al estilo implacable de TerraFirmaCraft: crecen árboles abisales, hallarás piedras para tallar herramientas y deberás extremar precauciones para sobrevivir."
+    }
+  ],
+  "read_by_default": true
+}

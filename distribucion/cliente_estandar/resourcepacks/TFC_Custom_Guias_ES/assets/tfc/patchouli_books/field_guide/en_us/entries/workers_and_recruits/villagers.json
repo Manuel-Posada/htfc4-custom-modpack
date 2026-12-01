@@ -1,0 +1,27 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Cómo Conseguir Aldeanos",
+  "category": "tfc:workers_and_recruits",
+  "icon": "workerstfc:gildedfruit",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "workerstfc:weaknessbomb",
+      "text": "Con $(thing)Ceramic Round Jars$() y pólvora/fermentos puedes fabricar una bomba arrojadiza de debilidad alternativa.$(br)Sirve para curar aldeanos zombis que aparecen bajo tierra junto a zombis comunes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "workerstfc:gapple1",
+      "text": "Las $(thing)Gilded Fruits$() no curan al jugador, pero curan aldeanos zombis igual que las manzanas doradas usando cualquier fruta de árbol."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con al menos 2 aldeanos podrás reproducirlos igual que en vanilla con camas y comida; aceptan cualquier tipo de pan y verduras de TFC."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "workerstfc:recruitblock",
+      "text": "Cuando tengas población suficiente, asigna $(thing)Recruits$() o $(thing)Workers$() mediante sus mesas de profesión (consulta sus recetas exactas en JEI)."
+    }
+  ]
+}

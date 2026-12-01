@@ -1,0 +1,17 @@
+{
+  "name": "Diseños de Armadura",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:rib_armor_trim_smithing_template",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los diseños de armadura se fabrican con un $(thing)Material de Adorno$() y una $(l:mechanics/sewing_table)Smithing Template$(). En TFC pueden usarse todas las gemas junto con Plata de Ley, Oro, Oro Rosa y Bismuto. Los adornos son puramente estéticos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/vanilla/smithing_table",
+      "text": "La mesa de herrería permite aplicar diseños de adorno sobre las armaduras de TFC."
+    }
+  ],
+  "read_by_default": true
+}

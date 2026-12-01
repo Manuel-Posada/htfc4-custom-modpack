@@ -1,0 +1,17 @@
+{
+  "type": "tfc:knapping",
+  "knapping_type": "tfc:dragon_scale",
+  "pattern": [
+    "XXXXX",
+    "X   X",
+    "X   X",
+    "     ",
+    "     "
+  ],
+  "ingredient": {
+    "item": "iceandfire:dragonscales_white"
+  },
+  "result": {
+    "item": "iceandfire:armor_white_helmet"
+  }
+}

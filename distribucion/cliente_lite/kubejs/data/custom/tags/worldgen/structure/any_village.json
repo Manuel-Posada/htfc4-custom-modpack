@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:village",
+    { "id": "cataclysm:desert_occupied_village", "required": false },
+    { "id": "cataclysm:abandoned_village", "required": false },
+    { "id": "seavil:undersea_village", "required": false }
+  ]
+}

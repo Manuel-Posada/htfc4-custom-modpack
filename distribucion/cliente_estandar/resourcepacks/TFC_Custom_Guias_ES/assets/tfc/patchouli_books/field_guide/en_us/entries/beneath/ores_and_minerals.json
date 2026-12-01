@@ -1,0 +1,113 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Menas y Minerales",
+  "category": "tfc:beneath",
+  "icon": "beneath:ore/normal_nether_gold",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En Beneath hallarás ricas vetas minerales. Ten presente que el $(thing)Netherrack$() no sufre derrumbes, pero $(thing)Blackstone$(), $(thing)Nether Bricks$() y $(thing)Cobblerack$() sí pueden colapsar. La prospección funciona normalmente aquí."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "nether_gold",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/normal_nether_gold"
+        }
+      },
+      "name": "Nether Gold",
+      "text": "El Oro del Nether es abundante en netherrack y resulta aún más rico bajo los mares de lava.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "cursecoal",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/nether_cursecoal"
+        }
+      },
+      "name": "Cursecoal",
+      "text": "El Cursecoal es un $(l:beneath/hellforge)combustible$() potente que se genera sobre la altura Y=80.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "sylvite",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/blackstone_sylvite"
+        }
+      },
+      "name": "Sylvite",
+      "text": "La Silvina (Sylvite) aparece incrustada en basalto a cualquier profundidad.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "quartz",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "minecraft:nether_quartz_ore"
+        }
+      },
+      "name": "Nether Quartz",
+      "text": "El Cuarzo del Nether es muy común en netherrack a cualquier cota.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "anchor": "slimed_netherrack",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:ore/slimed_netherrack"
+        }
+      },
+      "name": "Slimed Netherrack",
+      "text": "El Netherrack viscoso (Slimed) aparece ocasionalmente por encima del nivel de la lava.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true
+}

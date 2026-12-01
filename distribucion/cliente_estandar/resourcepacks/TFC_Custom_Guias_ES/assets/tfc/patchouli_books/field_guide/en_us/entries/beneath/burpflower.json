@@ -1,0 +1,21 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Flores Eructantes",
+  "category": "tfc:beneath",
+  "icon": "beneath:burpflower",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)Burpflower$() altera bloques situados frente a ella mediante gases sulfurosos. Coloca un bloque de $(thing)Azufre (Sulfur)$() detrás para cargarla."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En cuanto detecta el azufre detrás, florece en amarillo, emite un sonido y expulsa humo sulfúrico que transforma los bloques frontales."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Transforma ladrillos del Nether en $(thing)Hellbricks$(), pilas de carbón vegetal en $(l:beneath/ores_and_minerals#cursecoal)Cursecoal Piles$() y enriquece con $(thing)Decay$() la $(thing)Soul Farmland$()."
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,26 @@
+#Should Villager Zombies spawn on the surface every full moon? (not yet implemented
+#Does not affect underground spawns
+#Ex: true, false
+#Default: true
+fullMoonVillagerZombies = true
+#Overrides the default currency Villager Workers mod, it's also used by the modded villager professions as currency
+#Ex: tfc:metal/bars/gold, minecraft:emerald
+#Default: workerstfc:coin
+workersCurrency = "workerstfc:coin"
+#Overrides the default currency Villager Recruits mod
+#Ex: tfc:metal/bars/gold, minecraft:emerald
+#Default: workerstfc:coin
+RecruitsCurrency = "workerstfc:coin"
+#Overrides Horse spawns by horsemen of Villager Recruits mod
+#Ex: true, false
+#Default: false
+recruitHorseUnitsHorse = false
+#Should the starter equipment of Recruits be replaced with TFC weapons?
+#Ex: true, false
+#Default: true
+replaceStarterEquipment = true
+#Adds tfc mobs to the Mount Whitelist of Villager Recruits mod
+#Ex: [tfc:horse, tfc:lion]
+#Default: [tfc:horse, tfc:mule, tfc:donkey]
+recruitTFCMounts = ["tfc:mule", "tfc:donkey", "tfc:horse"]
+

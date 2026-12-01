@@ -1,0 +1,460 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age-space"
+	group: "4B506126B0B8AA84"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "ad_astra:tier_2_rocket"
+		tag: { }
+	}
+	id: "57AF21132C771E1F"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["37A2C4E7CC0BFF40"]
+			description: [
+				"{ftbquests.tfcc.q.4a51927f50}"
+				"{ftbquests.tfcc.q.a5135f06e7}"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_1_rocket"
+				tag: { }
+			}
+			id: "692959898792266C"
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [{
+				id: "102AF537545ED7BB"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.q.528595c330}"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["692959898792266C"]
+			description: ["{ftbquests.tfcc.q.8e3b72e9d6}"]
+			hide_until_deps_visible: true
+			id: "265426C1E83303E4"
+			tasks: [{
+				id: "11E5B82653FF6208"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2936FA1BDF10366A"]
+			description: [
+				"{ftbquests.tfcc.q.53f6aa8a31}"
+				""
+				"{ftbquests.tfcc.q.a3db062223}"
+				"{ftbquests.tfcc.q.28085e3fdf}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "ad_astra:space_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6FA28AD6BCBDE8F7"
+			tasks: [
+				{
+					id: "5B42B459BEF61E22"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "ad_astra:space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "103BC6A4651194C0"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "ad_astra:space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6161F2C6EE85D65C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "ad_astra:space_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3A8B9E4C2BB45E32"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "ad_astra:space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.ce4bd6666f}"
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["265426C1E83303E4"]
+			description: ["{ftbquests.tfcc.q.705920517c}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:oxygen_loader"
+			id: "2936FA1BDF10366A"
+			tasks: [{
+				id: "707C85BFAA6703F6"
+				item: "ad_astra:oxygen_loader"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["265426C1E83303E4"]
+			description: ["{ftbquests.tfcc.q.2c6be4bce3}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:launch_pad"
+			id: "0F74FC17D8A5B179"
+			tasks: [{
+				count: 9L
+				id: "3743D8FD1DEDD185"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0F74FC17D8A5B179"
+				"6FA28AD6BCBDE8F7"
+				"513903D4C382770A"
+			]
+			description: [
+				"{ftbquests.tfcc.q.95dad300eb}"
+				""
+				"{ftbquests.tfcc.q.ad2502f435}"
+				""
+				"{ftbquests.tfcc.q.4808fe89e3}"
+				"{ftbquests.tfcc.q.505aea8a16}"
+				"{image:ad_astra:item/raw_desh width:15 height:15 align:center}"
+			]
+			hide_until_deps_visible: true
+			id: "4BD5C27544462B5F"
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "5859CA60B1B857E4"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_1_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.2594296cc5}"
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["265426C1E83303E4"]
+			description: [
+				"{ftbquests.tfcc.q.cf380d0ad6}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_1_rover"
+				tag: { }
+			}
+			id: "3E86E1B551E0A1AC"
+			tasks: [{
+				id: "0C716FE3130BFFA8"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_1_rover"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4BD5C27544462B5F"]
+			description: ["{ftbquests.tfcc.q.4fe173cc8d}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:desh_fluid_pipe"
+			id: "2E9090AEA16B3AEB"
+			tasks: [
+				{
+					id: "02F84289FD46E018"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "6CD8B10260C01FDE"
+					item: "ad_astra:desh_plate"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.8c77de39ef}"
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2E9090AEA16B3AEB"]
+			description: [
+				"{ftbquests.tfcc.q.e99a720555}"
+				""
+				"{ftbquests.tfcc.q.2c7a4a364e}"
+				""
+				"{ftbquests.tfcc.q.4808fe89e3}"
+				"{ftbquests.tfcc.q.98f86d1fc0}"
+				"{image:ad_astra:item/raw_ostrum width:15 height:15 align:center}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_2_rocket"
+				tag: { }
+			}
+			id: "2CE5883EDF7F47F3"
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "2020E19C13230C8D"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_2_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 10.4d
+			y: -0.8d
+		}
+		{
+			dependencies: ["2CE5883EDF7F47F3"]
+			description: ["{ftbquests.tfcc.q.4fe173cc8d}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:ostrum_fluid_pipe"
+			id: "4EA9D7CB7F844B01"
+			tasks: [
+				{
+					id: "18BF5660940C5049"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+				{
+					id: "718D13BA6EB1AAAF"
+					item: "ad_astra:ostrum_plate"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.9b79a3a67f}"
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4EA9D7CB7F844B01"]
+			description: [
+				"{ftbquests.tfcc.q.0d28baed94}"
+				""
+				"{ftbquests.tfcc.q.2c7a4a364e}"
+				""
+				"{ftbquests.tfcc.q.4808fe89e3}"
+				"{ftbquests.tfcc.q.f70befe244}"
+				"{image:ad_astra:item/raw_calorite width:15 height:15 align:center}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_3_rocket"
+				tag: { }
+			}
+			id: "796C7F3F1B0D5AF8"
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "27A5E7A7BE4ACF75"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_3_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 12.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["796C7F3F1B0D5AF8"]
+			description: ["{ftbquests.tfcc.q.4fe173cc8d}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:calorite_panel"
+			id: "1BC965DFE6A9E6B2"
+			tasks: [
+				{
+					id: "545C0B2BEBA1BD9B"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "67A898CF5D6DF2B1"
+					item: "ad_astra:calorite_plate"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1e866c8a46}"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1BC965DFE6A9E6B2"]
+			description: [
+				"{ftbquests.tfcc.q.1ce3ef2823}"
+				""
+				"{ftbquests.tfcc.q.2c7a4a364e}"
+				""
+				"{ftbquests.tfcc.q.4808fe89e3}"
+				"{ftbquests.tfcc.q.98f86d1fc0}"
+				"{image:ad_astra:item/raw_ostrum width:15 height:15 align:center}"
+			]
+			hide_until_deps_visible: true
+			id: "36E7C613622A826B"
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "311BEFFE833DFE9D"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_4_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 14.4d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"2E9090AEA16B3AEB"
+				"1BC965DFE6A9E6B2"
+				"4EA9D7CB7F844B01"
+				"3605BD83AD3A142D"
+			]
+			dependency_requirement: "one_started"
+			description: [
+				"{ftbquests.tfcc.q.4bb750ab1c}"
+				""
+				"{ftbquests.tfcc.q.ba329dd4b6}"
+			]
+			hide_until_deps_visible: true
+			icon: "kubejs:magic_crystal"
+			id: "44024F7CD1794DA5"
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "{ftbquests.tfcc.q.d8cc1d0a44}"
+			tasks: [
+				{
+					id: "14456FE47558B4C0"
+					item: "twilightforest:twilight_portal_miniature_structure"
+					type: "item"
+				}
+				{
+					id: "13FC68491435EC28"
+					item: "kubejs:magic_crystal"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.q.1b1b60803b}"
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["36E7C613622A826B"]
+			description: ["{ftbquests.tfcc.q.10fd583ecf}"]
+			hide_until_deps_visible: true
+			icon: "ad_astra:ice_shard"
+			id: "3605BD83AD3A142D"
+			tasks: [{
+				id: "440EBBF3A09B85AF"
+				item: "ad_astra:ice_shard"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.c42687066a}"
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["265426C1E83303E4"]
+			description: [
+				"{ftbquests.tfcc.q.1c5a21bcb0}"
+				""
+			]
+			hide_until_deps_visible: true
+			icon: "mekanismgenerators:fusion_fuel_bucket"
+			id: "513903D4C382770A"
+			subtitle: "{ftbquests.tfcc.q.0a7169921b}"
+			tasks: [{
+				id: "33AC0352A91879A6"
+				item: "ad_astra:fuel_bucket"
+				title: "{ftbquests.tfcc.q.4256b6cbfd}"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.q.4256b6cbfd}"
+			x: 5.5d
+			y: -1.5d
+		}
+	]
+	title: "{ftbquests.tfcc.q.bfd4b76bf8}"
+}

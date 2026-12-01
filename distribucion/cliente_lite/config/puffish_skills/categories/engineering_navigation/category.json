@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.engineering_navigation"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:brass_mechanisms"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/nether.png"
+}

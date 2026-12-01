@@ -1,0 +1,17 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Lista de Sacrificios",
+  "category": "tfc:beneath",
+  "icon": "tfc:gem/diamond",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Detalla algunos intercambios conocidos de costes y recompensas en los $(l:beneath/ancient_altar)Sacrificios$() de Beneath."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Raw Slime$() -> Rich Garnierite$()$(li)Cursed Hide -> Large Raw Hide$()$(li)Cobblestone -> Blackstone$()"
+    }
+  ],
+  "read_by_default": true
+}

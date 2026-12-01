@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:melting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:wire/hastelloy"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:wire/hastelloy"
+    }
+  ],
+  "processingTime": 20,
+  "results": [
+    {
+      "amount": 25,
+      "fluid": "immersivegeology:fluid_hastelloy"
+    }
+  ]
+}

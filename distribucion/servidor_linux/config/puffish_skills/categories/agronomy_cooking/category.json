@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.agronomy_cooking"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:metal/hoe/copper"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

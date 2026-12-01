@@ -1,0 +1,37 @@
+{
+  "name": "Tamaño y Peso (Size & Weight)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:textures/gui/book/icons/size_and_weight.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada ítem en TFC posee un $(thing)Tamaño ⇲$() y un $(thing)Peso ⚖$() visibles en su descripción."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Determina en qué contenedor cabe:$(br)$(li)$(thing)Tiny / Very Small / Small$(): caben dentro de una [Small Vessel].$(li)$(thing)Normal$(): cabe hasta en [Large Vessel].",
+      "title": "Tamaño ⇲"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(thing)Large$(): cabe en cofres (y hasta 4 en un Pit Kiln).$(li)$(thing)Very Large$(): ocupa un Pit Kiln entero.$(li)$(thing)Huge$(): no cabe en cofres normales y cuenta para sobrecarga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Limita el tamaño máximo de pila (stack):$(br)$(li)$(thing)Very Light$(): 64 | $(thing)Light$(): 32 | $(thing)Medium$(): 16 | $(thing)Heavy$(): 4 | $(thing)Very Heavy$(): 1.",
+      "title": "Peso ⚖"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Llevar 1 ítem $(thing)Huge + Very Heavy$() (como un yunque, barril sellado o vasija llena) produce agotamiento; llevar 2 o más te deja $(thing)Overburdened$() (movimiento muy lento)."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "overburdening",
+      "text": "Yunques ([Anvil]), barriles sellados ([Barrel]) y crisoles llenos cuentan para sobrecarga (incluso sobre caballos).",
+      "title": "Sobrecarga"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

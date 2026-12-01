@@ -1,0 +1,2 @@
+# Al mantener eula=true aceptas el Minecraft EULA (https://aka.ms/MinecraftEULA).
+eula=true

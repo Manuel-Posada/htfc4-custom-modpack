@@ -1,0 +1,21 @@
+{
+  "structures": [
+    {
+      "structure": "tfc_trees:oak_giant_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "climate": {
+      "min_temperature": 0,
+      "max_temperature": 30,
+      "min_rainfall": 180,
+      "max_rainfall": 400,
+      "min_forest": "sparse"
+    },
+    "spacing": 60,
+    "separation": 30,
+    "salt": 415936054
+  }
+}

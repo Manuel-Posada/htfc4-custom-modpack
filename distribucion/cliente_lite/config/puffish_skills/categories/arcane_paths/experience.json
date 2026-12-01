@@ -1,0 +1,10 @@
+{
+  "level_limit": 36,
+  "experience_per_level": {
+    "type": "expression",
+    "data": {
+      "expression": "min(level * 110 + 140, 3200)"
+    }
+  },
+  "sources": []
+}

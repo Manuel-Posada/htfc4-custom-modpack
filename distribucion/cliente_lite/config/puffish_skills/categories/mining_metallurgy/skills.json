@@ -1,0 +1,173 @@
+{
+  "root": {
+    "definition": "mm_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "p1": {
+    "definition": "mm_pick_1",
+    "x": -66,
+    "y": -47
+  },
+  "p2": {
+    "definition": "mm_pick_2",
+    "x": -155,
+    "y": -44
+  },
+  "p3": {
+    "definition": "mm_pick_3",
+    "x": -82,
+    "y": -121
+  },
+  "p4": {
+    "definition": "mm_pick_4",
+    "x": -186,
+    "y": -119
+  },
+  "p5": {
+    "definition": "mm_pick_5",
+    "x": -284,
+    "y": -90
+  },
+  "p6": {
+    "definition": "mm_pick_6",
+    "x": -159,
+    "y": -208
+  },
+  "p7": {
+    "definition": "mm_pick_7",
+    "x": -278,
+    "y": -198
+  },
+  "e1": {
+    "definition": "mm_exc_1",
+    "x": 57,
+    "y": -54
+  },
+  "e2": {
+    "definition": "mm_exc_2",
+    "x": 146,
+    "y": -61
+  },
+  "e3": {
+    "definition": "mm_exc_3",
+    "x": 61,
+    "y": -129
+  },
+  "e4": {
+    "definition": "mm_exc_4",
+    "x": 164,
+    "y": -139
+  },
+  "e5": {
+    "definition": "mm_exc_5",
+    "x": 266,
+    "y": -121
+  },
+  "e6": {
+    "definition": "mm_exc_6",
+    "x": 122,
+    "y": -224
+  },
+  "st1": {
+    "definition": "mm_str_1",
+    "x": -57,
+    "y": 54
+  },
+  "st2": {
+    "definition": "mm_str_2",
+    "x": -146,
+    "y": 61
+  },
+  "st3": {
+    "definition": "mm_str_3",
+    "x": -61,
+    "y": 129
+  },
+  "st4": {
+    "definition": "mm_str_4",
+    "x": -164,
+    "y": 139
+  },
+  "st5": {
+    "definition": "mm_str_5",
+    "x": -266,
+    "y": 121
+  },
+  "st6": {
+    "definition": "mm_str_6",
+    "x": -122,
+    "y": 224
+  },
+  "sm1": {
+    "definition": "mm_smelt_1",
+    "x": 66,
+    "y": 47
+  },
+  "sm2": {
+    "definition": "mm_smelt_2",
+    "x": 155,
+    "y": 44
+  },
+  "sm3": {
+    "definition": "mm_smelt_3",
+    "x": 82,
+    "y": 121
+  },
+  "sm4": {
+    "definition": "mm_smelt_4",
+    "x": 186,
+    "y": 119
+  },
+  "sm5": {
+    "definition": "mm_smelt_5",
+    "x": 284,
+    "y": 90
+  },
+  "sm6": {
+    "definition": "mm_smelt_6",
+    "x": 159,
+    "y": 208
+  },
+  "f1": {
+    "definition": "mm_fort_1",
+    "x": -21,
+    "y": -99
+  },
+  "f2": {
+    "definition": "mm_fort_2",
+    "x": 7,
+    "y": -162
+  },
+  "f3": {
+    "definition": "mm_fort_3",
+    "x": -47,
+    "y": -219
+  },
+  "f4": {
+    "definition": "mm_fort_4",
+    "x": 12,
+    "y": -283
+  },
+  "bw": {
+    "definition": "mm_bw",
+    "x": -171,
+    "y": 10
+  },
+  "be": {
+    "definition": "mm_be",
+    "x": 171,
+    "y": -10
+  },
+  "bs1": {
+    "definition": "mm_bs1",
+    "x": -4,
+    "y": 101
+  },
+  "cap": {
+    "definition": "mm_cap",
+    "x": 31,
+    "y": 162
+  }
+}

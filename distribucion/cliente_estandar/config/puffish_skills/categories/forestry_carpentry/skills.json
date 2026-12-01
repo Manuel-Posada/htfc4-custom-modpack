@@ -1,0 +1,153 @@
+{
+  "root": {
+    "definition": "fc_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "a1": {
+    "definition": "fc_axe_1",
+    "x": -52,
+    "y": -53
+  },
+  "a2": {
+    "definition": "fc_axe_2",
+    "x": -137,
+    "y": -62
+  },
+  "a3": {
+    "definition": "fc_axe_3",
+    "x": -52,
+    "y": -125
+  },
+  "a4": {
+    "definition": "fc_axe_4",
+    "x": -150,
+    "y": -137
+  },
+  "a5": {
+    "definition": "fc_axe_5",
+    "x": -249,
+    "y": -123
+  },
+  "a6": {
+    "definition": "fc_axe_6",
+    "x": -107,
+    "y": -217
+  },
+  "c1": {
+    "definition": "fc_carp_1",
+    "x": 64,
+    "y": -43
+  },
+  "c2": {
+    "definition": "fc_carp_2",
+    "x": 149,
+    "y": -37
+  },
+  "c3": {
+    "definition": "fc_carp_3",
+    "x": 83,
+    "y": -113
+  },
+  "c4": {
+    "definition": "fc_carp_4",
+    "x": 182,
+    "y": -108
+  },
+  "c5": {
+    "definition": "fc_carp_5",
+    "x": 275,
+    "y": -77
+  },
+  "c6": {
+    "definition": "fc_carp_6",
+    "x": 160,
+    "y": -194
+  },
+  "s1": {
+    "definition": "fc_woodstr_1",
+    "x": -64,
+    "y": 43
+  },
+  "s2": {
+    "definition": "fc_woodstr_2",
+    "x": -149,
+    "y": 37
+  },
+  "s3": {
+    "definition": "fc_woodstr_3",
+    "x": -83,
+    "y": 113
+  },
+  "s4": {
+    "definition": "fc_woodstr_4",
+    "x": -182,
+    "y": 108
+  },
+  "s5": {
+    "definition": "fc_woodstr_5",
+    "x": -275,
+    "y": 77
+  },
+  "b1": {
+    "definition": "fc_for_1",
+    "x": 52,
+    "y": 53
+  },
+  "b2": {
+    "definition": "fc_for_2",
+    "x": 137,
+    "y": 62
+  },
+  "b3": {
+    "definition": "fc_for_3",
+    "x": 52,
+    "y": 125
+  },
+  "b4": {
+    "definition": "fc_for_4",
+    "x": 150,
+    "y": 137
+  },
+  "b5": {
+    "definition": "fc_for_5",
+    "x": 249,
+    "y": 123
+  },
+  "bn1": {
+    "definition": "fc_bn1",
+    "x": 0,
+    "y": -96
+  },
+  "bn2": {
+    "definition": "fc_bn2",
+    "x": 39,
+    "y": -151
+  },
+  "bn3": {
+    "definition": "fc_bn3",
+    "x": 0,
+    "y": -212
+  },
+  "bw": {
+    "definition": "fc_bw",
+    "x": -163,
+    "y": -14
+  },
+  "be": {
+    "definition": "fc_be",
+    "x": 163,
+    "y": 14
+  },
+  "bs1": {
+    "definition": "fc_bs1",
+    "x": -24,
+    "y": 94
+  },
+  "cap": {
+    "definition": "fc_cap",
+    "x": -3,
+    "y": 156
+  }
+}

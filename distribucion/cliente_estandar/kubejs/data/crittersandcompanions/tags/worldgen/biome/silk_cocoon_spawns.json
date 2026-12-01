@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:plains",
+    "tfc:lowlands",
+    "tfc:rolling_hills",
+    "tfc:hills"
+  ]
+}

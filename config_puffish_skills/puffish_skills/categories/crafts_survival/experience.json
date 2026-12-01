@@ -1,0 +1,1 @@
+﻿{"level_limit":28,"experience_per_level":{"type":"expression","data":{"expression":"min(level * 95 + 130, 1900)"}},"sources":[{"type":"puffish_skills:break_block","data":{"variables":{},"experience":"2"}},{"type":"puffish_skills:craft_item","data":{"variables":{},"experience":"3"}}]}

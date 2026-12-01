@@ -1,0 +1,16 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "kubejs:cursium_double_ingot"
+  },
+  "result": {
+    "item": "kubejs:unfinished_the_annihilator"
+  },
+  "tier": 6,
+  "rules": [
+    "punch_last",
+    "upset_second_last",
+    "hit_third_last"
+  ],
+  "apply_forging_bonus": false
+}

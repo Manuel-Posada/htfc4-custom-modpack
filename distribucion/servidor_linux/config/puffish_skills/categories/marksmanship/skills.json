@@ -1,0 +1,153 @@
+{
+  "root": {
+    "definition": "mk_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "b1": {
+    "definition": "mk_bow_1",
+    "x": -65,
+    "y": -44
+  },
+  "b2": {
+    "definition": "mk_bow_2",
+    "x": -151,
+    "y": -40
+  },
+  "b3": {
+    "definition": "mk_bow_3",
+    "x": -82,
+    "y": -114
+  },
+  "b4": {
+    "definition": "mk_bow_4",
+    "x": -182,
+    "y": -111
+  },
+  "b5": {
+    "definition": "mk_bow_5",
+    "x": -277,
+    "y": -81
+  },
+  "b6": {
+    "definition": "mk_bow_6",
+    "x": -158,
+    "y": -196
+  },
+  "x1": {
+    "definition": "mk_xbow_1",
+    "x": 54,
+    "y": -52
+  },
+  "x2": {
+    "definition": "mk_xbow_2",
+    "x": 140,
+    "y": -60
+  },
+  "x3": {
+    "definition": "mk_xbow_3",
+    "x": 56,
+    "y": -124
+  },
+  "x4": {
+    "definition": "mk_xbow_4",
+    "x": 156,
+    "y": -135
+  },
+  "x5": {
+    "definition": "mk_xbow_5",
+    "x": 256,
+    "y": -119
+  },
+  "x6": {
+    "definition": "mk_xbow_6",
+    "x": 113,
+    "y": -215
+  },
+  "s1": {
+    "definition": "mk_stealth_1",
+    "x": -54,
+    "y": 52
+  },
+  "s2": {
+    "definition": "mk_stealth_2",
+    "x": -140,
+    "y": 60
+  },
+  "s3": {
+    "definition": "mk_stealth_3",
+    "x": -56,
+    "y": 124
+  },
+  "s4": {
+    "definition": "mk_stealth_4",
+    "x": -156,
+    "y": 135
+  },
+  "s5": {
+    "definition": "mk_stealth_5",
+    "x": -256,
+    "y": 119
+  },
+  "j1": {
+    "definition": "mk_jav_1",
+    "x": 65,
+    "y": 44
+  },
+  "j2": {
+    "definition": "mk_jav_2",
+    "x": 151,
+    "y": 40
+  },
+  "j3": {
+    "definition": "mk_jav_3",
+    "x": 82,
+    "y": 114
+  },
+  "j4": {
+    "definition": "mk_jav_4",
+    "x": 182,
+    "y": 111
+  },
+  "j5": {
+    "definition": "mk_jav_5",
+    "x": 277,
+    "y": 81
+  },
+  "p1": {
+    "definition": "mk_pierce_1",
+    "x": -23,
+    "y": -94
+  },
+  "p2": {
+    "definition": "mk_pierce_2",
+    "x": 3,
+    "y": -154
+  },
+  "p3": {
+    "definition": "mk_pierce_3",
+    "x": -50,
+    "y": -208
+  },
+  "bw": {
+    "definition": "mk_bw",
+    "x": -166,
+    "y": 12
+  },
+  "be": {
+    "definition": "mk_be",
+    "x": 166,
+    "y": -12
+  },
+  "bs1": {
+    "definition": "mk_bs1",
+    "x": -2,
+    "y": 96
+  },
+  "cap": {
+    "definition": "mk_cap",
+    "x": 34,
+    "y": 154
+  }
+}

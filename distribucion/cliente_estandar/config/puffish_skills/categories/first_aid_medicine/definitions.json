@@ -1,0 +1,1053 @@
+{
+  "fa_root": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:plaster"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "fa_limb_1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_limb_1",
+          "lock_command": "tag @s remove tfcc_fa_limb_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_limb_2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:plaster"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_limb_2",
+          "lock_command": "tag @s remove tfcc_fa_limb_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_limb_3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_limb_3",
+          "lock_command": "tag @s remove tfcc_fa_limb_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.07,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_limb_4": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:morphine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_limb_4",
+          "lock_command": "tag @s remove tfcc_fa_limb_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_limb_5": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_limb_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "kubejs:healing_paste"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_limb_5",
+          "lock_command": "tag @s remove tfcc_fa_limb_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.09,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fa_save_1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:string"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_save_1",
+          "lock_command": "tag @s remove tfcc_fa_save_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_save_2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc_stone_tools:plant_string"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_save_2",
+          "lock_command": "tag @s remove tfcc_fa_save_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_save_3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:burlap_cloth"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_save_3",
+          "lock_command": "tag @s remove tfcc_fa_save_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_save_4": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:shears"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_save_4",
+          "lock_command": "tag @s remove tfcc_fa_save_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_save_5": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_save_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:silk_cloth"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_save_5",
+          "lock_command": "tag @s remove tfcc_fa_save_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fa_debuff_1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:milk_bucket"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_debuff_1",
+          "lock_command": "tag @s remove tfcc_fa_debuff_1"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_debuff_2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:morphine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_debuff_2",
+          "lock_command": "tag @s remove tfcc_fa_debuff_2"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_debuff_3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_debuff_3",
+          "lock_command": "tag @s remove tfcc_fa_debuff_3"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_debuff_4": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_debuff_4",
+          "lock_command": "tag @s remove tfcc_fa_debuff_4"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_debuff_5": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_debuff_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "tag @s add tfcc_fa_debuff_5",
+          "lock_command": "tag @s remove tfcc_fa_debuff_5"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fa_heal_1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:honey_bottle"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_heal_2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:food/red_apple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_heal_3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:ceramic/jug"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_heal_4": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:plaster"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "fa_heal_5": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:silk_cloth"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_heal_6": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_heal_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:morphine"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fa_m1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:clock"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_m2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:paper"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_m3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:wool_cloth"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_m4": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_m4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "fa_bw": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:plaster"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.03,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_be": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:consuming_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_bs1": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/knife/wrought_iron"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_bs2": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "tfc:metal/knife/steel"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_bs3": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_bs3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "kubejs:healing_paste"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "fa_cap": {
+    "title": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.first_aid_medicine.fa_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "firstaid:bandage"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.1,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

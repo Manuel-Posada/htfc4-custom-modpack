@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:melting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:grits/titanium"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:grits/titanium"
+    }
+  ],
+  "processingTime": 240,
+  "results": [
+    {
+      "amount": 100,
+      "fluid": "immersivegeology:fluid_titanium"
+    }
+  ]
+}

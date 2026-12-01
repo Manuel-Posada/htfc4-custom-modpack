@@ -1,0 +1,23 @@
+{
+  "type": "createmetallurgy:alloying",
+  "heatRequirement": "superheated",
+  "ingredients": [
+    {
+      "amount": 40,
+      "fluidTag": "forge:molten_andesite_alloy",
+      "nbt": {}
+    },
+    {
+      "amount": 60,
+      "fluidTag": "forge:molten_tungsten",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "amount": 100,
+      "fluid": "createmetallurgy:molten_obdurium"
+    }
+  ]
+}
+

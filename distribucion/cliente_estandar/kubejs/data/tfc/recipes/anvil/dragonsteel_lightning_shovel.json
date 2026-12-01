@@ -1,0 +1,15 @@
+{
+  "type": "tfc:anvil",
+  "input": {
+    "item": "iceandfire:dragonsteel_lightning_ingot"
+  },
+  "result": {
+    "item": "kubejs:unfinished_dragonsteel_lightning_shovel"
+  },
+  "tier": 6,
+  "rules": [
+    "punch_last",
+    "hit_not_last"
+  ],
+  "apply_forging_bonus": false
+}

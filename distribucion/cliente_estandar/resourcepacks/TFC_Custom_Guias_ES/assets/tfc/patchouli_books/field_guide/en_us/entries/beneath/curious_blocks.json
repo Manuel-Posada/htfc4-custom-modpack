@@ -1,0 +1,81 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Bloques Singulares",
+  "category": "tfc:beneath",
+  "icon": "beneath:soul_clay",
+  "pages": [
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:soul_clay"
+        }
+      },
+      "name": "Soul Clay",
+      "text": "En los valles de arena de almas aparece Soul Clay, una fuente alternativa de arcilla común.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:sulfur"
+        }
+      },
+      "name": "Sulfur",
+      "text": "El Azufre (Sulfur) se extrae con pala. ¡Cuidado: las herramientas con hierro (incluido el acero) explotan al tocar bloques de azufre!",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "X"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "X": "beneath:warped_thatch"
+        }
+      },
+      "name": "Thatch",
+      "text": "Segar hierba del Nether da paja carmesí o distorsionada para fabricar bloques de paja (thatch).",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_aqueduct",
+      "text": "Los acueductos de blackstone permiten canalizar lava sin límites de distancia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/hellbricks",
+      "text": "Los Hellbricks son el bloque estructural necesario para construir la Hellforge."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/blackstone_brick",
+      "text": "Los ladrillos de blackstone se ensamblan con ladrillos individuales cocidos y mortero igual que en la superficie."
+    }
+  ],
+  "read_by_default": true
+}

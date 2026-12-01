@@ -1,0 +1,153 @@
+{
+  "root": {
+    "definition": "ac_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "g1": {
+    "definition": "ac_crop_1",
+    "x": -53,
+    "y": -52
+  },
+  "g2": {
+    "definition": "ac_crop_2",
+    "x": -138,
+    "y": -60
+  },
+  "g3": {
+    "definition": "ac_crop_3",
+    "x": -55,
+    "y": -124
+  },
+  "g4": {
+    "definition": "ac_crop_4",
+    "x": -153,
+    "y": -135
+  },
+  "g5": {
+    "definition": "ac_crop_5",
+    "x": -251,
+    "y": -119
+  },
+  "g6": {
+    "definition": "ac_crop_6",
+    "x": -112,
+    "y": -215
+  },
+  "k1": {
+    "definition": "ac_cook_1",
+    "x": 64,
+    "y": -44
+  },
+  "k2": {
+    "definition": "ac_cook_2",
+    "x": 149,
+    "y": -40
+  },
+  "k3": {
+    "definition": "ac_cook_3",
+    "x": 81,
+    "y": -114
+  },
+  "k4": {
+    "definition": "ac_cook_4",
+    "x": 179,
+    "y": -111
+  },
+  "k5": {
+    "definition": "ac_cook_5",
+    "x": 273,
+    "y": -81
+  },
+  "k6": {
+    "definition": "ac_cook_6",
+    "x": 155,
+    "y": -196
+  },
+  "m1": {
+    "definition": "ac_med_1",
+    "x": -64,
+    "y": 44
+  },
+  "m2": {
+    "definition": "ac_med_2",
+    "x": -149,
+    "y": 40
+  },
+  "m3": {
+    "definition": "ac_med_3",
+    "x": -81,
+    "y": 114
+  },
+  "m4": {
+    "definition": "ac_med_4",
+    "x": -179,
+    "y": 111
+  },
+  "m5": {
+    "definition": "ac_med_5",
+    "x": -273,
+    "y": 81
+  },
+  "r1": {
+    "definition": "ac_ranch_1",
+    "x": 53,
+    "y": 52
+  },
+  "r2": {
+    "definition": "ac_ranch_2",
+    "x": 138,
+    "y": 60
+  },
+  "r3": {
+    "definition": "ac_ranch_3",
+    "x": 55,
+    "y": 124
+  },
+  "r4": {
+    "definition": "ac_ranch_4",
+    "x": 153,
+    "y": 135
+  },
+  "r5": {
+    "definition": "ac_ranch_5",
+    "x": 251,
+    "y": 119
+  },
+  "bn1": {
+    "definition": "ac_bn1",
+    "x": -2,
+    "y": -96
+  },
+  "bn2": {
+    "definition": "ac_bn2",
+    "x": 36,
+    "y": -151
+  },
+  "bn3": {
+    "definition": "ac_bn3",
+    "x": -5,
+    "y": -212
+  },
+  "bw": {
+    "definition": "ac_bw",
+    "x": -163,
+    "y": -12
+  },
+  "be": {
+    "definition": "ac_be",
+    "x": 163,
+    "y": 12
+  },
+  "bs1": {
+    "definition": "ac_bs1",
+    "x": -22,
+    "y": 94
+  },
+  "cap": {
+    "definition": "ac_cap",
+    "x": 0,
+    "y": 156
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "root": {
+    "definition": "fa_root",
+    "x": 0,
+    "y": 0,
+    "root": true
+  },
+  "l1": {
+    "definition": "fa_limb_1",
+    "x": -63,
+    "y": -48
+  },
+  "l2": {
+    "definition": "fa_limb_2",
+    "x": -149,
+    "y": -46
+  },
+  "l3": {
+    "definition": "fa_limb_3",
+    "x": -77,
+    "y": -124
+  },
+  "l4": {
+    "definition": "fa_limb_4",
+    "x": -177,
+    "y": -123
+  },
+  "l5": {
+    "definition": "fa_limb_5",
+    "x": -274,
+    "y": -95
+  },
+  "s1": {
+    "definition": "fa_save_1",
+    "x": 56,
+    "y": -54
+  },
+  "s2": {
+    "definition": "fa_save_2",
+    "x": 143,
+    "y": -59
+  },
+  "s3": {
+    "definition": "fa_save_3",
+    "x": 61,
+    "y": -130
+  },
+  "s4": {
+    "definition": "fa_save_4",
+    "x": 161,
+    "y": -138
+  },
+  "s5": {
+    "definition": "fa_save_5",
+    "x": 261,
+    "y": -118
+  },
+  "d1": {
+    "definition": "fa_debuff_1",
+    "x": -56,
+    "y": 54
+  },
+  "d2": {
+    "definition": "fa_debuff_2",
+    "x": -143,
+    "y": 59
+  },
+  "d3": {
+    "definition": "fa_debuff_3",
+    "x": -61,
+    "y": 130
+  },
+  "d4": {
+    "definition": "fa_debuff_4",
+    "x": -161,
+    "y": 138
+  },
+  "d5": {
+    "definition": "fa_debuff_5",
+    "x": -261,
+    "y": 118
+  },
+  "h1": {
+    "definition": "fa_heal_1",
+    "x": 63,
+    "y": 48
+  },
+  "h2": {
+    "definition": "fa_heal_2",
+    "x": 149,
+    "y": 46
+  },
+  "h3": {
+    "definition": "fa_heal_3",
+    "x": 77,
+    "y": 124
+  },
+  "h4": {
+    "definition": "fa_heal_4",
+    "x": 177,
+    "y": 123
+  },
+  "h5": {
+    "definition": "fa_heal_5",
+    "x": 274,
+    "y": 95
+  },
+  "h6": {
+    "definition": "fa_heal_6",
+    "x": 149,
+    "y": 213
+  },
+  "m1": {
+    "definition": "fa_m1",
+    "x": -19,
+    "y": -101
+  },
+  "m2": {
+    "definition": "fa_m2",
+    "x": 10,
+    "y": -163
+  },
+  "m3": {
+    "definition": "fa_m3",
+    "x": -41,
+    "y": -222
+  },
+  "m4": {
+    "definition": "fa_m4",
+    "x": 18,
+    "y": -286
+  },
+  "bw": {
+    "definition": "fa_bw",
+    "x": -166,
+    "y": 7
+  },
+  "be": {
+    "definition": "fa_be",
+    "x": 166,
+    "y": -7
+  },
+  "bs1": {
+    "definition": "fa_bs1",
+    "x": -6,
+    "y": 102
+  },
+  "bs2": {
+    "definition": "fa_bs2",
+    "x": 27,
+    "y": 164
+  },
+  "bs3": {
+    "definition": "fa_bs3",
+    "x": -14,
+    "y": 229
+  },
+  "cap": {
+    "definition": "fa_cap",
+    "x": 48,
+    "y": 290
+  }
+}

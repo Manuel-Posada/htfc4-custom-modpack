@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_ancient_spear"
+  },
+  "second_input": {
+    "item": "kubejs:ancient_metal_double_ingot"
+  },
+  "tier": 5,
+  "result": {
+    "item": "cataclysm:ancient_spear"
+  }
+}

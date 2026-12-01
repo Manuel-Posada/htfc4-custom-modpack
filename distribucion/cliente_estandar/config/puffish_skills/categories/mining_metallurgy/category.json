@@ -1,0 +1,13 @@
+{
+  "unlocked_by_default": true,
+  "title": {
+    "translate": "skills.tfcc.cat.mining_metallurgy"
+  },
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "tfc:metal/pickaxe/steel"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/stone.png"
+}

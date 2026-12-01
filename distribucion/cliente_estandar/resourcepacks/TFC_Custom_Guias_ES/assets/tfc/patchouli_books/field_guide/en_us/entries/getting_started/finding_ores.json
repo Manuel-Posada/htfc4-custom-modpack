@@ -1,0 +1,93 @@
+{
+  "name": "Pepitas, Metal y Fundición",
+  "category": "tfc:getting_started",
+  "icon": "tfc:ore/normal_native_copper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Explorando la superficie encontrarás pequeñas pepitas de mineral ([Small Ore]) sobre el suelo: son tu única fuente de metal antes de tener un pico."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "    ",
+            "  0 ",
+            "    "
+          ],
+          [
+            "ABCD",
+            "EFGH",
+            "IJKL"
+          ],
+          [
+            "XXXX",
+            "XXXX",
+            "XXXX"
+          ]
+        ],
+        "mapping": {
+          "X": "tfc:grass/loam",
+          "A": "tfc:ore/small_native_copper",
+          "B": "tfc:ore/small_native_gold",
+          "C": "tfc:ore/small_hematite",
+          "D": "tfc:ore/small_native_silver",
+          "E": "tfc:ore/small_cassiterite",
+          "F": "tfc:ore/small_bismuthinite",
+          "G": "tfc:ore/small_garnierite",
+          "H": "tfc:ore/small_malachite",
+          "I": "tfc:ore/small_magnetite",
+          "J": "tfc:ore/small_limonite",
+          "K": "tfc:ore/small_sphalerite",
+          "L": "tfc:ore/small_tetrahedrite"
+        }
+      },
+      "name": "",
+      "text": "Muestras superficiales de minerales.",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cumplen doble función: te dan tu primer metal y $(bold)delatan una veta grande bajo tierra justo debajo$(). ¡Pulsa la tecla punto (.) para dejar un Waypoint donde las recojas y volver luego con un $(l:mechanics/prospecting)Prospector's Pick$()!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Native Copper ($(thing)Copper$())$(li)Native Gold ($(thing)Gold$())$(li)Hematite ($(thing)Cast Iron$())$(li)Native Silver ($(thing)Silver$())$(li)Cassiterite ($(thing)Tin$())$(li)Bismuthinite ($(thing)Bismuth$())$(li)Garnierite ($(thing)Nickel$())$(li)Malachite ($(thing)Copper$())$(li)Magnetite ($(thing)Cast Iron$())$(li)Limonite ($(thing)Cast Iron$())$(li)Sphalerite ($(thing)Zinc$())$(li)Tetrahedrite ($(thing)Copper$())",
+      "title": "Pepitas Superficiales"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "casting",
+      "text": "Cada pepita superficial aporta $(thing)10 mB$() de metal. Para moldear una herramienta necesitas $(bold)100 mB$() (10 pepitas puras de cobre o una mezcla de bronce) fundidos mediante vaciado ($(thing)Casting$()).",
+      "title": "Fundición y Vaciado (Casting)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necesitarás:$(br)$(li)Una $(l:getting_started/pottery#vessel)Small Vessel$() cocida.$(li)Materiales para un $(l:getting_started/pit_kiln)Pit Kiln$().$(li)Uno o más $(l:getting_started/pottery#mold)moldes cerámicos cocidos$() (ej. [Prospector's Pick Mold] y [Pickaxe Mold]).$(li)Al menos 100 mB de $(thing)Copper$() (Native Copper, Malachite o Tetrahedrite) o $(l:getting_started/primitive_alloys)Bronce$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mete las pepitas dentro de la $(thing)Small Vessel$(), colócala en un $(l:getting_started/pit_kiln)Pit Kiln$() y enciéndelo. Cuando termine, recoge la vasija con metal líquido y pulsa $(item)$(k:key.use)$() para abrir la interfaz de $(thing)Casting$()."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "tfc:textures/gui/book/gui/casting.png"
+      ],
+      "text": "Interfaz de vaciado en molde (Casting).",
+      "border": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Coloca el molde cocido vacío en la ranura central hasta llenarlo (si el metal se solidifica antes, puedes recalentar la vasija en otro Pit Kiln). Deja enfriar el molde lleno y usa click derecho o la mesa de crafteo para desmoldar el cabezal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/metal/pickaxe/copper",
+      "text": "¡Une tu nuevo cabezal metálico a un [Stick] y tendrás tu primer [Pickaxe]!"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 4
+}

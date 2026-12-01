@@ -1,0 +1,22 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Agua en Beneath",
+  "category": "tfc:beneath",
+  "icon": "beneath:juicer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seguirás necesitando hidratación en Beneath. El agua guardada en barriles no se evapora, pero también puedes fabricar un $(thing)Exprimidor (Juicer)$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beneath:crafting/juicer",
+      "text": "El Juicer es un recipiente portátil que exprime automáticamente $(thing)Setas (Mushrooms)$() convirtiéndolas en agua potable."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las setas crecen libremente por todo Beneath, y también puedes exprimir frutas frescas en su interior."
+    }
+  ],
+  "read_by_default": true
+}

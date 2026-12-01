@@ -1,0 +1,23 @@
+{
+  "type": "createmetallurgy:casting_in_basin",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/stainless_steel"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "amount": 900,
+      "fluid": "firmalife:metal/stainless_steel",
+      "nbt": {}
+    }
+  ],
+  "processingTime": 860,
+  "result": {
+    "tag": "forge:storage_blocks/stainless_steel"
+  }
+}

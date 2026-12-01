@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#tfc:is_ocean",
+    "#tfc:is_river"
+  ]
+}

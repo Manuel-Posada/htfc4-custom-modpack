@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tfc_ie_addon"
+    }
+  ],
+  "type": "createoreexcavation:drilling",
+  "drill": {
+    "tag": "createoreexcavation:drills"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "minecraft:water",
+    "nbt": {}
+  },
+  "output": [
+    {"chance": 0.70,"item": "tfc:rock/loose/andesite"},
+    {"chance": 0.70,"item": "tfc_ie_addon:ore/rich_galena"},
+    {"chance": 0.50,"item": "tfc_ie_addon:ore/poor_galena"},
+    {"chance": 0.40,"item": "tfc:ore/graphite"},
+    {"chance": 0.10,"item": "tfc:ore/poor_native_silver"},
+    {"chance": 0.05,"item": "tfc:ore/poor_sphalerite"}
+  ],
+  "priority": 0,
+  "stress": 256,
+  "ticks": 400,
+  "vein_id": "tfc_ore_excavation:vein_type/galena"
+}

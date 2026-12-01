@@ -1,0 +1,34 @@
+{
+  "name": "Un Lugar para Dormir (Thatch Bed)",
+  "category": "tfc:getting_started",
+  "icon": "tfc:medium_raw_hide",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En la Edad de Piedra puedes construir una cama rústica ($(thing)Thatch Bed$()) para fijar tu punto de reaparición (aunque no salta la noche): coloca dos bloques de $(thing)Thatch$() juntos en el suelo y haz click derecho encima con una piel grande cruda ($(thing)Large Raw Hide$())."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            " D ",
+            " 0 "
+          ]
+        ],
+        "mapping": {
+          "0": "tfc:thatch_bed[part=head,facing=east]",
+          "D": "tfc:thatch_bed[part=foot,facing=east]"
+        }
+      },
+      "name": "Thatch Bed",
+      "text": "Una [Thatch Bed] terminada.",
+      "enable_visualize": false
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 8,
+  "extra_recipe_mappings": {
+    "tfc:thatch_bed": 0
+  }
+}

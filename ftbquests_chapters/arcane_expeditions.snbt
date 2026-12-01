@@ -1,0 +1,180 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "octagon"
+	filename: "arcane_expeditions"
+	group: ""
+	icon: "custom:abyssal_relic"
+	id: "7A91E0B4C2D31100"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{ftbquests.tfcc.exp.intro.desc}"]
+			icon: "minecraft:compass"
+			id: "7A91E0B4C2D31101"
+			tasks: [{
+				id: "7A91E0B4C2D31201"
+				title: "{ftbquests.tfcc.exp.intro.title}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.exp.intro.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.relic.desc}"]
+			icon: "custom:abyssal_relic"
+			id: "7A91E0B4C2D31102"
+			tasks: [{
+				id: "7A91E0B4C2D31202"
+				item: "custom:abyssal_relic"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.relic.title}"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31102"]
+			description: ["{ftbquests.tfcc.exp.spelunkery.desc}"]
+			icon: "alexscaves:spelunkery_table"
+			id: "7A91E0B4C2D31103"
+			tasks: [
+				{
+					id: "7A91E0B4C2D31203"
+					item: "alexscaves:cave_book"
+					type: "item"
+				}
+				{
+					id: "7A91E0B4C2D31204"
+					item: "alexscaves:spelunkery_table"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.spelunkery.title}"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31103"]
+			description: ["{ftbquests.tfcc.exp.caves.desc}"]
+			icon: "alexscaves:cave_codex"
+			id: "7A91E0B4C2D31104"
+			tasks: [{
+				id: "7A91E0B4C2D31205"
+				item: "alexscaves:cave_tablet"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.caves.title}"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31104"]
+			description: ["{ftbquests.tfcc.exp.nuke.desc}"]
+			icon: "alexscaves:nuclear_bomb"
+			id: "7A91E0B4C2D31105"
+			tasks: [{
+				id: "7A91E0B4C2D31206"
+				item: "alexscaves:nuclear_bomb"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.nuke.title}"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.botania.desc}"]
+			icon: "botania:apothecary_default"
+			id: "7A91E0B4C2D31106"
+			tasks: [
+				{
+					id: "7A91E0B4C2D31207"
+					item: "botania:fertilizer"
+					type: "item"
+				}
+				{
+					id: "7A91E0B4C2D31208"
+					item: "botania:apothecary_default"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.botania.title}"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.ars.desc}"]
+			icon: "ars_nouveau:novice_spell_book"
+			id: "7A91E0B4C2D31107"
+			tasks: [
+				{
+					id: "7A91E0B4C2D31209"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+				{
+					id: "7A91E0B4C2D31210"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.ars.title}"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.occultism.desc}"]
+			icon: "occultism:dictionary_of_spirits"
+			id: "7A91E0B4C2D31108"
+			tasks: [
+				{
+					id: "7A91E0B4C2D31211"
+					item: "occultism:datura_seeds"
+					type: "item"
+				}
+				{
+					id: "7A91E0B4C2D31212"
+					item: "occultism:dictionary_of_spirits"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.tfcc.exp.occultism.title}"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31108"]
+			description: ["{ftbquests.tfcc.exp.tombstone.desc}"]
+			icon: "tombstone:ankh_of_prayer"
+			id: "7A91E0B4C2D31109"
+			tasks: [{
+				id: "7A91E0B4C2D31213"
+				item: "tombstone:ankh_of_prayer"
+				type: "item"
+			}]
+			title: "{ftbquests.tfcc.exp.tombstone.title}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A91E0B4C2D31101"]
+			description: ["{ftbquests.tfcc.exp.npcs.desc}"]
+			icon: "minecraft:emerald"
+			id: "7A91E0B4C2D31110"
+			tasks: [{
+				id: "7A91E0B4C2D31214"
+				title: "{ftbquests.tfcc.exp.npcs.title}"
+				type: "checkmark"
+			}]
+			title: "{ftbquests.tfcc.exp.npcs.title}"
+			x: 2.5d
+			y: 2.0d
+		}
+	]
+	title: "{ftbquests.tfcc.exp.chapter_title}"
+}

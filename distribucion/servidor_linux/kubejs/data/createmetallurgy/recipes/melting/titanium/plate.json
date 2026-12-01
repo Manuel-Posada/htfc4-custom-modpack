@@ -1,0 +1,25 @@
+{
+  "type": "createmetallurgy:melting",
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:plates/titanium"
+      }
+    }
+  ],
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:plates/titanium"
+    }
+  ],
+  "processingTime": 240,
+  "results": [
+    {
+      "amount": 100,
+      "fluid": "immersivegeology:fluid_titanium"
+    }
+  ]
+}

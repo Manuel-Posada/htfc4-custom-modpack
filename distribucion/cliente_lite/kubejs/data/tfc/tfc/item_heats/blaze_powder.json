@@ -1,0 +1,8 @@
+{
+  "ingredient": {
+    "item": "minecraft:blaze_powder"
+  },
+  "heat_capacity": 1.5,
+  "forging_temperature": 900,
+  "welding_temperature": 1200
+}

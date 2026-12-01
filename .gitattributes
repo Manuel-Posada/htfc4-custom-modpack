@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.json text eol=lf
+*.snbt text eol=lf
+*.toml text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.java text eol=lf

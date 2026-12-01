@@ -1,0 +1,8 @@
+Resina y Duroplast
+Aislantes Avanzados
+<&resin>La §2Phenolic Resin§r es un fluido viscoso que se moldea en un plástico rígido, ignífugo y aislante llamado [Duroplast].<np>
+<&acetaldehyde>En una primera <link;refinery;§o§nRefinery§r>, oxida <link;fermenter;Ethanol;start> usando una placa de plata ([Silver Plate]) como catalizador para obtener Acetaldehyde. Luego combínalo en una segunda refinería con <link;cokeoven;Creosote Oil> para obtener §2Phenolic Resin§r.<np>
+<&duroplast_sheet>Vierte la resina con moldes en la <link;bottling_machine;§o§nBottling Machine§r> para fabricar láminas de [Duroplast], indispensables en <link;components;Advanced Electronic Components;elec_components> y placas base.<np>
+<&duroplast_block>Los bloques de Duroplast sustituyen la terracota en conectores eléctricos.<np>
+<&fiberboard>El serrín prensado con resina crea [Fiberboard] (sustituto industrial de tablas de madera).
+<&empty_shell>También abarata la producción en serie de casquillos vacíos para cartuchos.

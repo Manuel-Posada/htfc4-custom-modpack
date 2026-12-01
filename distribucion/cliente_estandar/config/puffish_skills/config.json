@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "show_warnings": true,
+  "categories": [
+    "martial_strength",
+    "blade_axe",
+    "marksmanship",
+    "vigor_endurance",
+    "first_aid_medicine",
+    "forestry_carpentry",
+    "mining_metallurgy",
+    "agronomy_cooking",
+    "engineering_navigation",
+    "arcane_paths"
+  ]
+}

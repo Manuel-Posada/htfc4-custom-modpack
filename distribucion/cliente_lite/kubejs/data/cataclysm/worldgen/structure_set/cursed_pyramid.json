@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "cataclysm:cursed_pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "salt": 9167234589,
+    "spacing": 120,
+    "separation": 80,
+    "climate": {
+      "min_temperature": 16,
+      "max_rainfall": 150
+    }
+  }
+}

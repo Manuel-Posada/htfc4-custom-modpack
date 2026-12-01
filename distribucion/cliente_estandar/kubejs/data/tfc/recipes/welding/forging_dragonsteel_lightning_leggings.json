@@ -1,0 +1,13 @@
+{
+  "type": "tfc:welding",
+  "first_input": {
+    "item": "kubejs:unfinished_dragonsteel_lightning_leggings"
+  },
+  "second_input": {
+    "item": "kubejs:dragonsteel_lightning_double_ingot"
+  },
+  "tier": 6,
+  "result": {
+    "item": "iceandfire:dragonsteel_lightning_leggings"
+  }
+}

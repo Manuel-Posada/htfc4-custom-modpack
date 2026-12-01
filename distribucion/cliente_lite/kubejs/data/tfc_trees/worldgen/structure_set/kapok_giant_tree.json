@@ -1,0 +1,21 @@
+{
+  "structures": [
+    {
+      "structure": "tfc_trees:kapok_giant_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "tfc:climate",
+    "climate": {
+      "min_temperature": 5,
+      "max_temperature": 35,
+      "min_rainfall": 220,
+      "max_rainfall": 450,
+      "min_forest": "sparse"
+    },
+    "spacing": 60,
+    "separation": 30,
+    "salt": 415936042
+  }
+}

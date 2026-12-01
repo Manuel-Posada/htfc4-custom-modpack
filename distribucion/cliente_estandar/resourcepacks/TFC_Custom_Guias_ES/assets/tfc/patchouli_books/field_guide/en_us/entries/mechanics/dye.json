@@ -1,0 +1,45 @@
+{
+  "name": "Tintes",
+  "category": "tfc:mechanics",
+  "icon": "minecraft:red_dye",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Los 16 $(thing)Colores de Tinte$() estándar pueden obtenerse en TFC. Casi todas las flores y plantas coloridas se muelen en el $(l:mechanics/quern)Quern$(), y los polvos de $(l:the_world/ores_and_minerals)menas metálicas$(), $(l:the_world/ores_and_minerals#graphite)Grafito$(), $(l:the_world/ores_and_minerals#kaolinite)Caolinita$(), $(l:the_world/ores_and_minerals#sylvite)Silvina$(), $(l:the_world/ores_and_minerals#lapis_lazuli)Lapislázuli$(), Coque y Carbón Vegetal también sirven para fabricar tintes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tfc:bucket/red_dye",
+      "title": "Tintes Líquidos",
+      "link_recipes": false,
+      "text": "Los tintes pueden disolverse en líquido: hervir 1 tinte con 1000 mB de $(item)Agua$() en una $(l:mechanics/pot)Olla (Pot)$() produce 1000 mB de $(thing)Tinte Líquido$() para teñir objetos en $(l:mechanics/barrels)Barriles$()."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/dye/red_concrete_powder",
+      "text": "Teñir en barril resulta mucho más económico: solo consume 25 mB de tinte líquido por objeto."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/dye/disc_chirp",
+      "text": "Los tintes líquidos permiten dar color a discos musicales ($(item)Music Discs$())."
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "recipe": "tfc:barrel/dye/red_leather",
+      "text": "¡También permiten teñir cuero igual que en la mesa de trabajo!"
+    },
+    {
+      "type": "tfc:sealed_barrel_recipe",
+      "anchor": "lye",
+      "recipe": "tfc:barrel/dye/bleach_concrete_powder",
+      "text": "Hervir cinco unidades de $(item)Wood Ash$() con 1000 mB de $(item)Agua$() en una $(l:mechanics/pot)Pot$() produce lejía (Lye). Con 25 mB de lejía en un barril puedes desteñir objetos coloreados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)El $(item)Black Dye$() se utiliza en las $(l:mechanics/scribing_table)Scribing Tables$().$(li)El $(item)Red Dye$() se emplea en los barriles de pólvora ($(l:mechanics/powderkegs)Powderkegs$()).$(li)Tanto las $(l:mechanics/decay#small_vessels)Small Vessels$() como las $(l:mechanics/decay#large_vessels)Large Vessels$() crudas pueden teñirse.",
+      "title": "Usos Adicionales"
+    }
+  ],
+  "read_by_default": true
+}

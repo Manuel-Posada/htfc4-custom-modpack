@@ -1,0 +1,8 @@
+Clinker Bricks
+Fachadas Vitrificadas
+<&smoker_recipe>
+Calentar ladrillos en el horno ahumador (§2Smoker§r) vitrifica y tuesta su exterior para producir §2Clinker Bricks§r.
+<&variants>
+Pueden combinarse con terracota para crear esquineros (§2Clinker Brick Quoins§r) y alféizares (§2Sills§r).
+<&cut_variants>
+También pueden cortarse en escaleras, losas y muros decorativos.

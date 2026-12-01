@@ -1,0 +1,1098 @@
+{
+  "ar_root": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_root.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_root.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:mana_powder"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    }
+  },
+  "ar_ars_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:source_gem"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 25.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_ars_2": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:novice_spell_book"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_ars_3": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:imbuement_chamber"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 40.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_ars_4": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:apprentice_spell_book"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_ars_5": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:source_jar"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 60.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 2.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_ars_6": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:archmage_spell_book"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+          "value": 3.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_ars_7": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_7.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_ars_7.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:mana_ring"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "curios add ring @s 1",
+          "lock_command": "curios remove ring @s 1"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ar_bot_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:livingrock"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_bot_2": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:manasteel_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_bot_3": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:pure_daisy"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.max_health",
+          "value": 1.5,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:healing",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_bot_4": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:runic_altar"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:ranged_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_bot_5": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:mana_tablet"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_bot_6": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:alfheim_portal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:natural_regeneration",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.luck",
+          "value": 0.5,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_bot_7": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_7.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bot_7.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:ring_of_greater_discount"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "curios add bracelet @s 1",
+          "lock_command": "curios remove bracelet @s 1"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ar_occ_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:spirit_attuned_gem"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stealth",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_occ_2": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:dictionary_of_spirits"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_occ_3": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:chalk_white"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stealth",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:sprinting_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_occ_4": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:chalk_gold"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:mount_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_occ_5": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:chalk_purple"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:protection_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_occ_6": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_occ_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:otherstone"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "curios add charm @s 1",
+          "lock_command": "curios remove charm @s 1"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ar_sb_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:manasteel_sword"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_sb_2": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:life_steal",
+          "value": 0.01,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_sb_3": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:enchanters_sword"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:entity_reach",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_sb_4": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_4.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_4.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:terra_sword"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:armor_shred",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:melee_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_sb_5": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_5.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_5.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "occultism:chalk_red"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_sb_6": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_6.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_sb_6.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:mana_diamond"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "curios add ring @s 1",
+          "lock_command": "curios remove ring @s 1"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  },
+  "ar_w_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "waystones:warp_stone"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:stamina",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_w_2": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_2.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_2.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "waystones:waystone"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.05,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:swim_speed",
+          "value": 0.15,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_w_3": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_3.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_w_3.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "kubejs:magic_crystal"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 30.0,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "forge:block_reach",
+          "value": 0.4,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_bw": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_bw.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_bw.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "ars_nouveau:worn_notebook"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:experience",
+          "value": 0.06,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+          "value": 1.0,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "ar_be": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_be.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_be.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:mana_pearl"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:damage_reflection",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.04,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_t_1": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_t_1.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_t_1.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "minecraft:ender_pearl"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:tamed_resistance",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      }
+    ]
+  },
+  "ar_cap": {
+    "title": {
+      "translate": "skills.tfcc.arcane_paths.ar_cap.title"
+    },
+    "description": {
+      "translate": "skills.tfcc.arcane_paths.ar_cap.desc"
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "botania:terrasteel_ingot"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_damage",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "puffish_attributes:magic_resistance",
+          "value": 0.08,
+          "operation": "multiply_base"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+          "value": 50.0,
+          "operation": "addition"
+        }
+      }
+    ],
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    }
+  }
+}

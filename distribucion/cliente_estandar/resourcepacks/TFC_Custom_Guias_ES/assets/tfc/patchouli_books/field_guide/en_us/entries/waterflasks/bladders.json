@@ -1,0 +1,34 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "Materiales de Cantimplora",
+  "category": "tfc:waterflasks",
+  "icon": "waterflasks:bladder",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La base de toda cantimplora eficaz consiste en reutilizar un depósito natural.$(br2)$(bold)       ¡Vejigas!$()$(br)Solo ciertos animales proporcionan vejigas aptas y su probabilidad varía según la especie."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(br)$(bold)Animal____________Probabilidad$(br)$()Oveja___________________10%$(br)Alpaca__________________10%$(br)Cabra___________________10%$(br)Ciervo__________________10%$(br)Équidos_________________20%$(br)Osos____________________20%$(br)Bovinos_________________50%$(br)Alce____________________50%$(br)$(br)Abatir al animal con un arma de mayor daño aumenta la probabilidad."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waterflasks:leather_side",
+      "title": "Lateral de Cantimplora",
+      "link_recipes": false,
+      "text": "Los laterales de cuero son necesarios en las recetas de cantimplora."
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "waterflasks:leather_knapping/leather_side",
+      "text": "Se recortan mediante tallado de cuero para proteger la vejiga frente a pinchazos."
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "waterflasks:bladder": 0,
+    "waterflasks:leather_side": 2
+  }
+}

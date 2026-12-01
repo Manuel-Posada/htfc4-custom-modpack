@@ -1,0 +1,5 @@
+Tintes Industriales
+Química del Plomo
+Los compuestos de plomo permiten producir grandes lotes de tinte blanco y rojo sin depender de granjas de huesos o flores.
+<&lead_white>Al reaccionar plomo con gases orgánicos y etanol agrio se obtiene §lLead Carbonate§r (blanco de plomo).
+<&lead_red>Al oxidar pepitas de plomo a alta temperatura se obtiene §lLead Oxide§r (minio o rojo de plomo).
