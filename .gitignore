@@ -15,6 +15,7 @@ IaFTFC/
 # Excluir jars de terceros pesados (~2.6 GB en distribucion/*/mods/)
 # Los 2 mods propios compilados se guardan en mods_propios/
 distribucion/*/mods/
+distribucion/paquetes/
 *.jar
 !mods_propios/*.jar
 !gradle/wrapper/gradle-wrapper.jar
